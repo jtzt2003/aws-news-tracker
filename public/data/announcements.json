@@ -1,6 +1,56 @@
 {
   "announcements": [
     {
+      "id": "25399461a546310607d7cce4fb1174dabc7bbbf7",
+      "title": "AWS Interconnect - last mile is now generally available with AT&T",
+      "summary": "Today, AWS announced the general availability of AWS Interconnect - last mile with AT&T. You can now connect your data center, branch office, or colocation facility to AWS through AT&T's network.\n \nAW...",
+      "category": "NETWORKING",
+      "timestamp": "2026-11-30T19:30:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/interconnect-last-mile-ga-att/",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
+      "id": "ecabf4b5744a5c1f90a0b89456522780ad24c0de",
+      "title": "AWS CloudFormation and CDK expand AWS-managed proactive controls for data protection and business continuity",
+      "summary": "AWS CloudFormation and AWS CDK now support 88 new AWS-managed proactive controls for data protection and business continuity. The controls help your developers and AI agents that deploy with CloudForm...",
+      "category": "SECURITY",
+      "timestamp": "2026-11-30T06:00:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/cloudformation-cdk-proactive-controls/",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
+      "id": "fb43089c537d5295da01b827a3c9e690f4fe2dbe",
+      "title": "AWS Quick now catches what changes in your work and follows up the way you would (Preview)",
+      "summary": "Today, AWS announces that AWS Quick now proactively assists with the changes that affect your work, catching what matters and doing the follow-up the way you would without needing a prompt. Quick alre...",
+      "category": "OTHER",
+      "timestamp": "2026-11-30T02:51:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-proactive-capabilities/",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
+      "id": "06a0c96c5ea2fa496bb0a14dfaf05f12acef779e",
+      "title": "New features for AWS Quick include Kiro integration and a shared license",
+      "summary": "Today, AWS launches a deeper integration between AWS Quick and Kiro, making it easier for every user to do their best work with the right tool for each task. Kiro is the agentic engineering system for...",
+      "category": "OTHER",
+      "timestamp": "2026-11-30T00:58:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-kiro-integration-shared-license/",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
+      "id": "3f72feed1c7e79a141773a0ca8b8b680bd516498",
+      "title": "Find, buy, and pull premium container content on Amazon ECR Public",
+      "summary": "Amazon Elastic Container Registry (Amazon ECR) Public now supports premium content, so customers can find, buy, and pull paid container images in the same registry they already use. Software publisher...",
+      "category": "SECURITY",
+      "timestamp": "2026-11-29T23:19:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ecr-public-premium-content",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
       "id": "743953f5cef9e36c0b82ed4870692a9fdfd49efc",
       "title": "AWS Glue Data Catalog now supports built-in lineage for data and AI assets",
       "summary": "AWS Glue Data Catalog (GDC) now captures lineage for your data and AI assets automatically, helping you to see how data moves through your pipelines and understand how datasets and models depend on ea...",
@@ -6269,124 +6319,24 @@
       "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/rds-sqlserver-supports-additional-trace-flags/",
       "source": "AWS What's New",
       "isNew": false
-    },
-    {
-      "id": "93442c226e0d32eabd2780a902899bd0e954429f",
-      "title": "Amazon Quick now lets you build custom apps with natural language  - ",
-      "summary": "Now generally available, Amazon Quick lets you build custom applications by simply describing them in natural language. Create project trackers, customer dashboards, and training portals in minutes in...",
-      "category": "OTHER",
-      "timestamp": "2026-09-01T21:37:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/amazon-quick-custom-apps-natural-language/",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "c1587eb03d0da6af0c4f198f241e1772d1ef9324",
-      "title": "AWS Deadline Cloud now supports sharing job bundles",
-      "summary": "AWS Deadline Cloud now supports sharing job bundles, giving teams a simple way to distribute and reuse render job templates without manual file distribution. Deadline Cloud is a fully managed service ...",
-      "category": "STORAGE",
-      "timestamp": "2026-09-01T20:16:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/deadline-cloud/job-bundle-sharing",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "9547fe46b88eee6b4381cc5d400b550710c063ce",
-      "title": "Amazon CloudWatch Database Insights now supports self-managed PostgreSQL ",
-      "summary": "Today, AWS announces support for self-managed PostgreSQL databases in Amazon CloudWatch Database Insights. Using CloudWatch Database Insights, you can now monitor your self-managed PostgreSQL instance...",
-      "category": "DATABASE",
-      "timestamp": "2026-09-01T19:00:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/08/database-insights-self-managed-postgresql/",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "cc2675b081d6a01445723657d719f5358f6f4fe3",
-      "title": "Amazon Kinesis Data Streams now supports a dry run feature to validate API requests",
-      "summary": "Amazon Kinesis Data Streams now supports a dry run feature to check whether an API request would succeed without executing the operation. Customers can now set the new optional parameter ‘DryRun’ to t...",
-      "category": "ANALYTICS",
-      "timestamp": "2026-09-01T19:00:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/amazon-kinesis-data-streams-api/",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "31a8d15f896c2df5d590e367d5ecffde14aaa5b9",
-      "title": "AWS Backup now supports protecting more than 1,000 Amazon S3 buckets per account",
-      "summary": "AWS Backup now supports backup and restore of more than 1,000 Amazon S3 buckets per account, matching the Amazon S3 bucket quota configured for your account.\n \nPreviously, AWS Backup for Amazon S3 sup...",
-      "category": "STORAGE",
-      "timestamp": "2026-09-01T18:00:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/aws-backup-more-than-1000-s3-buckets/",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "6c3de6f8d7c516bfcc081764d8e0df629e0fccee",
-      "title": "Amazon Connect Customer dashboards now support compact mode ",
-      "summary": "Amazon Connect Customer now offers compact mode on the analytics dashboards, increasing data density so supervisors can see more of their operational data without scrolling. Compact mode reduces widge...",
-      "category": "OTHER",
-      "timestamp": "2026-09-01T17:00:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/connect-dashboards-compact-mode/",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "0563266cb59fd7e0422c66777662e6764852866b",
-      "title": "Amazon MWAA supports Apache Airflow version 3.3.1",
-      "summary": "Amazon Managed Workflows for Apache Airflow (MWAA) now supports Apache Airflow version 3.3.1, the latest release of the popular open-source workflow orchestration framework. Amazon MWAA is a managed o...",
-      "category": "SECURITY",
-      "timestamp": "2026-09-01T15:00:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/amazon-mwaa-apache-airflow-3-3-1/",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "e4a0136a42a06b4da49d04e00f0ea7b355cd31f5",
-      "title": "Claude Fable 5.1, Anthropic's new frontier model is now available on AWS ",
-      "summary": "Claude Fable 5.1 is generally available on AWS and brings Anthropic's most capable frontier model to all customers. Fable 5.1 delivers frontier intelligence for ambitious tasks across coding, scientif...",
-      "category": "AI_ML",
-      "timestamp": "2026-09-01T14:00:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/claude-fable-5-1-aws/",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "6c66c1573998a79785ce072f8589b981be8f73f5",
-      "title": "Amazon CloudWatch now supports warm-up periods for alarms",
-      "summary": "Amazon CloudWatch now lets you configure a warm-up period for metric alarms and log alarms, delaying alarm evaluation for a set time after the alarm is created. This reduces noise from missing data wh...",
-      "category": "OTHER",
-      "timestamp": "2026-09-01T08:00:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/08/amazon-cloudwatch-alarms-warmup-period",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "7f908d3aeb5a6fa41ba2b6c639642d595698b328",
-      "title": "Amazon RDS Custom now supports the latest CU and GDR updates for Microsoft SQL Server",
-      "summary": "Amazon Relational Database Service (Amazon RDS) Custom for SQL Server now supports the latest Cumulative Updates (CU) and General Distribution Release (GDR) updates for Microsoft SQL Server. This rele...",
-      "category": "DATABASE",
-      "timestamp": "2026-09-01T07:30:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/08/amazon-rds-custom-supports-latest-cu-gdr-microsoft-sql-server/",
-      "source": "AWS What's New",
-      "isNew": false
     }
   ],
   "stats": {
-    "total": 637,
+    "total": 632,
     "byCategory": {
-      "AI_ML": 109,
-      "SECURITY": 149,
+      "NETWORKING": 13,
+      "SECURITY": 150,
+      "OTHER": 136,
+      "AI_ML": 108,
       "COMPUTE": 58,
-      "ANALYTICS": 17,
-      "STORAGE": 25,
-      "DATABASE": 78,
-      "OTHER": 137,
-      "NETWORKING": 12,
+      "ANALYTICS": 16,
+      "STORAGE": 23,
+      "DATABASE": 76,
       "SERVERLESS": 20,
       "CONTAINERS": 31,
       "DEVTOOLS": 1
     },
-    "lastUpdated": "2026-11-30T03:09:03.277Z"
+    "lastUpdated": "2026-11-30T23:08:24.760Z"
   },
-  "generatedAt": "2026-11-30T03:09:03.277Z"
+  "generatedAt": "2026-11-30T23:08:24.761Z"
 }
