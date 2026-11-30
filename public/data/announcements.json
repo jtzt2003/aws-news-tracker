@@ -1,6 +1,106 @@
 {
   "announcements": [
     {
+      "id": "743953f5cef9e36c0b82ed4870692a9fdfd49efc",
+      "title": "AWS Glue Data Catalog now supports built-in lineage for data and AI assets",
+      "summary": "AWS Glue Data Catalog (GDC) now captures lineage for your data and AI assets automatically, helping you to see how data moves through your pipelines and understand how datasets and models depend on ea...",
+      "category": "AI_ML",
+      "timestamp": "2026-11-29T22:49:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-data-catalog-lineage/",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
+      "id": "0d111d63f43a91e29959b59563c566933686b97c",
+      "title": "AWS Certificate Manager announces Essentials and Pro plans",
+      "summary": "Today, AWS Certificate Manager (ACM) announces the general availability of ACM plans, Essentials and Pro. ACM plans give central security and platform teams in multi-account AWS environments one view ...",
+      "category": "SECURITY",
+      "timestamp": "2026-11-29T22:30:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-certificate-manager-essentials-pro-plans/",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
+      "id": "a029d5c0d5218e3c90e5596d33816629f88f36c0",
+      "title": "AWS Glue now offers AWS Graviton-based workers, delivering up to 34% lower costs",
+      "summary": "AWS Glue now offers worker types powered by AWS Graviton processors. Compared to x86-based workers, Graviton workers deliver up to 30% faster performance for Apache Spark data integration jobs with a ...",
+      "category": "COMPUTE",
+      "timestamp": "2026-11-29T21:00:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-graviton-processors-lower-costs/",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
+      "id": "f1163dd2ad9ca8c322bcc1246a41576907febcfb",
+      "title": "AWS Glue 6.1 delivers up to 40% lower costs with built-in lineage, system tables, and improved Iceberg materialized views",
+      "summary": "AWS Glue 6.1 is now generally available. It runs your Spark pipelines faster and at lower cost, and adds built-in data lineage, usage tracking with system tables, and improves coverage of incremental ...",
+      "category": "AI_ML",
+      "timestamp": "2026-11-29T21:00:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-61-lower-costs-lineage-iceberg/",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
+      "id": "3b2dfae84e7819ca32e0cf423461e790c5479f9d",
+      "title": "Amazon OpenSearch Service now supports trillion-scale vector search with fast, accurate results ",
+      "summary": "Amazon OpenSearch Service now lets you store and search trillion-scale vectors in a single domain, with p90 latency for hot data under 25 ms and recall above 90% for OpenSearch 3.9 and above. With cos...",
+      "category": "ANALYTICS",
+      "timestamp": "2026-11-29T20:18:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/opensearch-trillion-scale-vectors/",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
+      "id": "8e046605585136550577e3d93dce961103b94150",
+      "title": "Amazon S3 Files now supports mounting from agents outside your VPC  ",
+      "summary": "You can now mount your Amazon S3 Files file systems from your agents that run outside your virtual private cloud (VPC), so your agents can work directly with your data in Amazon S3 as files.\n \nMany ag...",
+      "category": "AI_ML",
+      "timestamp": "2026-11-29T20:05:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-files-mount-agents-outside-vpc/",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
+      "id": "57d19caf5f01c5d55c8d4e916f5a8e10bb63b160",
+      "title": "AWS Glue Data Catalog adds Snowflake and Databricks integrations for search and query",
+      "summary": "AWS Glue Data Catalog (GDC) now integrates with Snowflake Horizon Catalog and Databricks Unity Catalog, making the datasets in these catalogs queryable using AWS analytics engines and bringing in any ...",
+      "category": "AI_ML",
+      "timestamp": "2026-11-29T18:51:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-data-catalog-third-party-catalog-integrations/",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
+      "id": "dc2f3a1183e122265696062d9530a4613e8e4a82",
+      "title": "AWS Glue Data Catalog now supports automatic metadata ingestion, annotation, and semantic search for your datasets",
+      "summary": "Today, AWS announces that AWS Glue Data Catalog (GDC) can now ingest metadata for the datasets in your AWS Account, and then annotate and search for those datasets based on business context that you d...",
+      "category": "AI_ML",
+      "timestamp": "2026-11-29T18:29:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-data-catalog-semantic-search/",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
+      "id": "ff32c5d8d9cbdeb2ca440285d3e45a00004a015d",
+      "title": "AWS simplifies trusted identity propagation (TIP) and extends it to IAM federation across analytics and storage ",
+      "summary": "Amazon SageMaker, AWS Lake Formation, AWS Glue, Amazon EMR, Amazon Redshift, Amazon Managed Workflows for Apache Airflow Serverless (MWAA Serverless), and Amazon S3 Access Grants now support trusted i...",
+      "category": "SECURITY",
+      "timestamp": "2026-11-29T18:00:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-simplifies-tip-iam-analytics-and-storage/",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
+      "id": "68a5a98c05a0581b7303ab3ffdefceefcc024161",
+      "title": "Amazon S3 now supports setting S3 Intelligent-Tiering as the default storage class",
+      "summary": "Amazon S3 general purpose buckets can now be configured with S3 Intelligent-Tiering as the default storage class, so objects uploaded without a specified storage class are automatically stored in S3 I...",
+      "category": "STORAGE",
+      "timestamp": "2026-11-29T17:00:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-intelligent-tiering-default-storage-class/",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
       "id": "ad888ce29bb4e1de4cc3b13aa35875711a943d3f",
       "title": "Amazon Timestream for InfluxDB 3 now supports heterogeneous clusters",
       "summary": "Amazon Timestream for InfluxDB 3 now supports heterogeneous clusters, which let you assign a different instance size to each node role in an InfluxDB 3 Enterprise cluster. You can size the writer, rea...",
@@ -6269,84 +6369,24 @@
       "link": "https://aws.amazon.com/about-aws/whats-new/2026/08/amazon-rds-custom-supports-latest-cu-gdr-microsoft-sql-server/",
       "source": "AWS What's New",
       "isNew": false
-    },
-    {
-      "id": "06210037e392990621537f49e3923ef4ad6c3df6",
-      "title": "Amazon DocumentDB now supports direct major version upgrades to version 8.0",
-      "summary": "Amazon DocumentDB (with MongoDB compatibility) now supports in-place major version upgrades (MVU) directly from engine versions 3.6 and 4.0 to version 8.0. This upgrade capability removes the need for...",
-      "category": "SECURITY",
-      "timestamp": "2026-08-31T22:30:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/08/documentdb-major-version-upgrade-8-0/",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "b41aae45211158d75532ff17337f86b7c47cff4f",
-      "title": "Partner Revenue Measurement expands service coverage for User Agent string capability",
-      "summary": "Partner Revenue Measurement User Agent string now supports additional AWS services. Partner Revenue Measurement allows Partners to better understand their AWS revenue impact and product consumption pa...",
-      "category": "OTHER",
-      "timestamp": "2026-08-31T22:00:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/08/partner-revenue-measurement-user-agent-expansion/",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "648769b138228e5cc1a523c76959b54ac21caae0",
-      "title": "AWS Agent Registry agents and MCP servers now available in Amazon Quick",
-      "summary": "Today, Amazon Quick announces integration with AWS Agent Registry, enabling users to discover and use resources from their organization's AWS Agent Registry directly within Amazon Quick. AWS Agent Reg...",
-      "category": "AI_ML",
-      "timestamp": "2026-08-31T21:05:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/08/aws-agent-registry-agents-mcp-servers-quick/",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "3e6a5a0fe0dc790135c8315441d33e60cd4e3acc",
-      "title": "Amazon Redshift now supports AWS IAM Identity Center authentication with enhanced VPC routing ",
-      "summary": "Amazon Redshift now supports AWS IAM Identity Center authentication for provisioned clusters and serverless workgroups configured with enhanced VPC routing (EVR). You can access Amazon Redshift with s...",
-      "category": "SECURITY",
-      "timestamp": "2026-08-31T21:02:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/08/amazon-redshift-supports-idc-evr",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "aee1f7fbb24805afe3293e2cce6407e1b1ddf305",
-      "title": "Amazon Timestream for InfluxDB is now available in 8 additional AWS Regions",
-      "summary": "You can now use Amazon Timestream for InfluxDB in the Africa (Cape Town), Asia Pacific (Bangkok), Asia Pacific (Hong Kong), Asia Pacific (Hyderabad), Asia Pacific (Melbourne), Asia Pacific (Seoul), Eu...",
-      "category": "DATABASE",
-      "timestamp": "2026-08-31T19:48:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/08/amazon-timestream-influxdb-regions/",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "875977ff39e23592968185e210ab551fedd5c4ed",
-      "title": "Amazon Connect Global Resiliency now supports cross-region routing of contacts across two active AWS regions",
-      "summary": "Amazon Connect Global Resiliency now supports cross-region routing of contacts to agents across two linked AWS regions. For example, a contact arriving in US East (N. Virginia) is offered to the longe...",
-      "category": "OTHER",
-      "timestamp": "2026-08-31T19:25:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/08/amazon-connect-global-resiliency-cross-region-routing/",
-      "source": "AWS What's New",
-      "isNew": false
     }
   ],
   "stats": {
-    "total": 633,
+    "total": 637,
     "byCategory": {
-      "DATABASE": 79,
-      "COMPUTE": 57,
+      "AI_ML": 109,
       "SECURITY": 149,
-      "OTHER": 139,
-      "STORAGE": 24,
-      "AI_ML": 105,
-      "ANALYTICS": 16,
+      "COMPUTE": 58,
+      "ANALYTICS": 17,
+      "STORAGE": 25,
+      "DATABASE": 78,
+      "OTHER": 137,
       "NETWORKING": 12,
       "SERVERLESS": 20,
       "CONTAINERS": 31,
       "DEVTOOLS": 1
     },
-    "lastUpdated": "2026-11-29T18:32:14.390Z"
+    "lastUpdated": "2026-11-30T03:09:03.277Z"
   },
-  "generatedAt": "2026-11-29T18:32:14.391Z"
+  "generatedAt": "2026-11-30T03:09:03.277Z"
 }
