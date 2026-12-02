@@ -1,6 +1,106 @@
 {
   "announcements": [
     {
+      "id": "ff93e417ac365c45311a1907c0598300cb8d8219",
+      "title": "Amazon Bedrock AgentCore harness now supports Amazon Ergo",
+      "summary": "Today, the managed agent harness in AgentCore supports Ergo from Amazon, on Bedrock. Ergo is a fast, cost effective open weight reasoning model built for software engineering and agentic work. Develop...",
+      "category": "AI_ML",
+      "timestamp": "2026-12-01T17:00:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-harness-amazon-ergo/",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
+      "id": "f0e3f49a7ddcb56f2cc754f1059ed7e77c84cf7f",
+      "title": "Announcing AWS Assurance, an AI-powered compliance service for continuous monitoring and audit readiness",
+      "summary": "Today, AWS announces the general availability of AWS Assurance, an AI-powered compliance service that removes the manual toil of evidence collection and helps governance, risk, and compliance (GRC) te...",
+      "category": "SECURITY",
+      "timestamp": "2026-12-01T16:11:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-assurance-ga/",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
+      "id": "8e73e95db6c21d7866e3aadc4c7c8a3b69a22527",
+      "title": "Introducing AWS Continuum for software supply chain (Preview)",
+      "summary": "Today, AWS announces the preview of AWS Continuum for software supply chain, a capability of AWS Continuum that helps protect developers and AI agents from supply chain attacks, so teams can build on ...",
+      "category": "SECURITY",
+      "timestamp": "2026-12-01T16:00:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/continuum-software-supply-chain-preview/",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
+      "id": "bb0382b63ccbe2feb24702a414bd9c5ba54812db",
+      "title": "AWS Agent Registry now includes fleet view for centralized agent governance",
+      "summary": "AWS Agent Registry now includes new capabilities for fleet view, which gives platform administrators one view of every agent running across their AWS organization, with risk signals, one-click quarant...",
+      "category": "CONTAINERS",
+      "timestamp": "2026-12-01T16:00:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-agent-registry-fleet-view-governance/",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
+      "id": "a986abb82ce2a730000b463b25e15caf2dcf5bdd",
+      "title": "Amazon Bedrock AgentCore runtime now supports Strands Box ",
+      "summary": "Today, Amazon Bedrock AgentCore runtime announces support for Strands Box, the open source sandbox that confines AI agents and governs their actions with policies written in Dogwood, an open source po...",
+      "category": "AI_ML",
+      "timestamp": "2026-12-01T16:00:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-runtime-strands-box/",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
+      "id": "cb92a308c4ab20e52573869ae3703f1449149d08",
+      "title": "Amazon Bedrock AgentCore adds cost visibility for every agent and fleet, plus lower-cost evaluations",
+      "summary": "Today at AWS re:Invent, AWS announced new cost visibility capabilities for Amazon Bedrock AgentCore, helping organizations monitor, allocate, and optimize AI agent spending at scale. Unlike traditiona...",
+      "category": "AI_ML",
+      "timestamp": "2026-12-01T16:00:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-agent-fleet-cost-visibility/",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
+      "id": "43918637c45be14418a3f45f66758e6dfda20553",
+      "title": "Amazon Ergo open weight foundation model is now available on Amazon Bedrock",
+      "summary": "Amazon Ergo, an open weight foundation model for software engineering and agentic AI workflows, is now available on Amazon Bedrock. It combines fast task completion and low cost per task with Amazon B...",
+      "category": "SECURITY",
+      "timestamp": "2026-12-01T16:00:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
+      "id": "a33d039b3d4f2fdf94e419052f63871baba8053e",
+      "title": "Claude Managed Agents for Amazon Bedrock is now available in preview  ",
+      "summary": "Claude Managed Agents for Amazon Bedrock is a fully managed service that AWS operates, so you run Claude agents inside the AWS environment you already trust. Anthropic built Claude Managed Agents and ...",
+      "category": "SECURITY",
+      "timestamp": "2026-12-01T16:00:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
+      "id": "ff2d869430eec35af26c94f67950bf37fd489565",
+      "title": "Daybreak Red: GPT-6 Cyber and Daybreak Blue: GPT-6 Sol & GPT-6 Luna from OpenAI are now available on Amazon Bedrock",
+      "summary": "Starting today, eligible customers can access Daybreak Red: GPT-6 Cyber and Daybreak Blue: GPT-6 Sol and Daybreak Blue: GPT-6 Luna from OpenAI on Amazon Bedrock. All three models are part of Daybreak,...",
+      "category": "SECURITY",
+      "timestamp": "2026-12-01T16:00:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-daybreak-red-6-cyber-blue-6-sol-luna-on-amazon-bedrock/",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
+      "id": "70267e2cd21e1a2991f3edce2315cd328ab533fa",
+      "title": "Amazon Bedrock AgentCore now brings third-party guardrails to AgentCore policy",
+      "summary": "Today, AWS announces third-party guardrails for Amazon Bedrock AgentCore, a new capability in AgentCore policy, in general availability. It lets organizations building AI agents apply security checks ...",
+      "category": "SECURITY",
+      "timestamp": "2026-12-01T16:00:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-policy-3-p-guardrails/",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
       "id": "25399461a546310607d7cce4fb1174dabc7bbbf7",
       "title": "AWS Interconnect - last mile is now generally available with AT&T",
       "summary": "Today, AWS announced the general availability of AWS Interconnect - last mile with AT&T. You can now connect your data center, branch office, or colocation facility to AWS through AT&T's network.\n \nAW...",
@@ -6219,124 +6319,24 @@
       "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/announcing-amazon-linux-2027/",
       "source": "AWS What's New",
       "isNew": false
-    },
-    {
-      "id": "422c4966071cc27a63e8c72dd8c0cdc82c28e9ef",
-      "title": "Web Search on Amazon Bedrock is now available in AWS GovCloud (US-West)",
-      "summary": "The Web Search built-in server-side tool on Amazon Bedrock is now available in AWS GovCloud (US-West), helping bring grounded web results to compliance-sensitive government and public-sector workloads...",
-      "category": "AI_ML",
-      "timestamp": "2026-09-02T17:52:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/amazon-bedrock-web-aws-govcloud/",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "03f7d4c495cb037d6880c6a7ad4a5d7e37c52daf",
-      "title": "Amazon Connect Customer expands automated performance evaluations to Malay",
-      "summary": "Amazon Connect Customer now automates evaluations of human and AI agents in Malay using generative AI. Managers define custom evaluation criteria in natural language and receive AI-generated evaluatio...",
-      "category": "AI_ML",
-      "timestamp": "2026-09-02T17:00:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/amazon-connect-customer-automated-evaluations-malay/",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "a3c51accc5004de2d5b860367265f654052d2595",
-      "title": "Amazon Quick adds new tool settings and Model Context Protocol (MCP) sync support for connectors",
-      "summary": "Amazon Quick connectors let users leverage tools and services such as Outlook, Slack, Salesforce, Jira, and homegrown MCP servers directly into their workflows across chat, agents, apps, flows, and de...",
-      "category": "OTHER",
-      "timestamp": "2026-09-02T16:54:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/amazon-quick-adds-tool-settings-mcp-sync/",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "82cf7d96f8967f2b35a956f3283cf79554fb9fd6",
-      "title": "Amazon Connect Customer announces general availability of agentic CX designer",
-      "summary": "Amazon Connect Customer announces the general availability of agentic CX designer, a no-code canvas for designing and deploying AI-powered self-service experiences. You can now build and launch voice ...",
-      "category": "OTHER",
-      "timestamp": "2026-09-02T16:00:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/agentic-cx-designer/",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "f4c7c281ab10bf758cfa9fad3e8f33db9a2e3e17",
-      "title": "Second-generation AWS Outposts racks now in the AWS GovCloud (US) Regions",
-      "summary": "Second-generation AWS Outposts racks are now supported in the AWS GovCloud (US-East) and AWS GovCloud (US-West) Regions. Outposts racks extend AWS infrastructure, AWS services, APIs, and tools to virt...",
-      "category": "COMPUTE",
-      "timestamp": "2026-09-02T16:00:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/aws-outposts-govcloud-us-regions/",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "06f1b89174825e412e0ced65d6dbfa476d845973",
-      "title": "AWS Config now supports 60 new resource types",
-      "summary": "AWS Config now supports 60 additional AWS resource types across key services including Amazon Bedrock,  Amazon EC2, Amazon SageMaker, and AWS Organizations. This expansion provides greater coverage ov...",
-      "category": "AI_ML",
-      "timestamp": "2026-09-02T15:00:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/aws-config-new-resource-types/",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "62affc9b2f5127923b27b0db2e94f0d8faba53de",
-      "title": "AWS User Experience Customization (UXC) is now available in all commercial AWS Regions",
-      "summary": "AWS User Experience Customization (UXC) is now available in all commercial AWS Regions. UXC enables account administrators to set a custom account color and control which services and Regions appear i...",
-      "category": "OTHER",
-      "timestamp": "2026-09-02T13:00:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/08/aws-uxc-aws-regions",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "8b9d6ce18e4815c4f9a2a338e5fa71946a1c64a4",
-      "title": "AWS Lambda now supports SnapStart for container image functions ",
-      "summary": "Starting today, AWS Lambda supports SnapStart for functions packaged as container images, reducing startup times from several seconds to as low as sub-second. Lambda SnapStart is an opt-in capability ...",
-      "category": "CONTAINERS",
-      "timestamp": "2026-09-02T09:00:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/07/aws-lambda-snapstart-container/",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "9804e18bcb9beb12d0a6058b225806d4b9616037",
-      "title": "Amazon SageMaker Unified Studio CI/CD adds notebook promotion and AI-assisted manifest generation",
-      "summary": "Amazon SageMaker Unified Studio CI/CD expands its open-source deployment toolkit with two new capabilities: (1) an AI agent skill that automates manifest authoring, and (2) native notebook promotion a...",
-      "category": "AI_ML",
-      "timestamp": "2026-09-02T08:00:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/sagemaker-cicd-notebook-ai-manifest/",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "dcda32779b2f0212d12026fc447ed8f2b2084aa1",
-      "title": "Amazon RDS for SQL Server supports additional SQL trace flags",
-      "summary": "Amazon RDS for SQL Server supports 18 additional SQL trace flags that you can enable through database parameter groups. Trace flags are configuration switches that modify SQL Server engine behavior — ...",
-      "category": "DATABASE",
-      "timestamp": "2026-09-02T07:00:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/rds-sqlserver-supports-additional-trace-flags/",
-      "source": "AWS What's New",
-      "isNew": false
     }
   ],
   "stats": {
     "total": 632,
     "byCategory": {
+      "AI_ML": 107,
+      "SECURITY": 156,
+      "CONTAINERS": 31,
       "NETWORKING": 13,
-      "SECURITY": 150,
-      "OTHER": 136,
-      "AI_ML": 108,
-      "COMPUTE": 58,
+      "OTHER": 133,
+      "COMPUTE": 57,
       "ANALYTICS": 16,
       "STORAGE": 23,
-      "DATABASE": 76,
+      "DATABASE": 75,
       "SERVERLESS": 20,
-      "CONTAINERS": 31,
       "DEVTOOLS": 1
     },
-    "lastUpdated": "2026-11-30T23:08:24.760Z"
+    "lastUpdated": "2026-12-02T07:34:49.957Z"
   },
-  "generatedAt": "2026-11-30T23:08:24.761Z"
+  "generatedAt": "2026-12-02T07:34:49.957Z"
 }
