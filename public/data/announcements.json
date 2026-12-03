@@ -1,6 +1,106 @@
 {
   "announcements": [
     {
+      "id": "bc24e39c8703a9c15ed357f6ef4d6e457241ec2b",
+      "title": "AWS Ops Agent code change risk analysis is now generally available",
+      "summary": "AWS Ops Agent (formerly DevOps Agent) code change risk analysis is now generally available. It reviews code changes for production risks before they are deployed, using the code dependencies and appli...",
+      "category": "SECURITY",
+      "timestamp": "2026-12-02T16:00:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ops-agent-code-change-analysis/",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
+      "id": "6ba1805b15092e895b3fe58b6f76949086b7138c",
+      "title": "Announcing database branching for Amazon Aurora PostgreSQL (Preview)",
+      "summary": "Today, AWS announces the preview of database branching for Amazon Aurora PostgreSQL, letting developers and AI coding agents safely test database changes against production data before shipping them. ...",
+      "category": "DATABASE",
+      "timestamp": "2026-12-02T16:00:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-postgresql-branching-preview/",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
+      "id": "79ee05ca6b5c4ca8325924efc783b5f70a96d2d6",
+      "title": "Simplify your network operations with AWS Ops Agent for networking, now available in preview",
+      "summary": "Today, AWS announces the preview of AWS Ops Agent for networking, an AWS networking specialist in AWS Ops Agent that helps you troubleshoot connectivity, strengthen network security, and improve netwo...",
+      "category": "SECURITY",
+      "timestamp": "2026-12-02T12:00:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/announcing-AWS-ops-agent-for-networking-preview/",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
+      "id": "65652883e00bbcfeb77528277cf772748e6325b7",
+      "title": "AWS Ops Agent for FinOps (Preview. Formerly known as AWS FinOps Agent) now works across your AWS Organization ",
+      "summary": "AWS Ops Agent for FinOps (preview) investigates cost anomalies, answers cost questions and runs recurring cost reports for FinOps and finance teams.\n \nYou can now set up one agent for your whole AWS O...",
+      "category": "OTHER",
+      "timestamp": "2026-12-02T08:24:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-finops/",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
+      "id": "3610d5b5a3f7ea0053b090b810cc6f6c87072dbc",
+      "title": "Announcing database cluster groups for Amazon Aurora MySQL (Preview)",
+      "summary": "Today, AWS announces the preview of database cluster groups for Amazon Aurora MySQL, a new capability to manage multiple database clusters as a group, simplifying operations and scaling while preservi...",
+      "category": "DATABASE",
+      "timestamp": "2026-12-02T08:00:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/announcing-database-cluster-groups-amazon-aurora-mysql-preview/",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
+      "id": "ec30bf3b97d1ad2c9d1eb7970f46290ff391085d",
+      "title": "AWS Ops Agent adds expertise for networking, AI, FinOps, and architecture",
+      "summary": "AWS Ops Agent (formerly AWS DevOps Agent) now goes deeper into networking, AI workload operations, FinOps, and Well-Architected optimization. It applies this expertise across chat, investigations, and...",
+      "category": "AI_ML",
+      "timestamp": "2026-12-02T08:00:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-adds-domain-expertise/",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
+      "id": "9eeee8900eedfbcefb00091781a31a4b71ff2c72",
+      "title": "AWS Ops Agent  adds constellations for cross-team incident response",
+      "summary": "AWS Ops Agent (formerly known as AWS DevOps Agent) now supports constellations for cross-team incident management. With constellations, AWS Ops Agent coordinates investigations across your teams and a...",
+      "category": "OTHER",
+      "timestamp": "2026-12-02T08:00:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-constellations/",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
+      "id": "e48741e65a55c9690e09c1012bf6ada01d70e3d0",
+      "title": "AWS Ops Agent integrates with Well-Architected optimization ",
+      "summary": "AWS Ops Agent (formerly DevOps Agent) integrates with Well-Architected optimization, a service provided by AWS Support, to provide recommendations across cost, security, resilience, and performance.\n ...",
+      "category": "SECURITY",
+      "timestamp": "2026-12-02T08:00:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/well-architected-optimization/",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
+      "id": "02fbfdb52106de552ec55e126a227ff076503bd8",
+      "title": "AWS Ops Agent adds directed mitigation plans to speed up incident response",
+      "summary": "AWS Ops Agent (formerly AWS DevOps Agent) now guides you through executing the mitigation plan so you can move from root cause to resolution faster while staying in control.\n \nFinding the root cause i...",
+      "category": "OTHER",
+      "timestamp": "2026-12-02T08:00:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-directed-mitigation-plans/",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
+      "id": "97a1e5577fde870baff54e71912d88a1883a4d28",
+      "title": "Announcing data groups to simplify multi-tenancy in Amazon Aurora (Preview)",
+      "summary": "Today, AWS announces the preview of data groups for Amazon Aurora PostgreSQL, giving multi-tenant application developers control over individual tenants' data within a shared Aurora cluster. Data grou...",
+      "category": "SECURITY",
+      "timestamp": "2026-12-02T08:00:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-aurora-data-groups/",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
       "id": "ff93e417ac365c45311a1907c0598300cb8d8219",
       "title": "Amazon Bedrock AgentCore harness now supports Amazon Ergo",
       "summary": "Today, the managed agent harness in AgentCore supports Ergo from Amazon, on Bedrock. Ergo is a fast, cost effective open weight reasoning model built for software engineering and agentic work. Develop...",
@@ -6149,194 +6249,24 @@
       "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/amazon-ec2-c8g-instances-additional-regions/",
       "source": "AWS What's New",
       "isNew": false
-    },
-    {
-      "id": "ebf141ab32dcc936be17faec1031c86eadac1a2d",
-      "title": "AWS Transfer Family SFTP Connectors now support continuing file transfers during credential rotation",
-      "summary": "AWS Transfer Family SFTP Connectors now continue running file transfers while you rotate the credentials used to authenticate with remote SFTP servers. You no longer need to update the connector to po...",
-      "category": "SECURITY",
-      "timestamp": "2026-09-04T08:00:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/transfer-family-sftp-credential-rotation/",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "91e06f88e846458b913e2bf6b08b15499ee4b088",
-      "title": "Amazon SageMaker AI Batch Transform now supports G6e instances",
-      "summary": "Amazon SageMaker AI now supports Amazon EC2 G6e instances for batch transform. Batch Transform enables you to run predictions on datasets stored in Amazon S3 and is suited for large datasets that do n...",
-      "category": "AI_ML",
-      "timestamp": "2026-09-04T08:00:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/sagemaker-batch-transform-g6e-instances/",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "858ca196db6dc762fea68138b0fad8e670d84204",
-      "title": "Amazon EC2 C9g and C9gd instances are now available in Asia Pacific (Tokyo) region",
-      "summary": "Starting today, Amazon Elastic Compute Cloud (Amazon EC2) C9g and C9gd instances, powered by AWS Graviton5 processors, are available in the Asia Pacific (Tokyo) region. AWS Graviton5 processors are th...",
-      "category": "SECURITY",
-      "timestamp": "2026-09-03T23:00:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/ec2-c9g-c9gd-asia-pacific-tokyo/",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "0c5f8cbf56a915a4305a3f5cb642b4dd83dfbb45",
-      "title": "Amazon ECS Managed Daemons now support non-critical daemons",
-      "summary": "Amazon Elastic Container Service (Amazon ECS) now support non-critical Managed Daemons for ECS Managed Instances. You can configure a daemon as non-critical so that your mission-critical application t...",
-      "category": "CONTAINERS",
-      "timestamp": "2026-09-03T22:01:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/ecs-managed-daemons-non-critical/",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "21a7b45cf7e867d115a316e75f525bdfc3b149af",
-      "title": "Amazon EC2 M9g and M9gd instances are now available in four additional regions",
-      "summary": "Starting today, Amazon Elastic Compute Cloud (Amazon EC2) M9g and M9gd instances, powered by AWS Graviton5 processors, are available in Europe (Ireland) and Asia Pacific (Singapore, Sydney, Tokyo) reg...",
-      "category": "SECURITY",
-      "timestamp": "2026-09-03T21:00:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/ec2-m9g-m9gd-four-regions/",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "18395d1608e69dcdfd5e3c0bd1fc7a267c89ccd6",
-      "title": "Amazon EC2 P6-B200 instances are now available in the AWS Asia Pacific (Hyderabad) Region ",
-      "summary": "Starting today, Amazon Elastic Compute Cloud (Amazon EC2) P6-B200 instances accelerated by NVIDIA Blackwell GPUs are available in the AWS Asia Pacific (Hyderabad) Region. These instances offer up to 2...",
-      "category": "COMPUTE",
-      "timestamp": "2026-09-03T19:14:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/amazon-ec2-p6-b200-instances-available-asia-pacific-hyderabad",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "43fb66233205a6d4e2aa21bcadecb4b8923a9226",
-      "title": "Amazon EC2 P6-B300 instances are now available in the AWS Asia Pacific (Jakarta) Region",
-      "summary": "Starting today, Amazon Elastic Cloud Compute (Amazon EC2) P6-B300 instances are available in the AWS Asia Pacific (Jakarta) Region. P6-B300 instances provide 8xNVIDIA Blackwell Ultra GPUs with 2.1 TB ...",
-      "category": "COMPUTE",
-      "timestamp": "2026-09-03T19:03:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/amazon-ec2-p6-b300-instances-available-asia-pacific-jakarta",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "1c89794d1485819fb1f26f02bc86c7bffc47b75c",
-      "title": "Amazon CloudFront announces API support for flat-rate pricing plans ",
-      "summary": "Starting today, customers can subscribe and manage flat-rate pricing plans programmatically using the AWS CLI, AWS SDKs, CloudFormation, CDK, or the PricingPlanManager API.\n \nCloudFront flat-rate plan...",
-      "category": "SECURITY",
-      "timestamp": "2026-09-03T18:00:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/cloudfront-flat-rate-pricing-plans-api/",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "1f8796880877d679ffbef15c86659b329d3d2de9",
-      "title": "Introducing Amazon Quick Max: 5x the usage for power users who want the most out of Quick",
-      "summary": "Amazon Quick now offers Quick Max, a new plan for power users who want to get the absolute most out of Quick. With 5x the usage and 5x the storage of Plus, Max gives you the room to do more: more agen...",
-      "category": "OTHER",
-      "timestamp": "2026-09-03T17:17:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/amazon-quick-max-5x-usage-power-users/",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "6756f6aa84ffa0b8e2f7f838b29c55b9558e8fee",
-      "title": "AWS Gateway Load Balancer now supports TCP Reset for faster failure recovery",
-      "summary": "AWS Gateway Load Balancer (GWLB) now supports sending TCP Reset (RST) packets when a target becomes unhealthy, is deregistered, or when a flow's idle timeout expires. This feature helps reduce traffic...",
-      "category": "OTHER",
-      "timestamp": "2026-09-03T17:00:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/aws-gateway-load-balancer-tcp-reset/",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "28e268f0abf05ec36599b41a6cb8b7f3475348db",
-      "title": "Amazon WorkSpaces Applications adds support for NVIDIA Blackwell GPU instances",
-      "summary": "Amazon WorkSpaces Applications now supports Graphics G7 instances, powered by NVIDIA RTX PRO 4500 Blackwell Server Edition GPUs and Intel Xeon Scalable (6th Gen) processors. G7 instances deliver up to...",
-      "category": "COMPUTE",
-      "timestamp": "2026-09-03T17:00:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/amazon-workspaces-applications-nvidia-blackwell-gpu-instances/",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "8f5917847174679ee0aafa6d57d993e45f99dea6",
-      "title": "Amazon Redshift rg.large instances now support single-node clusters",
-      "summary": "Amazon Redshift rg.large instances, powered by AWS Graviton processors, now support single-node clusters. Single-node support for rg.large clusters is available on P204 or later patch versions. Custom...",
-      "category": "DATABASE",
-      "timestamp": "2026-09-03T16:03:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/redshift-rg-large-single-node",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "3ea2d8d736172c34eabc2812e19ca089189f1ad0",
-      "title": "Amazon Aurora MySQL 8.4.8 (compatible with MySQL 8.4.8) is now generally available",
-      "summary": "Starting today, Amazon Aurora MySQL-Compatible Edition 8.4 will support MySQL 8.4.8. In addition to several security enhancements and bug fixes, Aurora MySQL 8.4.8 includes several improvements, such ...",
-      "category": "SECURITY",
-      "timestamp": "2026-09-03T16:01:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/amazon-aurora-mysql-848-available/",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "c66cb4992a9e32ffc084a5887631150e30d6351a",
-      "title": "Amazon Aurora MySQL now supports multi-source replication and delayed replication",
-      "summary": "Starting today, Amazon Aurora MySQL supports two new replication capabilities: multi-source replication and delayed replication. Multi-source replication lets a single Aurora MySQL cluster replicate f...",
-      "category": "SECURITY",
-      "timestamp": "2026-09-03T16:00:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/amazon-aurora-mysql-multisourcerep-delayedrep/",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "1d98988ba1c533dcf9a4ca8d8e4b24e1d76b46f1",
-      "title": "Amazon SageMaker Unified Studio Workflows support Python and Bash operators",
-      "summary": "Amazon SageMaker Unified Studio Workflows now supports PythonOperator and BashOperator, enabling you to run custom Python functions and shell commands directly in your serverless workflows without pro...",
-      "category": "AI_ML",
-      "timestamp": "2026-09-03T15:00:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/sagemaker-workflows-python-bash/",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "768a9194ccdea9d2150fef0ec5a6b1a6589592fd",
-      "title": "Amazon MWAA adds built-in monitoring with Amazon CloudWatch",
-      "summary": "Amazon Managed Workflows for Apache Airflow (MWAA) now includes a built-in monitoring experience on the environment detail page in the AWS Management Console. A new metrics dashboard displays key Amaz...",
-      "category": "OTHER",
-      "timestamp": "2026-09-03T15:00:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/amazon-mwaa-cloudwatch-monitoring/",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "2e43d1856abdae9e8d5cab1768a48e075f96d2dd",
-      "title": "Amazon Linux 2027 is now available in public preview",
-      "summary": "Today, AWS announces the public preview of Amazon Linux 2027 (AL2027), the next version of the Amazon Linux operating system, purpose-built for cloud-native workloads on AWS with performance, scale, a...",
-      "category": "SECURITY",
-      "timestamp": "2026-09-03T08:00:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/announcing-amazon-linux-2027/",
-      "source": "AWS What's New",
-      "isNew": false
     }
   ],
   "stats": {
-    "total": 632,
+    "total": 625,
     "byCategory": {
-      "AI_ML": 107,
-      "SECURITY": 156,
-      "CONTAINERS": 31,
-      "NETWORKING": 13,
+      "SECURITY": 153,
+      "DATABASE": 76,
       "OTHER": 133,
-      "COMPUTE": 57,
+      "AI_ML": 106,
+      "CONTAINERS": 30,
+      "NETWORKING": 13,
+      "COMPUTE": 54,
       "ANALYTICS": 16,
       "STORAGE": 23,
-      "DATABASE": 75,
       "SERVERLESS": 20,
       "DEVTOOLS": 1
     },
-    "lastUpdated": "2026-12-02T07:34:49.957Z"
+    "lastUpdated": "2026-12-03T12:18:17.055Z"
   },
-  "generatedAt": "2026-12-02T07:34:49.957Z"
+  "generatedAt": "2026-12-03T12:18:17.056Z"
 }
