@@ -1,6 +1,16 @@
 {
   "announcements": [
     {
+      "id": "406ce1a17c58d534fa0930de891778fa9fe4df2e",
+      "title": "AWS Interconnect - last mile is now generally available with Megaport",
+      "summary": "Today, AWS announced the general availability of AWS Interconnect - last mile with Megaport. You can now connect your data center, branch office, or colocation facility to AWS through Megaport's netwo...",
+      "category": "NETWORKING",
+      "timestamp": "2026-12-04T22:55:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/interconnect-last-mile-ga-megaport/",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
       "id": "bc24e39c8703a9c15ed357f6ef4d6e457241ec2b",
       "title": "AWS Ops Agent code change risk analysis is now generally available",
       "summary": "AWS Ops Agent (formerly DevOps Agent) code change risk analysis is now generally available. It reviews code changes for production risks before they are deployed, using the code dependencies and appli...",
@@ -17,6 +27,16 @@
       "category": "DATABASE",
       "timestamp": "2026-12-02T16:00:00.000Z",
       "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-postgresql-branching-preview/",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
+      "id": "290cfc47726a9f1f0ce562ef1b96c8fdcc7833fa",
+      "title": "Simplify your network operations with AWS Ops Agent for networking, now available in preview",
+      "summary": "Today, AWS announces the preview of AWS Ops Agent for networking, an AWS networking specialist in AWS Ops Agent that helps you troubleshoot connectivity, strengthen network security, and improve netwo...",
+      "category": "SECURITY",
+      "timestamp": "2026-12-02T15:00:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/announcing-aws-ops-agent-for-networking-preview/",
       "source": "AWS What's New",
       "isNew": false
     },
@@ -6182,21 +6202,21 @@
     }
   ],
   "stats": {
-    "total": 618,
+    "total": 620,
     "byCategory": {
-      "SECURITY": 152,
+      "NETWORKING": 14,
+      "SECURITY": 153,
       "DATABASE": 75,
       "OTHER": 133,
       "AI_ML": 103,
       "CONTAINERS": 29,
-      "NETWORKING": 13,
       "COMPUTE": 53,
       "ANALYTICS": 16,
       "STORAGE": 23,
       "SERVERLESS": 20,
       "DEVTOOLS": 1
     },
-    "lastUpdated": "2026-12-04T10:56:16.617Z"
+    "lastUpdated": "2026-12-05T03:21:40.571Z"
   },
-  "generatedAt": "2026-12-04T10:56:16.617Z"
+  "generatedAt": "2026-12-05T03:21:40.572Z"
 }
