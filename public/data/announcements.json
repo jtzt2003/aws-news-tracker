@@ -11,6 +11,16 @@
       "isNew": false
     },
     {
+      "id": "2d5ed4bb7e11fb9339bd46643a85d0590725a14b",
+      "title": "GLM 5.4 by Z.ai is now generally available on Amazon Bedrock ",
+      "summary": "Amazon Bedrock now supports GLM 5.4 from Z.ai, a model that extends coding beyond traditional software development to tasks such as building games, creating videos, and designing 3D and mechanical mod...",
+      "category": "SECURITY",
+      "timestamp": "2026-12-04T21:43:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-glm-5-4/",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
       "id": "bc24e39c8703a9c15ed357f6ef4d6e457241ec2b",
       "title": "AWS Ops Agent code change risk analysis is now generally available",
       "summary": "AWS Ops Agent (formerly DevOps Agent) code change risk analysis is now generally available. It reviews code changes for production risks before they are deployed, using the code dependencies and appli...",
@@ -6202,10 +6212,10 @@
     }
   ],
   "stats": {
-    "total": 620,
+    "total": 621,
     "byCategory": {
       "NETWORKING": 14,
-      "SECURITY": 153,
+      "SECURITY": 154,
       "DATABASE": 75,
       "OTHER": 133,
       "AI_ML": 103,
@@ -6216,7 +6226,7 @@
       "SERVERLESS": 20,
       "DEVTOOLS": 1
     },
-    "lastUpdated": "2026-12-05T18:38:42.507Z"
+    "lastUpdated": "2026-12-06T02:59:16.100Z"
   },
-  "generatedAt": "2026-12-05T18:38:42.507Z"
+  "generatedAt": "2026-12-06T02:59:16.101Z"
 }
