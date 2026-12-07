@@ -1,6 +1,106 @@
 {
   "announcements": [
     {
+      "id": "8d577a635fb2f65a0dd73f0cd9555b3370548151",
+      "title": "AWS Direct Connect announces new location near Columbus, Ohio",
+      "summary": "Today, AWS announced a new AWS Direct Connect location at the Edged data center near Columbus, Ohio. This is the second Direct Connect location in Ohio. From this location, you can establish private, ...",
+      "category": "COMPUTE",
+      "timestamp": "2026-12-07T20:00:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-direct-connect-edged-columbus/",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
+      "id": "ec5ffeaebbe7b32176cc95cbc5824166c69702f3",
+      "title": "AWS Quick introduces usage datasets for organization-wide observability",
+      "summary": "AWS Quick now provides usage datasets that help administrators monitor adoption and resource consumption across their organization. With usage datasets, administrators can understand who uses Quick, h...",
+      "category": "STORAGE",
+      "timestamp": "2026-12-07T19:00:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-introduces-usage-datasets-organization-wide-observability/",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
+      "id": "31896eb30e5b65dc2e6b5c116bb356933f56deef",
+      "title": "AWS HealthOmics now supports up to 60K run parameters",
+      "summary": "AWS HealthOmics now supports specifying run parameters by reference using a JSON file stored in Amazon S3, enabling you to start runs with up to 60,000 Amazon S3 URIs and 100 MiB in total. This lets y...",
+      "category": "STORAGE",
+      "timestamp": "2026-12-07T17:34:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-healthomics-run-parameters-by-reference/",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
+      "id": "ed8b760057adf7b189c2d79088a38400da6b8809",
+      "title": "AWS HealthOmics now supports runtime Nextflow configuration",
+      "summary": "AWS HealthOmics now supports Nextflow configuration for private workflows at run time, enabling you to customize settings such as task retry strategies, resource allocations, and process directives at...",
+      "category": "OTHER",
+      "timestamp": "2026-12-07T17:30:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-healthomics-runtime-nextflow-configuration/",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
+      "id": "8bf943079316923046d0d7cb6e13f62c536933f1",
+      "title": "AWS HealthOmics introduces custom S3 prefixes for run outputs",
+      "summary": "Today, AWS HealthOmics adds custom output prefixes, giving you control over where run outputs land in Amazon S3. This simplifies integration of run outputs into downstream systems, eliminating the nee...",
+      "category": "STORAGE",
+      "timestamp": "2026-12-07T17:00:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-healthomics-custom-output-prefixes/",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
+      "id": "f2e0d5f90a2d398f0e67cae445291bc5052c6b40",
+      "title": "Introducing the new Amazon Bedrock console",
+      "summary": "Today, Amazon Bedrock introduces a new console that helps you build, govern, and scale generative AI applications across your organization. Redesigned for the bedrock-runtime endpoint, the new console...",
+      "category": "AI_ML",
+      "timestamp": "2026-12-07T15:43:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-new-console-runtime/",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
+      "id": "9b38d87bed54e1f445f3da3d40f27e0cffa29adc",
+      "title": "Web Search on Amazon Bedrock now available for OpenAI GPT models on the bedrock-runtime endpoint",
+      "summary": "Today, Web Search on Amazon Bedrock is available on the bedrock-runtime endpoint for all OpenAI GPT frontier models supported on Bedrock. Web Search on Amazon Bedrock already works with the bedrock-ma...",
+      "category": "AI_ML",
+      "timestamp": "2026-12-07T15:11:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/bedrock-web-search-runtime/",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
+      "id": "4c79613549d112b461a9624cee9d3d8031f9ff1d",
+      "title": "Durability for Amazon ElastiCache for Valkey is now available in the AWS European Sovereign Cloud",
+      "summary": "Durability for Amazon ElastiCache for Valkey is now available in the AWS European Sovereign Cloud (Germany) Region. With durability, you can use ElastiCache for workloads that need microsecond read la...",
+      "category": "DATABASE",
+      "timestamp": "2026-12-07T14:35:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/elasticache-durability-european-sovereign-cloud/",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
+      "id": "237e8477a41fbd9b1fc1ec2b165540b4a6632581",
+      "title": "Amazon Connect Customer now supports multilingual conversational analytics",
+      "summary": "Amazon Connect Customer now supports analytics for conversations in up to five different languages. The spoken language is automatically detected for each conversation turn, creating transcripts that ...",
+      "category": "OTHER",
+      "timestamp": "2026-12-07T08:00:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/connect-customer-multilingual-analytics/",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
+      "id": "eefefc7551c5b9ac4067beee97339cba3a5f83b0",
+      "title": "Amazon Connect Customer provides real-time conversational analytics for end-customer self-service experiences",
+      "summary": "Amazon Connect Customer now provides real-time conversational analytics for end-customer self-service experiences. Analytics include customer sentiment throughout the call which helps identify opportu...",
+      "category": "OTHER",
+      "timestamp": "2026-12-07T08:00:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/connect-real-time-analytics-self-service/",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
       "id": "406ce1a17c58d534fa0930de891778fa9fe4df2e",
       "title": "AWS Interconnect - last mile is now generally available with Megaport",
       "summary": "Today, AWS announced the general availability of AWS Interconnect - last mile with Megaport. You can now connect your data center, branch office, or colocation facility to AWS through Megaport's netwo...",
@@ -6089,144 +6189,24 @@
       "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/connect-customer-profiles-segment-events/",
       "source": "AWS What's New",
       "isNew": false
-    },
-    {
-      "id": "470b8bc45a90e6f6b63c3091b9648f98ed426a1a",
-      "title": " OpenAI GPT-6 Astra is now generally available on Amazon Bedrock",
-      "summary": "Today, AWS announces the general availability of GPT-6 Astra from OpenAI on Amazon Bedrock. The latest and most capable model from OpenAI to date, GPT-6 Astra brings deeper reasoning and judgment, pro...",
-      "category": "SECURITY",
-      "timestamp": "2026-09-08T22:49:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/openai-gpt-6-astra-on-amazon-bedrock/",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "07a37366a44290cf7db51aa1fc91debcd82f861e",
-      "title": "Amazon Timestream for InfluxDB 3 now supports custom plugins",
-      "summary": "Amazon Timestream for InfluxDB now lets you run your own custom Python plugins on the managed versions of InfluxDB 3 Core and Enterprise editions. You host your plugin code in public or private reposi...",
-      "category": "SECURITY",
-      "timestamp": "2026-09-08T21:58:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/timestream-influxdb-custom-plugins/",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "c026ccaf8797ce8376586ad75c32ed8bdb78bd24",
-      "title": "Amazon SageMaker Feature Store now supports individual feature updates to lower write latency",
-      "summary": "Amazon SageMaker Feature Store is a fully managed capability that makes it easy to compute, store, and retrieve features for training and deploying AI models. SageMaker Feature Store now supports feat...",
-      "category": "AI_ML",
-      "timestamp": "2026-09-08T21:19:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/08/sgm-feature-store-update-record/",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "d0d5ec8169eab0359e18f7a9b06ea87110ac84dc",
-      "title": "AWS Transform is now available in AWS GovCloud (US-West)",
-      "summary": "AWS Transform is now available in the AWS GovCloud (US-West) Region, enabling government agencies and regulated organizations to plan and execute large-scale migrations to AWS. With this launch, custo...",
-      "category": "OTHER",
-      "timestamp": "2026-09-08T21:00:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/aws-transform-govcloud-us-west/",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "da0493ae64334e3b21e8513f848fa5cf2a0a7559",
-      "title": "Amazon API Gateway now supports mutual TLS for backend integrations",
-      "summary": "You can now configure Amazon API Gateway REST APIs to present an AWS Certificate Manager (ACM) certificate to your backend during the TLS handshake, enabling mutual TLS (mTLS). Previously, API Gateway...",
-      "category": "SECURITY",
-      "timestamp": "2026-09-08T19:16:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/amazon-api-gateway-mutual-tls-backend/",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "b9345cbd64af21d5b9b421214aa3fc7ce0dbc6ca",
-      "title": "Amazon RDS for MariaDB now supports community MariaDB minor versions 10.6.28, 10.11.19, 11.4.13, 11.8.9, and 12.3.3",
-      "summary": "Starting today, Amazon Relational Database Service (Amazon RDS) for MariaDB now supports MariaDB minor versions 10.6.28, 10.11.19, 11.4.13, 11.8.9, and 12.3.3, the latest minors released by community ...",
-      "category": "DATABASE",
-      "timestamp": "2026-09-08T16:00:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/amazon-rds-mariadb-community-versions/",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "d7d22cb7b3cc0c800437c90012f3ac0a3b36a4f4",
-      "title": "Amazon Bedrock AgentCore Memory now supports direct ingestion to long-term memory",
-      "summary": "Amazon Bedrock AgentCore Memory now lets developers submit content directly for long-term memory extraction without persisting it as a short-term memory event. The new IngestData API accepts content, ...",
-      "category": "AI_ML",
-      "timestamp": "2026-09-08T16:00:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/agentcore-memory-direct-ingest",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "85fa0b3af7228a7c59f3e57dce3f211cdfef5567",
-      "title": "AWS HealthOmics introduces resource fallback order for WDL workflows ",
-      "summary": "Today, AWS HealthOmics introduces the resource fallback directive, enabling you to define an ordered list of preferred accelerator types, including an option to fallback to CPU instances, for tasks in...",
-      "category": "COMPUTE",
-      "timestamp": "2026-09-08T16:00:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/aws-healthomics-resourcefallback-wdl/",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "518aeface0b33ad50782ba0d534c4d2eeafac0b9",
-      "title": "Dynamic Image Transformation for Amazon CloudFront adds four new features",
-      "summary": "Today, AWS announced four new features for Dynamic Image Transformation for Amazon CloudFront (DIT). Customers can now use enhanced smart cropping with custom label detection and advanced composition ...",
-      "category": "AI_ML",
-      "timestamp": "2026-09-08T14:32:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/08/dynamic-image-transfromation-adds-new-features/",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "3fd539731f7bb4029f81c0ac48031591d8fed392",
-      "title": "AWS Builder ID adds recovery options and multi-factor authentication for third-party logins",
-      "summary": "AWS Builder ID, your personal profile for accessing AWS applications including AWS Builder Center, AWS Training and Certification, Amazon Quick and Kiro, now offers new ways to protect and recover you...",
-      "category": "OTHER",
-      "timestamp": "2026-09-08T08:00:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/aws-builder-id-recovery-mfa-third-party/",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "af3e3d42ecb5f638fba36f45e06266599ddb9456",
-      "title": "AWS announces Nx Plugin for AWS for scaffolding full-stack applications",
-      "summary": "Version 1.0 of the Nx Plugin for AWS, an open source toolkit for scaffolding full-stack applications on AWS, is now available. AI assistants can stand up an application on AWS in minutes, but rarely g...",
-      "category": "SECURITY",
-      "timestamp": "2026-09-08T08:00:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/nx-plugin-for-aws/",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "9c9d59348926b416ba049f15f4719e93944f5876",
-      "title": "Amazon RDS now supports the latest CU and GDR updates for Microsoft SQL Server",
-      "summary": "Amazon Relational Database Service (Amazon RDS) for SQL Server now supports the latest Cumulative Updates (CU) and General Distribution Release (GDR) updates for Microsoft SQL Server. This release inc...",
-      "category": "DATABASE",
-      "timestamp": "2026-09-08T07:30:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/08/amazon-rds-supports-latest-cu-gdr-microsoft-sql-server/",
-      "source": "AWS What's New",
-      "isNew": false
     }
   ],
   "stats": {
-    "total": 621,
+    "total": 619,
     "byCategory": {
-      "NETWORKING": 14,
-      "SECURITY": 154,
-      "DATABASE": 75,
-      "OTHER": 133,
-      "AI_ML": 103,
-      "CONTAINERS": 29,
       "COMPUTE": 53,
+      "STORAGE": 26,
+      "OTHER": 134,
+      "AI_ML": 102,
+      "DATABASE": 74,
+      "NETWORKING": 14,
+      "SECURITY": 150,
+      "CONTAINERS": 29,
       "ANALYTICS": 16,
-      "STORAGE": 23,
       "SERVERLESS": 20,
       "DEVTOOLS": 1
     },
-    "lastUpdated": "2026-12-07T03:00:51.373Z"
+    "lastUpdated": "2026-12-07T23:37:46.304Z"
   },
-  "generatedAt": "2026-12-07T03:00:51.373Z"
+  "generatedAt": "2026-12-07T23:37:46.304Z"
 }
