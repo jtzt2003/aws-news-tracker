@@ -1,6 +1,86 @@
 {
   "announcements": [
     {
+      "id": "67092313a872665b1f5d052b0dfb852b820ec9aa",
+      "title": "Amazon Connect Customer supports information extraction for customer emails",
+      "summary": "Amazon Connect Customer automatically extracts key details from customer emails and their attachments so you can prioritize urgent requests, route emails to the right team, and resolve customer issues...",
+      "category": "OTHER",
+      "timestamp": "2026-12-08T20:15:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/connect-email-extraction/",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
+      "id": "f2fa77385069438216d188c3d4e19525ac6c2496",
+      "title": "Amazon RDS for MySQL announces Amazon RDS Extended Support minor versions 5.7.44-rds.20261202 and 8.0.46-rds.20261202",
+      "summary": "Amazon Relational Database Service (RDS) for MySQL announces Amazon RDS Extended Support minor versions 5.7.44-rds.20261202 and 8.0.46-rds.20261202. For more details, refer to the Amazon RDS for MySQL...",
+      "category": "DATABASE",
+      "timestamp": "2026-12-08T17:00:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-mysql-extended-support-minor-5744-8046-rds/",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
+      "id": "3117ebd322b5386d71b2c98c0ba10961391dc787",
+      "title": "Amazon Aurora now supports PostgreSQL 19.0 in the Amazon RDS Database Preview Environment",
+      "summary": "Starting today, Amazon Aurora PostgreSQL-Compatible Edition 19.0 is available in the Amazon RDS Database Preview Environment, allowing you to evaluate PostgreSQL 19.0 on Amazon Aurora PostgreSQL-Compa...",
+      "category": "SECURITY",
+      "timestamp": "2026-12-08T17:00:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-aurora-postgresql-19-rds-database-preview/",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
+      "id": "e39d1fd2c183daa03df0d1887af8abddfd813094",
+      "title": "AWS Organizations introduces one-time passcode verification for accepting account invitations",
+      "summary": "AWS Organizations now supports one-time passcode (OTP) verification for accepting account invitations. With OTP verification, an account joins an organization only after someone with access to the acc...",
+      "category": "OTHER",
+      "timestamp": "2026-12-08T08:00:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-orgs-one-time-passcode-verification/",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
+      "id": "44f91912226ae790ad96674955135cbc33a8c1cd",
+      "title": "AWS Security Token Service (AWS STS) now supports additional controls for OpenID Connect (OIDC) federation via the AssumeRoleWithWebIdentity API",
+      "summary": "AWS Security Token Service (AWS STS) now supports additional controls for OpenID Connect (OIDC) federation via the AssumeRoleWithWebIdentity API. With these controls, your identity provider (IdP) can ...",
+      "category": "SECURITY",
+      "timestamp": "2026-12-08T08:00:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/sts-oidc-federation-controls/",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
+      "id": "ca4ad1c516834f9abd78e4a1825f3bd0fcffcf71",
+      "title": "Amazon S3 Tables now support CloudWatch metrics for table replication",
+      "summary": "Amazon S3 Tables now support Amazon CloudWatch metrics for table replication, so you can track how up to date each replica table is, with metrics updated every minute. With Amazon S3 Tables replicatio...",
+      "category": "STORAGE",
+      "timestamp": "2026-12-08T08:00:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/s3-tables-cloudwatch-metrics/",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
+      "id": "b6f4442709ada9d64e5777429bcef1e2afaf9fc0",
+      "title": "AWS HealthOmics now supports flexible accelerator selection",
+      "summary": "AWS HealthOmics private workflows now support flexible accelerator selection, allowing you to specify multiple accelerator types and a range of resource requirements for a task, rather than a single a...",
+      "category": "COMPUTE",
+      "timestamp": "2026-12-08T08:00:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/healthomics-flexible-accelerator-selection/",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
+      "id": "f6abbe5ccc5782690080632faf86da37fd9b2715",
+      "title": "Amazon MSK Express brokers now support Apache Kafka DeleteRecords API",
+      "summary": "Amazon Managed Streaming for Apache Kafka (Amazon MSK) now supports the DeleteRecords API on Express brokers. DeleteRecords API allows applications to delete records before a specified offset in a top...",
+      "category": "ANALYTICS",
+      "timestamp": "2026-12-07T22:21:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/msk-express-deleterecords-api/",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
       "id": "8d577a635fb2f65a0dd73f0cd9555b3370548151",
       "title": "AWS Direct Connect announces new location near Columbus, Ohio",
       "summary": "Today, AWS announced a new AWS Direct Connect location at the Edged data center near Columbus, Ohio. This is the second Direct Connect location in Ohio. From this location, you can establish private, ...",
@@ -6099,114 +6179,24 @@
       "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/aws-elemental-mediatailor-low-latency-hls-ad-insertion",
       "source": "AWS What's New",
       "isNew": false
-    },
-    {
-      "id": "814486cbf9e4654e61f44d15edafd24da804c086",
-      "title": "Amazon Connect Customer now lets you set specific capacity limits for different types of Tasks and Emails",
-      "summary": "Amazon Connect Customer now gives contact center managers the ability to set specific capacity limits for different kinds of work. Previously, concurrency settings were applied at the channel level so...",
-      "category": "OTHER",
-      "timestamp": "2026-09-09T21:00:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/amazon-connect-capacity-limits/",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "a521af762750fe617cc01d7a9cbba52e8520e8bb",
-      "title": "AWS Transform for .NET modernization is now generally available via CLI",
-      "summary": "Today, AWS announced the general availability of an AWS-managed transformation for .NET modernization in AWS Transform custom that you can trigger with a single one-line CLI command. You can run this ...",
-      "category": "OTHER",
-      "timestamp": "2026-09-09T20:00:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/aws-transform-dotnet-cli",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "680ca3a24cac8944d6431b8e2f4e138fce49edbb",
-      "title": "AWS Lambda now supports Graviton5-powered EC2 instances on Lambda Managed Instances ",
-      "summary": "AWS Lambda now supports AWS Graviton5-powered C9g, C9gd, M9g, and M9gd instances on Lambda Managed Instances. You can now run your Lambda functions on the latest generation of Graviton processors, del...",
-      "category": "SERVERLESS",
-      "timestamp": "2026-09-09T18:00:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/aws-lambda-graviton5-ec2/",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "ff4bb66b3c4a585e7b351660898dfaeb766dc0cf",
-      "title": "AWS Lambda now supports 90-minute function timeout on Lambda Managed Instances",
-      "summary": "AWS Lambda now supports a 90-minute function timeout for asynchronous and event source mapping (ESM) invocations on Lambda Managed Instances (LMI), a 6x increase from the previous 15-minute limit. You...",
-      "category": "SERVERLESS",
-      "timestamp": "2026-09-09T18:00:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/aws-lambda-90-minute-function/",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "86c9f09bead6b1eadb00af36ee8a6cb98945c39b",
-      "title": "Amazon Bedrock Managed Knowledge Base adds APIs and console support for debugging document-level access control",
-      "summary": "AWS announces the CheckIngestedDocumentAcl and GetIngestedDocumentAcl APIs for Amazon Bedrock Managed Knowledge Base, giving customers a self-service way to debug document access issues and audit docu...",
-      "category": "AI_ML",
-      "timestamp": "2026-09-09T16:03:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/amazon-bedrock-knowledge-base-debugging-document-access-control/",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "38015b6cdeead93a37603f2a9594197f8e1a07c5",
-      "title": "Amazon Bedrock Managed Knowledge Base now supports Confluence Data Center as a native data source connector",
-      "summary": "AWS announces the Confluence Data Center data source connector for Amazon Bedrock Managed Knowledge Base, a fully managed retrieval-augmented generation (RAG) service. Customers running self-hosted Co...",
-      "category": "AI_ML",
-      "timestamp": "2026-09-09T14:19:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/amazon-bedrock-managed-knowledge-base-confluence-data-center-native-data-source-connector/",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "4613fe8f38f4763256cdd34d454739819ff717cc",
-      "title": "Amazon EBS Volume Clones now supports copying volumes across accounts",
-      "summary": "Amazon Elastic Block Store (Amazon EBS) Volume Clones now supports copying EBS volumes across AWS accounts with re-encryption. You can copy EBS volumes to any AWS account, re-encrypting with an AWS Ke...",
-      "category": "SECURITY",
-      "timestamp": "2026-09-09T10:00:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/ebs-volume-clones-cross-account-copy/",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "02e2c381f1ebe8dc6e40faab3acf499f17020a51",
-      "title": "AWS Systems Manager now diagnoses more issues that cause EC2 instances to be unmanaged",
-      "summary": "Today, AWS Systems Manager extends its diagnosis capability to identify six additional categories of issues that can prevent Amazon EC2 instances and hybrid-activated nodes from becoming managed by Sy...",
-      "category": "COMPUTE",
-      "timestamp": "2026-09-09T08:00:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/systems-manager-diagnoses-ec2-unmanaged/",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "a418ebacc78592557115f32ff3953c7aa4489956",
-      "title": "Amazon Connect Customer Profiles now sends events when customers enter or exit segments",
-      "summary": "Amazon Connect Customer Profiles now sends segment membership events, providing the ability to receive real-time and scheduled notifications when customer profiles enter or exit a segment, such as hig...",
-      "category": "ANALYTICS",
-      "timestamp": "2026-09-09T08:00:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/connect-customer-profiles-segment-events/",
-      "source": "AWS What's New",
-      "isNew": false
     }
   ],
   "stats": {
-    "total": 619,
+    "total": 618,
     "byCategory": {
-      "COMPUTE": 53,
-      "STORAGE": 26,
       "OTHER": 134,
-      "AI_ML": 102,
-      "DATABASE": 74,
-      "NETWORKING": 14,
-      "SECURITY": 150,
-      "CONTAINERS": 29,
+      "DATABASE": 75,
+      "SECURITY": 151,
+      "STORAGE": 27,
+      "COMPUTE": 53,
       "ANALYTICS": 16,
-      "SERVERLESS": 20,
+      "AI_ML": 100,
+      "NETWORKING": 14,
+      "CONTAINERS": 29,
+      "SERVERLESS": 18,
       "DEVTOOLS": 1
     },
-    "lastUpdated": "2026-12-07T23:37:46.304Z"
+    "lastUpdated": "2026-12-08T21:46:30.345Z"
   },
-  "generatedAt": "2026-12-07T23:37:46.304Z"
+  "generatedAt": "2026-12-08T21:46:30.345Z"
 }
