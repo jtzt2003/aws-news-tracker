@@ -1,6 +1,76 @@
 {
   "announcements": [
     {
+      "id": "eb1955d6d81e2bd568f9e092ef17259eca6fa2e0",
+      "title": "You can now talk with AWS Quick (Preview)",
+      "summary": "You can now have a spoken conversation with AWS Quick about your calendar, email, and messages on desktop and mobile, in preview. This update is built for moments when you need answers and typing isn’...",
+      "category": "OTHER",
+      "timestamp": "2026-12-09T18:44:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-talk-preview/",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
+      "id": "42cd70203eadfde66edd589f85fa9231e7f1bb9b",
+      "title": "Amazon Redshift simplifies federated permissions setup across multiple warehouses",
+      "summary": "Amazon Redshift now simplifies federated permissions setup and supports trusted identity propagation (TIP) across warehouses. With this simplified setup, you register a warehouse to use federated perm...",
+      "category": "DATABASE",
+      "timestamp": "2026-12-09T18:06:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/redshift-federated-permissions-multi-warehouse",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
+      "id": "eb8998ebd02312ada086241ac94d85acab721ef3",
+      "title": "AWS Transform now validates modernized .NET applications (Preview)",
+      "summary": "Today, AWS announced the preview of validation capabilities for .NET modernization in AWS Transform. AWS Transform now checks that a transformed application behaves like the original by running three ...",
+      "category": "OTHER",
+      "timestamp": "2026-12-09T17:00:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/atx-dotnet-validation",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
+      "id": "51eba5034345233e5876dd27a60444531fa81c4a",
+      "title": "AWS Workload Credentials Provider now supports Region failover for AWS Secrets Manager",
+      "summary": "The AWS Workload Credentials Provider now supports Region failover, improving availability for applications that use AWS Secrets Manager during Regional disruptions or throttling. If your primary Regi...",
+      "category": "SECURITY",
+      "timestamp": "2026-12-09T08:00:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-workload-credentials-provider-failover/",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
+      "id": "e3c31d04fd54f07662c91ccb15addae4f90cc902",
+      "title": "AWS Direct Connect announces maintenance signaling BGP communities",
+      "summary": "AWS Direct Connect now signals planned maintenance events using BGP communities, giving customers an explicit trigger to fail over traffic before routes are withdrawn. Previously, Direct Connect prepe...",
+      "category": "NETWORKING",
+      "timestamp": "2026-12-09T08:00:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/direct-connect-maintenance-bgp/",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
+      "id": "9e848a0abb37d1da4b2cd423fcbe488991d66252",
+      "title": "Amazon RDS for SQL Server supports BYOM major version upgrade and Developer Edition snapshot restore",
+      "summary": "Amazon Relational Database Service (Amazon RDS) for SQL Server now supports major version upgrades for Bring Your Own Media (BYOM) instances. You can also now restore snapshots from License Included i...",
+      "category": "DATABASE",
+      "timestamp": "2026-12-09T08:00:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/rds-sql-server-byom-and-developer-edition-enhancements/",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
+      "id": "caa53195a00ca1596034b690a1b7e7b21bef15f0",
+      "title": "Amazon EKS Cluster Insights now provides CA rotation worker node status",
+      "summary": "Amazon Elastic Kubernetes Service (Amazon EKS) now includes a cluster insight that shows whether your worker nodes are ready for a certificate authority (CA) rotation. Cluster Insights automatically s...",
+      "category": "CONTAINERS",
+      "timestamp": "2026-12-09T08:00:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/eks-cluster-insights-ca-rotation-status/",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
       "id": "a92ec7f2683b0f0a0b90bb8b3f81089783cf0865",
       "title": "Amazon RDS for Oracle now supports October 2026 Release Update and Supplemental Patch Bundle",
       "summary": "Amazon Relational Database Service (Amazon RDS) for Oracle now supports the Oracle October 2026 Release Update (RU) for Oracle Database versions 19c, 21c, and 26ai, and the corresponding Supplemental ...",
@@ -6079,174 +6149,24 @@
       "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/amazon-rds-oracle-supports-spatial-patch-bundle-jul-2026-ru/",
       "source": "AWS What's New",
       "isNew": false
-    },
-    {
-      "id": "c66a9ec19989597ffa0af7cc2372308df7eca935",
-      "title": "AWS Lambda recursive loop detection is now available in Europe Sovereign Cloud",
-      "summary": "AWS Lambda recursive loop detection is now supported for functions running in Europe Sovereign Cloud. Recursive loop detection automatically detects and stops recursive invocations between Lambda func...",
-      "category": "SERVERLESS",
-      "timestamp": "2026-09-10T20:00:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/lambda-recursion-europe-sovereign-cloud",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "b523fa728850a25b2a66d383e1a03f7685b8553c",
-      "title": "AWS Transform for .NET now generates unit tests for modernized code",
-      "summary": "Today, AWS announced that AWS Transform for .NET can automatically generate unit tests for the code it modernizes. When enabled, AWS Transform generates unit tests that target the testable classes in ...",
-      "category": "OTHER",
-      "timestamp": "2026-09-10T20:00:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/aws-transform-net-unit-tests",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "b65b847026581da922f57c4231b76d6688afbfeb",
-      "title": "Amazon API Gateway now supports 1 MB execution logs with configurable delivery destinations",
-      "summary": "Amazon API Gateway now supports configurable delivery destinations and larger log events for REST API execution logs. Previously, execution logs were delivered to a single API Gateway-managed CloudWat...",
-      "category": "STORAGE",
-      "timestamp": "2026-09-10T20:00:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/amazon-api-gateway-1-mb-execution-logs/",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "1f7848b9df3e550872685462abfb28ff7e428b7a",
-      "title": "AWS Lambda durable functions integrates with Pydantic AI",
-      "summary": "Today, AWS Lambda durable functions announces an integration with Pydantic AI, an open source framework for building AI agents in Python. AWS Lambda durable functions saves your Pydantic AI agent's pr...",
-      "category": "SERVERLESS",
-      "timestamp": "2026-09-10T18:45:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/aws-lambda-durable-pydantic-ai/",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "e48917f20845ce3d0bdb0e81dbe7297d9d1e9364",
-      "title": "Amazon MQ now supports RabbitMQ 4.3",
-      "summary": "Amazon MQ now supports RabbitMQ version 4.3 which adds quorum queue feature enhancements such as compaction, increased priority levels, native delayed retries, and graceful consumer timeouts. RabbitMQ...",
-      "category": "COMPUTE",
-      "timestamp": "2026-09-10T18:08:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/amazon-mq-rabbitmq-43/",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "f47731fa79a648b85fccbcb62d7c7708fdb38a63",
-      "title": "Announcing second-generation single-rack AWS Outposts ",
-      "summary": "Today, AWS announces the general availability of second-generation single-rack AWS Outposts, a self-contained 42U rack that integrates compute, storage and networking into a single compact unit purpos...",
-      "category": "SECURITY",
-      "timestamp": "2026-09-10T17:58:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/single-rack-aws-outposts/",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "74b9ba53fe9b07405f2db6782ad6de0a1d8d241f",
-      "title": "Amazon OpenSearch Serverless is now available on v0 by Vercel",
-      "summary": "You can now build full-stack search and AI applications in minutes using Amazon OpenSearch Serverless on v0 by Vercel, an AI-powered platform that transforms your ideas into production-ready web appli...",
-      "category": "ANALYTICS",
-      "timestamp": "2026-09-10T17:00:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/amazon-opensearch-serverless-available-V0-vercel/",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "01ced9c1112f90dc008718eb10134e6b8b9213ce",
-      "title": "Amazon ECS expands IAM condition key support for RunTask and StartTask APIs",
-      "summary": "Amazon Elastic Container Service (Amazon ECS) now supports the IAM condition keys for CPU and memory resources on the RunTask and StartTask APIs. Administrators can use these keys to enforce consisten...",
-      "category": "CONTAINERS",
-      "timestamp": "2026-09-10T16:52:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/amazon-ecs-expands-condition-key-support/",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "7afbae0cb59ea025165341fe692b6ac6d7a1a93b",
-      "title": "Amazon Redshift RG instances now available in Europe (Zurich) Region",
-      "summary": "Amazon Redshift RG instances, powered by AWS Graviton processors, are now available in the AWS Europe (Zurich) Region. RG instances deliver better performance, running data warehouse and data lake wor...",
-      "category": "DATABASE",
-      "timestamp": "2026-09-10T16:00:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/amazon-redshift-rg-available-zurich",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "ec233bd1563526dc1f918be3e3a90b632c38245f",
-      "title": "Amazon CloudWatch now supports network health indicator for TGW inter-Region peering using synthetic monitors",
-      "summary": "With synthetic monitors in Amazon CloudWatch Network Monitoring, you can now determine whether a network performance issue on a path that crosses an AWS Transit Gateway inter-Region peering connection...",
-      "category": "NETWORKING",
-      "timestamp": "2026-09-10T11:00:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/cloudwatch-network-monitoring-tgw-support/",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "2885a35707d8c75ba78f64901992180f53385341",
-      "title": "AWS Elemental MediaLive adds support for A/B forensic watermarking",
-      "summary": "AWS Elemental MediaLive now supports A/B forensic watermarking, enabling content owners to trace the source of unauthorized redistribution of live video content. A single MediaLive channel produces tw...",
-      "category": "NETWORKING",
-      "timestamp": "2026-09-10T08:00:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/medialive-ab-forensic-watermarking/",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "96f9d95bb8162cf4a7f54bbaab94d1a122962289",
-      "title": "AWS Elemental MediaTailor now offers Yield Optimization to automatically fill ad breaks with Amazon Ads demand",
-      "summary": "AWS Elemental MediaTailor now offers Yield Optimization, a new capability that automatically monetizes unused ad inventory with Amazon Ads demand during server-side ad insertion (SSAI) for livestreams...",
-      "category": "OTHER",
-      "timestamp": "2026-09-10T08:00:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/mediatailor-yield-optimization/",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "567f3169ab59914eeca392d9a46ade0197d6735b",
-      "title": "AWS Elemental Inference now generates contextual metadata from live video in real time",
-      "summary": "AWS Elemental Inference now generates contextual metadata from live video streams in real time, using AI to produce scene-level intelligence without custom machine learning infrastructure. The new cap...",
-      "category": "AI_ML",
-      "timestamp": "2026-09-10T08:00:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/elemental-inference-contextual-metadata/",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "e3f1682f86086ebbcfb100be1f0506ba261bed5b",
-      "title": "AWS Elemental introduces Dynamic Multiview for live video",
-      "summary": "AWS Elemental MediaPackage now offers Dynamic Multiview, a server-side capability that composes multiple live video sources into viewer-selected tiled layouts on demand. Content providers can deliver ...",
-      "category": "OTHER",
-      "timestamp": "2026-09-10T08:00:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/aws-elemental-dynamic-multiview-video/",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "f2247371e29cf2d7ee9807ededdddcd938213cfb",
-      "title": "AWS Elemental MediaTailor now supports Low-Latency HLS ad insertion",
-      "summary": "AWS Elemental MediaTailor now supports Low-Latency HTTP Live Streaming (LL-HLS) ad insertion using HLS Interstitials. MediaTailor is a channel assembly and personalized ad insertion service for video ...",
-      "category": "OTHER",
-      "timestamp": "2026-09-10T08:00:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/aws-elemental-mediatailor-low-latency-hls-ad-insertion",
-      "source": "AWS What's New",
-      "isNew": false
     }
   ],
   "stats": {
-    "total": 623,
+    "total": 615,
     "byCategory": {
+      "OTHER": 133,
+      "DATABASE": 77,
       "SECURITY": 152,
-      "OTHER": 135,
-      "STORAGE": 28,
-      "DATABASE": 76,
-      "COMPUTE": 54,
-      "ANALYTICS": 16,
-      "AI_ML": 100,
-      "NETWORKING": 14,
+      "NETWORKING": 13,
       "CONTAINERS": 29,
-      "SERVERLESS": 18,
+      "STORAGE": 27,
+      "COMPUTE": 53,
+      "ANALYTICS": 15,
+      "AI_ML": 99,
+      "SERVERLESS": 16,
       "DEVTOOLS": 1
     },
-    "lastUpdated": "2026-12-09T06:28:28.127Z"
+    "lastUpdated": "2026-12-10T00:37:19.041Z"
   },
-  "generatedAt": "2026-12-09T06:28:28.128Z"
+  "generatedAt": "2026-12-10T00:37:19.042Z"
 }
