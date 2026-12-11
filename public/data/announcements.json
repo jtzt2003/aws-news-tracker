@@ -1,6 +1,106 @@
 {
   "announcements": [
     {
+      "id": "03975967f9d6f735c2bb422505d65a5201a62ef5",
+      "title": "Amazon OpenSearch Service supports intelligent ingestion of structured data from Amazon S3",
+      "summary": "Amazon OpenSearch Service managed domains now support intelligent ingestion for structured data in Amazon S3. Intelligent ingestion is a native capability that makes data searchable in your domain wit...",
+      "category": "STORAGE",
+      "timestamp": "2026-12-10T21:22:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-opensearch-intelligent-ingestion-domain-structured-data-s3",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
+      "id": "31ac849bd2b79094dbf420490d0ae481d73180d6",
+      "title": "AWS Quick is now available in the South America (São Paulo) Region",
+      "summary": "You can now use AWS Quick in the South America (São Paulo) Region. In this Region, business teams now get chat, research, agents, and spaces, alongside the dashboards already available there.\n \nAsk qu...",
+      "category": "OTHER",
+      "timestamp": "2026-12-10T19:57:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-available-in-south-america-sao-paulo-region/",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
+      "id": "99372ab53ddb94581737dbe27c0bceb821e3fd78",
+      "title": "AWS Quick is now available in the Asia Pacific (Mumbai) Region ",
+      "summary": "You can now use AWS Quick in the Asia Pacific (Mumbai) Region. In this Region, business teams now get chat, research, agents, and spaces, alongside the dashboards already available there.\n \nAsk questi...",
+      "category": "OTHER",
+      "timestamp": "2026-12-10T19:52:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-asia-pacific-mumbai-region/",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
+      "id": "72fc8758c7626a6853c8b85e0ed5ce384b65089e",
+      "title": "AWS Quick is now available in the Europe (Paris) Region ",
+      "summary": "You can now use AWS Quick in the Europe (Paris) Region. In this Region, business teams now get chat, research, agents, and spaces, alongside the dashboards already available there.\n \nAsk questions acr...",
+      "category": "OTHER",
+      "timestamp": "2026-12-10T19:46:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-available-europe-paris-region/",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
+      "id": "3be17e02e36ff8d041fedbbcf5de8c4fc97690e1",
+      "title": "AWS Advanced Rust Driver Wrapper is generally available",
+      "summary": "The Amazon Web Services (AWS) Advanced Rust Driver Wrapper is now generally available for use with Amazon RDS and Amazon Aurora PostgreSQL and MySQL-compatible databases. This advanced database driver...",
+      "category": "SECURITY",
+      "timestamp": "2026-12-10T19:00:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-rust-driver-wrapper-ga/",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
+      "id": "b274c6872abf7f350cc670f658ee38710a7e85cf",
+      "title": "Amazon Neptune announces NeptuneMemory, open source persistent memory for AI agents",
+      "summary": "Today we are announcing the release of NeptuneMemory, an open source, graph-based memory system that gives AI agents long-term memory across sessions, teams, and projects. Most agents start every sess...",
+      "category": "DATABASE",
+      "timestamp": "2026-12-10T17:07:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/neptunememory-amazon-neptune/",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
+      "id": "682714492c35c36eb85722864a54327820a32ded",
+      "title": "Amazon Aurora DSQL now supports point-in-time recovery",
+      "summary": "Amazon Aurora DSQL is a serverless, distributed SQL database built for the highest levels of availability and virtually unlimited scale. With point-in-time recovery (PITR), you can now restore your Au...",
+      "category": "DATABASE",
+      "timestamp": "2026-12-10T08:00:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-point-in-time-recovery/",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
+      "id": "dd38dbe3075aa21acd0065cfa733f0883ed66843",
+      "title": "Route 53 Resolver endpoints is now  available on Second Generation Outpost",
+      "summary": "Amazon Route 53 Resolver endpoints are now available on multi-rack second-generation AWS Outposts racks. Enabling managed DNS resolution between your Outpost and your on-premises network, and it runs ...",
+      "category": "COMPUTE",
+      "timestamp": "2026-12-10T08:00:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/route-53-resolver-outpost-gen-2/",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
+      "id": "de2ef6b9619fa6c49f9b9de369d57b6731fadcbf",
+      "title": "AWS Marketplace now supports Tax collection and self-service tax management for sellers in Colombia",
+      "summary": "AWS Marketplace now collects Colombian value added tax (IVA) on professional services purchases between buyers and sellers in Colombia. When buyers and sellers transact through AWS Marketplace, applic...",
+      "category": "OTHER",
+      "timestamp": "2026-12-10T08:00:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-marketplace-colombia-tax-collection/",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
+      "id": "61c71bf54a869b67d7b1ccaf0df571968dd5e6c9",
+      "title": "Amazon SES introduces Autonomous Replies to enable AI-powered email conversations",
+      "summary": "Amazon Simple Email Service (Amazon SES) today announces Autonomous Replies, a new capability that enables businesses to transform email communications into intelligent, two-way conversations powered ...",
+      "category": "AI_ML",
+      "timestamp": "2026-12-10T08:00:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-autonomous-replies/",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
       "id": "eb1955d6d81e2bd568f9e092ef17259eca6fa2e0",
       "title": "You can now talk with AWS Quick (Preview)",
       "summary": "You can now have a spoken conversation with AWS Quick about your calendar, email, and messages on desktop and mobile, in preview. This update is built for moments when you need answers and typing isn’...",
@@ -6079,94 +6179,24 @@
       "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/medialive-pipeline-locking/",
       "source": "AWS What's New",
       "isNew": false
-    },
-    {
-      "id": "fc6c776d2a4a35c7cdf463a46fbc11b21c275cc0",
-      "title": "Amazon EC2 X2idn instances are now available in Asia Pacific (Hong Kong)",
-      "summary": "Memory-optimized Amazon Elastic Compute Cloud (Amazon EC2) X2idn instances are now available in Asia Pacific (Hong Kong) Region. These instances, powered by 3rd generation Intel Xeon Scalable Processo...",
-      "category": "COMPUTE",
-      "timestamp": "2026-09-11T18:35:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/ec2-x2idn-asia-pacific-hong-kong/",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "0af2c62e5eb1b8d0ad281d38db8240613348bd9e",
-      "title": "Amazon SageMaker HyperPod now supports model caching for faster inference autoscaling and reduced cold starts",
-      "summary": "Amazon SageMaker HyperPod now supports model caching, an inference optimization that pre-loads model weights and container images onto cluster nodes so pods start in seconds instead of minutes.\n \nWhen...",
-      "category": "AI_ML",
-      "timestamp": "2026-09-11T18:25:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/sgm-hyperpod-model-caching-inf/",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "7107ac05ff9f94eecfb765a59dd1a5bc9811390d",
-      "title": "AWS Lambda now supports direct read configuration for Amazon S3 Files",
-      "summary": "AWS Lambda now supports direct read configuration for Amazon S3 Files, letting you configure which storage your functions read from: S3 Files high-performance storage or your S3 bucket. With this laun...",
-      "category": "SERVERLESS",
-      "timestamp": "2026-09-11T17:00:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/aws-lambda-direct-read-s3files/",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "f5cd66b38ec00f45a8afd3addec47751e839e5ea",
-      "title": "Amazon Bedrock Managed Knowledge Base now supports multimodal embeddings for video, audio, and image content with TwelveLabs Marengo 3.0",
-      "summary": "AWS announces the availability of TwelveLabs Marengo 3.0 as an embedding model in Amazon Bedrock Managed Knowledge Base, enabling customers to create multimodal embeddings for video, audio, and image ...",
-      "category": "SECURITY",
-      "timestamp": "2026-09-11T15:13:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/amazon-bedrock-managed-knowledge-base-multimodal-embeddings-twelvelabs-marengo/",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "95806c01d53c8c8c06768c648589bb70c96288f9",
-      "title": "AWS HealthOmics now publishes real-time run metrics to Amazon CloudWatch ",
-      "summary": "AWS HealthOmics now publishes real-time run metrics to Amazon CloudWatch, giving you visibility into workflow resource utilization as runs execute. The 14 new run metrics span CPU and GPU usage, memor...",
-      "category": "OTHER",
-      "timestamp": "2026-09-11T15:00:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/aws-healthomics-realtime-run-metrics/",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "9ebde43eae5f2cf1ce525361952322464176e08c",
-      "title": "AWS DevOps Agent adds support for bidirectional Slack communication ",
-      "summary": "AWS DevOps Agent now enables engineers to manage production operations across AWS, multicloud, and on-premises environments with the complete investigation lifecycle directly within Slack. Previously,...",
-      "category": "OTHER",
-      "timestamp": "2026-09-11T15:00:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/aws-devops-agent-bidirectional-slack-communication",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "9cfc96a6df4e2b473a5d52f208a309c36acc9c59",
-      "title": "Amazon RDS for Oracle now supports Supplemental Patch Bundle for July 2026 Release Update ",
-      "summary": "Amazon Relational Database Service (Amazon RDS) for Oracle now supports the Supplemental Patch Bundle (SPB) for the July 2026 Release Update (RU) for Oracle Database version 19c and 26ai. \n \nStarting ...",
-      "category": "DATABASE",
-      "timestamp": "2026-09-11T07:12:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/amazon-rds-oracle-supports-spatial-patch-bundle-jul-2026-ru/",
-      "source": "AWS What's New",
-      "isNew": false
     }
   ],
   "stats": {
-    "total": 615,
+    "total": 618,
     "byCategory": {
-      "OTHER": 133,
-      "DATABASE": 77,
+      "STORAGE": 28,
+      "OTHER": 135,
       "SECURITY": 152,
+      "DATABASE": 78,
+      "COMPUTE": 53,
+      "AI_ML": 99,
       "NETWORKING": 13,
       "CONTAINERS": 29,
-      "STORAGE": 27,
-      "COMPUTE": 53,
       "ANALYTICS": 15,
-      "AI_ML": 99,
-      "SERVERLESS": 16,
+      "SERVERLESS": 15,
       "DEVTOOLS": 1
     },
-    "lastUpdated": "2026-12-10T00:37:19.041Z"
+    "lastUpdated": "2026-12-11T03:03:09.482Z"
   },
-  "generatedAt": "2026-12-10T00:37:19.042Z"
+  "generatedAt": "2026-12-11T03:03:09.482Z"
 }
