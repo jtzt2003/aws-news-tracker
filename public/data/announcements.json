@@ -1,6 +1,76 @@
 {
   "announcements": [
     {
+      "id": "dad46e7e94ee0f6045ccd5ddcff9c94648ef8943",
+      "title": "OpenAI GPT-6.3 Astra is generally available on Amazon Bedrock",
+      "summary": "Today, AWS announces the general availability of OpenAI GPT-6.3 Astra, the new flagship model for complex coding, visual design, and professional work, on Amazon Bedrock. The successor to GPT-6.2 Astr...",
+      "category": "AI_ML",
+      "timestamp": "2026-12-11T18:54:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-gpt-6-3-astra-on-amazon-bedrock/",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
+      "id": "adb02e18fb97038daca8d1fe202ec108bcd56cff",
+      "title": "Amazon Aurora DSQL now supports AWS CloudFormation for CDC streams",
+      "summary": "Amazon Aurora DSQL now supports AWS CloudFormation for change data capture (CDC) streams. With the new AWS::DSQL::Stream resource, you can manage CDC streams as code, in the same stack as your cluster...",
+      "category": "SECURITY",
+      "timestamp": "2026-12-11T16:56:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-cloudformation-cdc-streams/",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
+      "id": "4e77d1677110e1a6f17894f8ee7bdbe381125660",
+      "title": "Amazon RDS for SQL Server and Oracle now support cross-Region automated backups on additional storage volumes",
+      "summary": "Amazon RDS for SQL Server and Amazon RDS for Oracle now support cross-Region automated backups for DB instances that use additional storage volumes. Cross-Region automated backups provide an additiona...",
+      "category": "DATABASE",
+      "timestamp": "2026-12-11T15:58:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-additional-storage-volumes-cross-region-automated-backup/",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
+      "id": "724ff2d41d590af28bf0d37a48dcb81c070df842",
+      "title": "Amazon S3 Vectors now supports server access logging",
+      "summary": "Amazon S3 Vectors now supports server access logging, providing you detailed records of the requests made to your vector buckets. You can track requests to your vector buckets and indexes, including v...",
+      "category": "SECURITY",
+      "timestamp": "2026-12-11T14:00:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-vectors-server-access-logging/",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
+      "id": "bb69f164e6ce7ef2e8aa734524fd69c4136929c1",
+      "title": "AWS Network Load Balancer now supports QUIC Connection ID Encryption",
+      "summary": "AWS Network Load Balancer (NLB) now supports QUIC Connection ID (CID) Encryption, which protects session privacy by encrypting the routing information carried in QUIC Connection IDs. This capability b...",
+      "category": "SECURITY",
+      "timestamp": "2026-12-11T08:00:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/nlb-supports-quic-cid-encryption/",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
+      "id": "190bc4d7b94827603e526ab3262b17dfcb901449",
+      "title": "AWS Sign-In now supports interface VPC endpoints in AWS GovCloud (US) Regions",
+      "summary": "AWS Sign-In now supports interface VPC endpoints in the AWS GovCloud (US-East) and AWS GovCloud (US-West) Regions. You can access AWS Sign-In endpoints from your Amazon VPC or connected on-premises ne...",
+      "category": "NETWORKING",
+      "timestamp": "2026-12-11T08:00:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-sign-in-vpc-govcloud-us/",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
+      "id": "e257ce15c8a6dce02d80c3afb36b2b409b9b41bd",
+      "title": "AWS IAM extends the no-cost unused access analyzer to all accounts that disable role manager",
+      "summary": "Starting today, AWS Identity and Access Management (IAM) provides every account that disables role manager with a no-cost unused access analyzer in IAM Access Analyzer for 120 days, once per account. ...",
+      "category": "OTHER",
+      "timestamp": "2026-12-11T08:00:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/iam-extends-no-cost-analyzer/",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
       "id": "03975967f9d6f735c2bb422505d65a5201a62ef5",
       "title": "Amazon OpenSearch Service supports intelligent ingestion of structured data from Amazon S3",
       "summary": "Amazon OpenSearch Service managed domains now support intelligent ingestion for structured data in Amazon S3. Intelligent ingestion is a native capability that makes data searchable in your domain wit...",
@@ -6169,34 +6239,24 @@
       "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/aws-end-user-messaging-improves-deliverability",
       "source": "AWS What's New",
       "isNew": false
-    },
-    {
-      "id": "18dc05538834873f11ea0ffa7970df9b8e91c701",
-      "title": "AWS Elemental MediaLive enables frame-accurate pipeline locking for streams without timecode",
-      "summary": "AWS Elemental MediaLive now supports Video Aligned Locking, a new feature to synchronize video pipelines without requiring timecode from the source. Previously, achieving frame-accurate locking across...",
-      "category": "OTHER",
-      "timestamp": "2026-09-12T08:00:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/medialive-pipeline-locking/",
-      "source": "AWS What's New",
-      "isNew": false
     }
   ],
   "stats": {
-    "total": 618,
+    "total": 624,
     "byCategory": {
-      "STORAGE": 28,
+      "AI_ML": 100,
+      "SECURITY": 155,
+      "DATABASE": 79,
+      "NETWORKING": 14,
       "OTHER": 135,
-      "SECURITY": 152,
-      "DATABASE": 78,
+      "STORAGE": 28,
       "COMPUTE": 53,
-      "AI_ML": 99,
-      "NETWORKING": 13,
       "CONTAINERS": 29,
       "ANALYTICS": 15,
       "SERVERLESS": 15,
       "DEVTOOLS": 1
     },
-    "lastUpdated": "2026-12-11T03:03:09.482Z"
+    "lastUpdated": "2026-12-12T03:01:48.179Z"
   },
-  "generatedAt": "2026-12-11T03:03:09.482Z"
+  "generatedAt": "2026-12-12T03:01:48.179Z"
 }
