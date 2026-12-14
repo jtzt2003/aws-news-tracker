@@ -6159,96 +6159,16 @@
       "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/glue-zero-etl-archived-salesforce/",
       "source": "AWS What's New",
       "isNew": false
-    },
-    {
-      "id": "b216a2587339c0271c97b33186e2a2d617766852",
-      "title": "AWS improves regional resiliency for root user sign-in",
-      "summary": "AWS root user sign-in is now served across US East (N. Virginia), US East (Ohio), and US West (Oregon), with sign-in traffic distributed across all three Regions. This change reduces reliance on US Ea...",
-      "category": "OTHER",
-      "timestamp": "2026-09-14T19:30:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/root-user-regional-resiliency/",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "83ed15bcf4e27e50daae3a60ff0996685527b3c4",
-      "title": "Qwen3.6-35B-A3B-NVFP4 and Wan2.1-T2V-1.3B-Diffusers models now available on Amazon SageMaker JumpStart",
-      "summary": "NVIDIA's Qwen3.6-35B-A3B-NVFP4 and Alibaba's Wan2.1-T2V-1.3B-Diffusers models are now available on Amazon SageMaker JumpStart, expanding the portfolio of foundation models available to AWS customers. ...",
-      "category": "AI_ML",
-      "timestamp": "2026-09-14T17:39:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/01/qwen3.6-35b-a3b-nvfp4-wan2.1-t2v-1.3B-diffusers-jumpstart/",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "2d552fccdb9b5185de4a08196b1fde1daf445fab",
-      "title": "Ministral-3-3B-Instruct-2512 and Ministral-3-8B-Instruct-2512 models now available on Amazon SageMaker JumpStart",
-      "summary": "Mistral AI's Ministral-3-3B-Instruct-2512 and Ministral-3-8B-Instruct-2512 models are now available on Amazon SageMaker JumpStart, expanding the portfolio of foundation models available to AWS custome...",
-      "category": "AI_ML",
-      "timestamp": "2026-09-14T17:35:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/01/ministral-3-3b-instruct-2512-ministral-3-8B-Instruct-2512-jumpstart/",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "e71e2532303de3bf3d22abc267c9862ff76c66a9",
-      "title": "Gemma-4-31B-it-assistant and Gemma-4-31B-IT-NVFP4 models now available on Amazon SageMaker JumpStart",
-      "summary": "Google DeepMind's Gemma-4-31B-it-assistant and NVIDIA's Gemma-4-31B-IT-NVFP4 models are now available on Amazon SageMaker JumpStart, expanding the portfolio of foundation models available to AWS custo...",
-      "category": "AI_ML",
-      "timestamp": "2026-09-14T17:32:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/01/gemma-4-31b-it-assistant-gemma-4-31b-it-nvfp4-jumpstart/",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "9ca2d16b6c7e98e1be0f29c5f41f380763a58a66",
-      "title": "granite-speech-4.1-2b, kanana-2-30b-a3b-instruct, and OpenFold3 models now available on Amazon SageMaker JumpStart",
-      "summary": "BM's granite-speech-4.1-2b, Kakao's kanana-2-30b-a3b-instruct, and the OpenFold Consortium's OpenFold3 models are now available on Amazon SageMaker JumpStart, expanding the portfolio of foundation mod...",
-      "category": "AI_ML",
-      "timestamp": "2026-09-14T17:30:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/01/granite-speech-4.1-2b-edge-kanana-2-30b-a3b-instruct-openfold3-jumpstart/",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "0b18137371ed9f58ff6c968b0acd1002365a851e",
-      "title": "AWS Glue zero-ETL adds target table property ownership and conflict detection",
-      "summary": "AWS Glue zero-ETL integrations now detect table property conflicts and track integration ownership. When you configure a source table and target catalog, Glue associates the resulting table properties...",
-      "category": "AI_ML",
-      "timestamp": "2026-09-14T08:00:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/glue-zero-etl-ownership-conflicts/",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "6748a835e81ca71f711e65fecee3b81145d90e4b",
-      "title": "AWS End User Messaging now supports Dynamic Flows in WhatsApp",
-      "summary": "AWS End User Messaging now supports dynamic WhatsApp flows so you can turn WhatsApp conversations into rich, interactive experiences that end-users complete directly in WhatsApp.\n  Instead of pushing ...",
-      "category": "AI_ML",
-      "timestamp": "2026-09-14T07:00:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/aws-end-user-messaging-whatsapp-dynamic-flows",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "cf159b9aef66fe4212845689c0bde70f4b1be77d",
-      "title": "AWS End User Messaging strengthens SMS deliverability with automatic failover",
-      "summary": "AWS End User Messaging is advancing its deliverability capabilities in phone pools. Now, customers sending through phone pools automatically benefit from automatic failover to the next best performing...",
-      "category": "OTHER",
-      "timestamp": "2026-09-14T07:00:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/aws-end-user-messaging-improves-deliverability",
-      "source": "AWS What's New",
-      "isNew": false
     }
   ],
   "stats": {
-    "total": 624,
+    "total": 616,
     "byCategory": {
-      "AI_ML": 100,
+      "AI_ML": 94,
       "SECURITY": 155,
       "DATABASE": 79,
       "NETWORKING": 14,
-      "OTHER": 135,
+      "OTHER": 133,
       "STORAGE": 28,
       "COMPUTE": 53,
       "CONTAINERS": 29,
@@ -6256,7 +6176,7 @@
       "SERVERLESS": 15,
       "DEVTOOLS": 1
     },
-    "lastUpdated": "2026-12-13T01:49:25.565Z"
+    "lastUpdated": "2026-12-14T01:34:47.570Z"
   },
-  "generatedAt": "2026-12-13T01:49:25.565Z"
+  "generatedAt": "2026-12-14T01:34:47.570Z"
 }
