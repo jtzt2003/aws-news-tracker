@@ -1,6 +1,106 @@
 {
   "announcements": [
     {
+      "id": "727567c71191e88fba922f9b65e80b44db6508cc",
+      "title": "Amazon Managed Service for Apache Flink reduces downtime during application updates, maintenance, and scaling by 70%",
+      "summary": "Applications running Apache Flink 2.2 and later on Amazon Managed Service for Apache Flink now have at least 70% less downtime during updates, maintenance, and scaling, compared with open-source Apach...",
+      "category": "OTHER",
+      "timestamp": "2026-12-14T22:31:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/managed-flink-reduces-downtime/",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
+      "id": "48bec94fff1d2b763108922c932abd97eb46ebae",
+      "title": "Amazon Cognito launches version 10 of the Identity SDK for JavaScript",
+      "summary": "Amazon Cognito now provides version 10 of the Amazon Cognito Identity SDK for JavaScript. With it, you can add sign-up, sign-in, and session management to browser, server, and edge applications with a...",
+      "category": "SECURITY",
+      "timestamp": "2026-12-14T19:00:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/cognito-js-sdk-v10/",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
+      "id": "98cce0ff4480d2a384956de58edcffa4555c39c3",
+      "title": "AWS announces general availability of Policy-Based Routing on AWS Transit Gateway",
+      "summary": "AWS Transit Gateway now supports Policy-Based Routing (PBR), giving network administrators granular control over how traffic is forwarded across their AWS network. With PBR, forwarding decisions can b...",
+      "category": "SECURITY",
+      "timestamp": "2026-12-14T18:23:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-transit-gateway-policy-based-routing/",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
+      "id": "9a5d72c62cc7ec679ffa77f7e6c2fbdc371dd410",
+      "title": "AWS Network Firewall now detects Agentic Offensive Frameworks",
+      "summary": "AWS Network Firewall active threat defense managed rule groups now include indicators of compromise (IoCs) for numerous Agentic Offensive Frameworks (AOFs), including ARTEX, Cairn, CyberStrike, CyberS...",
+      "category": "SECURITY",
+      "timestamp": "2026-12-14T18:00:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-network-firewall-agentic-offensive-frameworks",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
+      "id": "f4d2bf440a579c6c016c8f01a6d52c79aacff27a",
+      "title": "Amazon DynamoDB global tables with multi-Region strong consistency now support converting single-Region tables with data",
+      "summary": "Amazon DynamoDB now supports converting an existing single-Region table that contains data into a global table with multi-Region strong consistency (MRSC). DynamoDB copies the existing data to the new...",
+      "category": "DATABASE",
+      "timestamp": "2026-12-14T17:00:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/dynamodb-mrsc-convert-tables-data/",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
+      "id": "acf85d975249fd4a2ad098842195369444d726df",
+      "title": "AWS CodeBuild now supports Lambda MicroVM compute",
+      "summary": "AWS CodeBuild is a fully managed continuous integration service that compiles source code, runs tests, and produces software packages that are ready to deploy. AWS CodeBuild customers can now use Lamb...",
+      "category": "CONTAINERS",
+      "timestamp": "2026-12-14T16:10:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/codebuild-lambda-microvm-support/",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
+      "id": "1b915385028dd3189385a6539bfe77ef3ff9dcee",
+      "title": "Amazon MSK Express brokers, including data delivery to streaming tables for Apache Iceberg, are now available in the AWS European Sovereign Cloud (Germany) region",
+      "summary": "You can now create provisioned Amazon Managed Streaming for Apache Kafka (Amazon MSK) clusters with Express brokers in the AWS European Sovereign Cloud (Germany) region, on both M7g and AWS Graviton4-...",
+      "category": "STORAGE",
+      "timestamp": "2026-12-14T16:00:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-msk-express-streaming-tables-for-apache-iceberg-additional-regions",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
+      "id": "9b739aff652443fadf86788696ca945abac9d0f0",
+      "title": "The AWS assistant now provides general guidance to AWS Management Console users without IAM permissions",
+      "summary": "Starting today, the AWS assistant provides guidance based on public AWS knowledge to all AWS Management Console users, without requiring them to set up AWS Identity and Access Management (IAM) permiss...",
+      "category": "STORAGE",
+      "timestamp": "2026-12-14T08:00:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-assistant-without-iam-permissions/",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
+      "id": "1641f93bd57ceb8c64cffe324970ea8b5be12cf6",
+      "title": "Amazon Bedrock adds Claude Sonnet 5.5 and Claude Haiku 5.5 in-region support in the UK (London)",
+      "summary": "Amazon Bedrock now adds in-region inference support for Claude Sonnet 5.5 and Claude Haiku 5.5 in the UK (London) Region. Customers in regulated industries, including financial services, healthcare, a...",
+      "category": "AI_ML",
+      "timestamp": "2026-12-14T08:00:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/bedrock-claude-55-uk-london/",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
+      "id": "909dc468c1bc249dad1fc2554ecf3630fc98e361",
+      "title": "AWS Quick expands Generate Analysis to edit existing analyses with natural language",
+      "summary": "AWS Quick Sight Dashboard authors can now edit analyses with natural language in AWS Quick, eliminating repetitive clicks through menus, sheets, and formulas. This expansion of Generate Analysis makes...",
+      "category": "OTHER",
+      "timestamp": "2026-12-14T08:00:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/quick-edit-analysis/",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
       "id": "dad46e7e94ee0f6045ccd5ddcff9c94648ef8943",
       "title": "OpenAI GPT-6.3 Astra is generally available on Amazon Bedrock",
       "summary": "Today, AWS announces the general availability of OpenAI GPT-6.3 Astra, the new flagship model for complex coding, visual design, and professional work, on Amazon Bedrock. The successor to GPT-6.2 Astr...",
@@ -6079,104 +6179,24 @@
       "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/connect-customer-custom-metrics-apis/",
       "source": "AWS What's New",
       "isNew": false
-    },
-    {
-      "id": "0455f805b498b6424e21ce488697d5622acdb2c1",
-      "title": "AWS STS simplifies session token size limits and adds session token size monitoring",
-      "summary": "AWS Security Token Service (STS) now enforces a single 4,096-byte size limit on session tokens. Previously, STS enforced separate limits on session token size and passed-in parameters (i.e., inline po...",
-      "category": "SECURITY",
-      "timestamp": "2026-09-15T22:42:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/aws-sts/",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "1063ae0778b6018241a8dd747c21b05e85113199",
-      "title": "Monitor cost anomalies directly in Billing and Cost Management Dashboards with the new Detected Anomalies widget ",
-      "summary": "Today, AWS Billing and Cost Management (BCM) announces support for the Detected Anomalies widget in BCM Dashboards. You can now review cost anomalies alongside cost and usage, budgets, cost efficiency...",
-      "category": "COMPUTE",
-      "timestamp": "2026-09-15T22:00:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/monitor-detected-anomalies-using-dashboards",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "ea40a27f2d157a20db1134625648018f2904904d",
-      "title": "AWS Direct Connect announces flat-rate pricing for dedicated connections",
-      "summary": "AWS Direct Connect announces flat-rate pricing for 10G and 100G dedicated connections\n \nAWS Direct Connect provides dedicated network connectivity from on-premises environments to AWS. Customers value...",
-      "category": "NETWORKING",
-      "timestamp": "2026-09-15T19:00:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/aws-direct-connect-announces-flat-rate-pricing/",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "0d8a5bf3f751b190d27eac10a6f93967451b9caa",
-      "title": "AWS Billing Conductor now supports custom rates and usage tier pricing configurations",
-      "summary": "AWS Billing Conductor now lets you define custom rate pricing for AWS services, including defining custom usage tiers to configure rates by the desired usage volume. \n \nCustomers and Partners using AW...",
-      "category": "OTHER",
-      "timestamp": "2026-09-15T18:58:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/AWS-Billing-Conductor-custom-rates-usage-tier",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "5af1f21cdef69ead9127254d1ddc8c6cb39246ec",
-      "title": "Amazon SageMaker AI now supports instance preference lists for training and processing jobs",
-      "summary": "Today, Amazon SageMaker AI announces instance preference lists for training and processing jobs, making it easier and faster to find compute capacity for your workloads. Many AI training, fine-tuning,...",
-      "category": "AI_ML",
-      "timestamp": "2026-09-15T18:30:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/amazon-sagemaker-training-processing-instance-pref-lists/",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "b2ab91d95842e69602d7ff7e91375baa57f37ea7",
-      "title": "Analyze your CloudTrail events using natural language in Amazon Q Console",
-      "summary": "AWS CloudTrail, a service that records API activity across your AWS account for security auditing, compliance, and operational troubleshooting, now integrates with Amazon Q Console to help you investi...",
-      "category": "SECURITY",
-      "timestamp": "2026-09-15T16:54:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/cloudtrail-amazon-q-console/",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "824bc782c86d60e5fe714f007a7b590614b0b165",
-      "title": "Amazon Connect Customer now enables agents to bid on preferred shifts",
-      "summary": "Amazon Connect Customer now enables agents to bid on preferred shifts, giving them more control over their work schedules. Schedulers first establish agent ranking either by uploading a CSV file or ge...",
-      "category": "OTHER",
-      "timestamp": "2026-09-15T16:00:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/amazon-connect-customer-shift-bidding/",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "a49d5627f8b653e44b8cba53314f1f85c110f8f7",
-      "title": "AWS Glue zero-ETL now captures archived Salesforce records",
-      "summary": "AWS Glue zero-ETL integrations for Salesforce now capture archived records in your target tables, giving you a complete replica of your Salesforce data for analytics and reporting. Archived records ar...",
-      "category": "ANALYTICS",
-      "timestamp": "2026-09-15T08:00:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/glue-zero-etl-archived-salesforce/",
-      "source": "AWS What's New",
-      "isNew": false
     }
   ],
   "stats": {
-    "total": 616,
+    "total": 618,
     "byCategory": {
-      "AI_ML": 94,
-      "SECURITY": 155,
-      "DATABASE": 79,
-      "NETWORKING": 14,
       "OTHER": 133,
-      "STORAGE": 28,
-      "COMPUTE": 53,
-      "CONTAINERS": 29,
-      "ANALYTICS": 15,
+      "SECURITY": 156,
+      "DATABASE": 80,
+      "CONTAINERS": 30,
+      "STORAGE": 30,
+      "AI_ML": 94,
+      "NETWORKING": 13,
+      "COMPUTE": 52,
+      "ANALYTICS": 14,
       "SERVERLESS": 15,
       "DEVTOOLS": 1
     },
-    "lastUpdated": "2026-12-14T01:34:47.570Z"
+    "lastUpdated": "2026-12-15T07:22:25.715Z"
   },
-  "generatedAt": "2026-12-14T01:34:47.570Z"
+  "generatedAt": "2026-12-15T07:22:25.715Z"
 }
