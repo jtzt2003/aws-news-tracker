@@ -1,6 +1,106 @@
 {
   "announcements": [
     {
+      "id": "9ec89473b4b8ed0f810b3158ceb79bf95feee7df",
+      "title": "AWS HealthOmics private workflows now support Requester Pays for Amazon S3 buckets",
+      "summary": "AWS HealthOmics now supports reading run inputs from Amazon S3 buckets that use a Requester Pays configuration, removing the need to copy shared genomics datasets into your own S3 buckets prior to you...",
+      "category": "STORAGE",
+      "timestamp": "2026-12-15T22:56:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-healthomics-s3-requester-pays/",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
+      "id": "f74332909723430dbfa3fa64889c8ee78ea99f71",
+      "title": "AWS Private CA now supports synchronous issuance and higher request rates",
+      "summary": "AWS Private Certificate Authority (AWS Private CA) now supports synchronous certificate issuance and higher request rates for issuing certificates. Applications, workloads, and devices can get certifi...",
+      "category": "OTHER",
+      "timestamp": "2026-12-15T20:00:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/private-ca-synchronous-issuance/",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
+      "id": "c1d115d2f8f635ecea35f5a138c4a4f84e876d74",
+      "title": "Amazon Connect Customer now provides APIs to manage agent time-off requests and balances",
+      "summary": "Amazon Connect Customer now provides APIs to manage agent time-off requests and balances, enabling you to build integrations between Connect Customer and your existing human resources (HR) systems. Us...",
+      "category": "OTHER",
+      "timestamp": "2026-12-15T19:16:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-time-off-api/",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
+      "id": "3a1aef993adc48fd30127deecdc9f0872e76412c",
+      "title": "Amazon Connect Customer now provides an event stream for agent time-off events",
+      "summary": "Amazon Connect Customer now provides an event stream for agent time-off events, enabling you to keep your human resource (HR) systems in sync with time-off request activity in Connect Customer. Time-o...",
+      "category": "SERVERLESS",
+      "timestamp": "2026-12-15T19:04:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-time-off-event-stream/",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
+      "id": "f08213a6108265368df20b3549f9e26a26e0db11",
+      "title": "Amazon Connect Customer now supports automated evaluations in two new AWS Regions",
+      "summary": "Amazon Connect Customer now supports automated performance evaluations of human and AI agents in the Africa (Cape Town) and Asia Pacific (Seoul) Regions. Managers can describe evaluation criteria in n...",
+      "category": "OTHER",
+      "timestamp": "2026-12-15T18:00:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-automated-evaluations-new-aws-regions/",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
+      "id": "637739d861147f91f26100a35dff701a4ad797fc",
+      "title": "AWS Direct Connect announces new location near Santiago, Chile",
+      "summary": "Today, AWS announced a new AWS Direct Connect location at the Scala Data Centers Huechuraba campus near Santiago, Chile. This is the second Direct Connect location in Chile. From this location, you ca...",
+      "category": "COMPUTE",
+      "timestamp": "2026-12-15T17:00:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-direct-connect-santiago-scala/",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
+      "id": "6f50513d76f0053e4d8dad78018353dc4071eda8",
+      "title": "AWS Deadline Cloud now supports multi-region fleets",
+      "summary": "AWS Deadline Cloud now supports multi-region Service-Managed Fleets, allowing one fleet to run workers across multiple AWS Regions. Deadline Cloud is a fully managed service that helps teams run compu...",
+      "category": "COMPUTE",
+      "timestamp": "2026-12-15T17:00:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/deadline-cloud-multi-region-fleets/",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
+      "id": "cdc380c61f6a1b1b85185f5a5e891810e3ba8489",
+      "title": "AWS Cost Categories now supports Amazon Bedrock product attributes",
+      "summary": "AWS Cost Categories now supports Amazon Bedrock product attributes in cost category rules, so you can assign Bedrock costs by model, model provider, inference type, and feature. These are the same att...",
+      "category": "AI_ML",
+      "timestamp": "2026-12-15T14:37:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-cost-categories-amazon-bedrock/",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
+      "id": "6565521063b024db8ade4dadd63ad576ed8973e4",
+      "title": "AWS Marketplace now supports seller tax management in AWS Partner Central",
+      "summary": "On November 20, AWS Marketplace launched the ability for sellers to manage tax settings, tax documents, and invoices in AWS Partner Central. These items have moved from the AWS Marketplace Management ...",
+      "category": "OTHER",
+      "timestamp": "2026-12-15T08:00:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/marketplace-tax-mgmt-partner-central/",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
+      "id": "1c9f4e5c6619e44df0e43ba4bbc5682d7273b64a",
+      "title": "Amazon SES Mail Manager now logs SMTP relay rejections",
+      "summary": "Amazon Simple Email Service (SES) Mail Manager rule set logs now identify each recipient that a destination mail server rejects during an SMTP relay action, and include details about the resources eac...",
+      "category": "SERVERLESS",
+      "timestamp": "2026-12-15T08:00:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ses-mail-manager-smtp-relay-logs/",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
       "id": "727567c71191e88fba922f9b65e80b44db6508cc",
       "title": "Amazon Managed Service for Apache Flink reduces downtime during application updates, maintenance, and scaling by 70%",
       "summary": "Applications running Apache Flink 2.2 and later on Amazon Managed Service for Apache Flink now have at least 70% less downtime during updates, maintenance, and scaling, compared with open-source Apach...",
@@ -6059,144 +6159,24 @@
       "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/aws-builder-center-now-available-as-mobile-app/",
       "source": "AWS What's New",
       "isNew": false
-    },
-    {
-      "id": "cd0c7f414d2a752b3c76c073d49bc57f1e91a5d4",
-      "title": "Amazon Quick now generates individual sheets and builds analyses from an image",
-      "summary": "Amazon Quick now expands Generate Analysis with two new ways to create dashboards faster. You can generate a single sheet inside an existing analysis by describing it in natural language, and you can ...",
-      "category": "OTHER",
-      "timestamp": "2026-09-17T02:37:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/generate-sheet-and-generate-analysis-from-an-image/",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "8d27509e556d1ec7a2ad10f791b3b1c4f12f2c0f",
-      "title": "Amazon Corretto 27 is now generally available",
-      "summary": "Amazon Corretto 27, a Feature Release (FR) version, is now available for download. Amazon Corretto is a no-cost, multi-platform, production-ready distribution of OpenJDK. You can download Corretto 27 ...",
-      "category": "OTHER",
-      "timestamp": "2026-09-17T00:00:31.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/amazon-corretto-27-generally-available/",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "9db053c128a7d23f019caa16b31593caecc95a90",
-      "title": "Amazon SageMaker AI now supports serverless model customization for NVIDIA Nemotron 3.5 Lightning ",
-      "summary": "Amazon SageMaker AI now supports serverless model customization for the NVIDIA Nemotron 3.5 Lightning model using supervised fine-tuning (SFT), Direct Preference Optimization (DPO), and reinforcement ...",
-      "category": "AI_ML",
-      "timestamp": "2026-09-16T22:29:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/amazon-sagemaker-ft-nemotron-3-5-lightning/",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "e97baa3532a90e71ff4b8936ac75902c21936a92",
-      "title": "Amazon ECS deployment observability for Amazon ECS Managed Daemons in AWS Management Console",
-      "summary": "Amazon Elastic Container Service (Amazon ECS) now provides a consolidated deployment view for Amazon ECS Managed Daemons, giving you a single place to see how far a deployment has progressed, what is ...",
-      "category": "CONTAINERS",
-      "timestamp": "2026-09-16T22:01:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/amazon-ecs-daemon-deployment-console/",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "b3c142552fe9e7f4435d4f8f5b042cbed813cc27",
-      "title": "AWS Client VPN is now supporting MacOS 27 Golden Gate",
-      "summary": "AWS Client VPN now supports MacOS 27 Golden Gate client with versions 6.0+ You can now run the AWS supplied VPN client on the latest MacOS versions. AWS Client VPN desktop clients are available free o...",
-      "category": "OTHER",
-      "timestamp": "2026-09-16T17:56:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/aws-client-vpn-macos-golden-gate/",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "469f32f4a6c8d4f5b02b5d60d44f402c0d52e149",
-      "title": "New AWS experience helps builders get started and ship faster",
-      "summary": "Builders can now sign up for a new simplified experience that makes it faster to turn ideas into running code on AWS. AWS services provide an array of configuration options so that the largest enterpr...",
-      "category": "SECURITY",
-      "timestamp": "2026-09-16T17:45:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/New-AWS-Builder-Experience",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "eb767aced99ad0d200610af4b5106c831795a583",
-      "title": "Amazon WorkSpaces adds support for NVIDIA Blackwell GPU instances",
-      "summary": "Amazon WorkSpaces Personal and Amazon WorkSpaces Core now support Graphics G7 bundles, built on NVIDIA RTX PRO 4500 Blackwell Server Edition GPUs and Intel Xeon 6 processors. Graphics G7 delivers up t...",
-      "category": "COMPUTE",
-      "timestamp": "2026-09-16T17:00:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/amazon-workspaces-nvidia-blackwell-gpu-instances/",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "ebee1bf97a81c8297115c2b0d1907c3e17949a61",
-      "title": "Amazon Connect Customer custom metrics now supports tag-based access control",
-      "summary": "Amazon Connect Customer now supports tag-based access control for custom metrics, so you can govern which users and roles can view, create, or modify each custom metric.\n \nAs more teams across your or...",
-      "category": "OTHER",
-      "timestamp": "2026-09-16T17:00:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/connect-customer-custom-metrics-tag/",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "bb52ada7b08a7376ccda43042129fe37aaa06fa1",
-      "title": "Amazon Connect Customer can now import evaluation form PDFs using AI",
-      "summary": "Amazon Connect Customer now lets managers import a PDF of an evaluation form from a third-party quality management application, and automatically recreates it in Connect using AI, making it easier to ...",
-      "category": "OTHER",
-      "timestamp": "2026-09-16T17:00:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/amazon-connect-customer-import-evaluation-form-PDF/",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "1bd1e521ac1daaeedf9a084351a7d53fff72c87c",
-      "title": "AWS Elemental MediaTailor Monetization Functions adds ad response hooks",
-      "summary": "AWS Elemental MediaTailor now supports two additional lifecycle hooks for monetization functions: post ad decision server (ADS) response, and pre manifest insertion. MediaTailor is a video service tha...",
-      "category": "OTHER",
-      "timestamp": "2026-09-16T16:30:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/aws-elemental-mediatailor-functions-ad-response-hooks",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "0e84caaa12afc4e5033b95e5ea7dbd26d4d25564",
-      "title": "Amazon ECS extends Amazon S3 Files support to the Amazon EC2 compute type",
-      "summary": "Amazon Elastic Container Service (Amazon ECS) now supports Amazon S3 Files for tasks running on the Amazon EC2 launch type, enabling customers to connect their containerized applications directly to d...",
-      "category": "CONTAINERS",
-      "timestamp": "2026-09-16T16:25:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/amazon-ecs-s3-files-ec2/",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "36c9b1c023440621f2b563ede17c3c3cf245632f",
-      "title": "Amazon Connect Customer now lets you create, manage, and search custom metrics through APIs ",
-      "summary": "Amazon Connect Customer provides a library of standard metrics. Custom metrics let you go further; defining the measurements unique to your business. But managing them across various instances manuall...",
-      "category": "OTHER",
-      "timestamp": "2026-09-16T16:00:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/connect-customer-custom-metrics-apis/",
-      "source": "AWS What's New",
-      "isNew": false
     }
   ],
   "stats": {
-    "total": 618,
+    "total": 616,
     "byCategory": {
-      "OTHER": 133,
-      "SECURITY": 156,
-      "DATABASE": 80,
-      "CONTAINERS": 30,
-      "STORAGE": 30,
+      "STORAGE": 31,
+      "OTHER": 130,
+      "SERVERLESS": 17,
+      "COMPUTE": 53,
       "AI_ML": 94,
+      "SECURITY": 155,
+      "DATABASE": 80,
+      "CONTAINERS": 28,
       "NETWORKING": 13,
-      "COMPUTE": 52,
       "ANALYTICS": 14,
-      "SERVERLESS": 15,
       "DEVTOOLS": 1
     },
-    "lastUpdated": "2026-12-15T07:22:25.715Z"
+    "lastUpdated": "2026-12-16T04:39:29.845Z"
   },
-  "generatedAt": "2026-12-15T07:22:25.715Z"
+  "generatedAt": "2026-12-16T04:39:29.845Z"
 }
