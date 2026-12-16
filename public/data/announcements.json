@@ -1,6 +1,46 @@
 {
   "announcements": [
     {
+      "id": "ff90cded343a06b0b4c0e617861a501cd00400ce",
+      "title": "Amazon EC2 M8a instances now available in the Europe (Stockholm) Region",
+      "summary": "Starting today, general-purpose Amazon EC2 M8a instances are available in the AWS Europe (Stockholm) Region. M8a instances are powered by 5th Gen AMD EPYC processors (formerly code named Turin) with a...",
+      "category": "COMPUTE",
+      "timestamp": "2026-12-16T17:58:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-m8a-europe-stockholm/",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
+      "id": "3738cb734cb5288918bb2e9aa61ab4cae9947c0f",
+      "title": "Amazon Connect Customer makes it easier to authenticate data requests in agentic CX designer",
+      "summary": "Amazon Connect Customer now makes it easier to use OAuth 2.0 with data requests in agentic CX designer, so you can securely connect your customer experiences to business systems. Data requests in agen...",
+      "category": "OTHER",
+      "timestamp": "2026-12-16T17:13:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-agentic-cx-oauth/",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
+      "id": "d8a328baa998b6a3a453ef033a900c9c0056ecdc",
+      "title": "AWS Security Hub now includes core capabilities at no additional charge",
+      "summary": "AWS Security Hub now offers a core set of capabilities at no additional charge. You no longer need the Security Hub Essentials plan to use Security Hub. Enable Security Hub to view, triage and respond...",
+      "category": "SECURITY",
+      "timestamp": "2026-12-16T14:00:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/security-hub-core-capabilities-no-cost/",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
+      "id": "371a1c0ca837cb1ef19d70439b3184d8468d5ea5",
+      "title": "Amazon DynamoDB caching is now available in the AWS European Sovereign Cloud ",
+      "summary": "DynamoDB caching with Amazon ElastiCache Serverless for Valkey is now available in the AWS European Sovereign Cloud (Germany) Region. DynamoDB caching is a serverless alternative to Amazon DynamoDB Ac...",
+      "category": "DATABASE",
+      "timestamp": "2026-12-16T05:01:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/dynamodb-caching-eusc/",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
       "id": "9ec89473b4b8ed0f810b3158ceb79bf95feee7df",
       "title": "AWS HealthOmics private workflows now support Requester Pays for Amazon S3 buckets",
       "summary": "AWS HealthOmics now supports reading run inputs from Amazon S3 buckets that use a Requester Pays configuration, removing the need to copy shared genomics datasets into your own S3 buckets prior to you...",
@@ -37,6 +77,16 @@
       "category": "SERVERLESS",
       "timestamp": "2026-12-15T19:04:00.000Z",
       "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-time-off-event-stream/",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
+      "id": "ff45b7188e2f9162c7d033913c5bf2458e4f7dc0",
+      "title": "AWS Quick extends trusted identity propagation to IAM-federated users",
+      "summary": "AWS Quick now supports trusted identity propagation for IAM-federated users. When users query data through the Amazon Redshift and Amazon Athena connectors, or retrieve content from Amazon Bedrock man...",
+      "category": "AI_ML",
+      "timestamp": "2026-12-15T18:52:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-extends-trusted-identity-propagation-iam-federated-users/",
       "source": "AWS What's New",
       "isNew": false
     },
@@ -6089,94 +6139,24 @@
       "link": "https://aws.amazon.com/about-aws/whats-new/2026/9/privatelink-tunnel-endpoint/",
       "source": "AWS What's New",
       "isNew": false
-    },
-    {
-      "id": "6ffc1caa0e1a2bd0a64aff311cc224dafe7aa214",
-      "title": "AWS Transfer Family now supports source IP preservation for SFTP servers behind a Network Load Balancer (NLB)",
-      "summary": "AWS Transfer Family now preserves the client's source IP address using Proxy Protocol v2 (PPv2) when you place a Network Load Balancer (NLB) in front of your SFTP server that uses a VPC-hosted endpoin...",
-      "category": "NETWORKING",
-      "timestamp": "2026-09-17T19:00:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/transfer-family-sftp-source-ip-nlb/",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "ce357da09ff8a51a20060c5e7410d3ee00625f1e",
-      "title": "AWS HealthOmics now supports IAM session policies",
-      "summary": "AWS HealthOmics now supports IAM session policies, enabling you to restrict permissions for individual runs without creating and managing multiple IAM roles. Until now, there was no way to dynamically...",
-      "category": "SECURITY",
-      "timestamp": "2026-09-17T18:32:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/omics-iam-session-policy/",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "0a42ce27b62c0e560c999a9e755e91ecc7dde1c5",
-      "title": "AWS Batch now supports bulk job cancellation and termination",
-      "summary": "AWS Batch now supports bulk job cancellation and termination, enabling you to cancel or terminate up to 50 jobs with a single API call. The new CancelJobs, TerminateJobs, and TerminateServiceJobs APIs...",
-      "category": "COMPUTE",
-      "timestamp": "2026-09-17T17:23:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/aws-batch-bulk-cancellation/",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "8e6048102fa662cb22a827dc58b9ea1c36a20aa0",
-      "title": "Introducing Amazon EC2 T8i instances",
-      "summary": "AWS is announcing the general availability of new low-cost burstable Amazon EC2 T8i instances. These instances are powered by custom sixth generation Intel Xeon 6 processors, available exclusively on ...",
-      "category": "COMPUTE",
-      "timestamp": "2026-09-17T15:00:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/ec2-t8i-instances-ga/",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "1450fdd0801b4f3a95b04bfbc715d03ef5ca4c73",
-      "title": "AWS Elastic Beanstalk introduces Cluster Mode to run multiple applications on shared infrastructure",
-      "summary": "AWS Elastic Beanstalk introduces Cluster Mode, a new deployment mode that lets you run and manage multiple applications on shared infrastructure in your account. Provide your source code, a Dockerfile...",
-      "category": "SECURITY",
-      "timestamp": "2026-09-17T08:00:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/elastic-beanstalk-cluster-mode/",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "742efee655278bb169c85b0b0be17fa22fa3d902",
-      "title": "Amazon S3 Express One Zone is now available in 7 additional AWS Regions",
-      "summary": "The Amazon S3 Express One Zone storage class is now available in 7 additional AWS Regions: Asia Pacific (Singapore), South America (Sao Paulo), US West (N. California), Canada (Central), Europe (Paris...",
-      "category": "AI_ML",
-      "timestamp": "2026-09-17T08:00:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/s3-express-one-zone-7-regions/",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "bcb8d4c6d32adb8d69ec45724d272fb84d8d4229",
-      "title": "AWS Builder Center now available as mobile app on iOS and Android",
-      "summary": "AWS Builder Center is a platform that brings together the global builder community, offering articles, workshops, sandbox environments, events, and learning resources in one place. Previously limited ...",
-      "category": "OTHER",
-      "timestamp": "2026-09-17T07:09:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/aws-builder-center-now-available-as-mobile-app/",
-      "source": "AWS What's New",
-      "isNew": false
     }
   ],
   "stats": {
-    "total": 616,
+    "total": 614,
     "byCategory": {
-      "STORAGE": 31,
+      "COMPUTE": 52,
       "OTHER": 130,
+      "SECURITY": 154,
+      "DATABASE": 81,
+      "STORAGE": 31,
       "SERVERLESS": 17,
-      "COMPUTE": 53,
       "AI_ML": 94,
-      "SECURITY": 155,
-      "DATABASE": 80,
       "CONTAINERS": 28,
-      "NETWORKING": 13,
+      "NETWORKING": 12,
       "ANALYTICS": 14,
       "DEVTOOLS": 1
     },
-    "lastUpdated": "2026-12-16T04:39:29.845Z"
+    "lastUpdated": "2026-12-16T19:47:35.453Z"
   },
-  "generatedAt": "2026-12-16T04:39:29.845Z"
+  "generatedAt": "2026-12-16T19:47:35.453Z"
 }
