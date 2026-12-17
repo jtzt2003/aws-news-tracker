@@ -6159,84 +6159,24 @@
       "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/resilience-hub-eks-dependency-policy/",
       "source": "AWS What's New",
       "isNew": false
-    },
-    {
-      "id": "95ad46f0acd0855723add53096a7c27d37980a0c",
-      "title": "Amazon EC2 I7ie instances now available in AWS Israel region",
-      "summary": "AWS is announcing starting today, Amazon EC2 I7ie instances are now available in AWS Israel (Tel Aviv) region. Designed for large storage I/O intensive workloads, I7ie instances are powered by 5th Gen...",
-      "category": "COMPUTE",
-      "timestamp": "2026-09-18T16:00:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/amazon-ec2-i7ie-instances-israel-telaviv-region/",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "4fe1814c33e82bab5207e909fb899b2992dc222b",
-      "title": "AWS RTB Fabric now supports configurable Availability Zone affinity ",
-      "summary": "AWS RTB Fabric now supports configurable Availability Zone (AZ) affinity for responder gateways. With this capability, you can configure how your partners connect to your responder gateway: either in ...",
-      "category": "OTHER",
-      "timestamp": "2026-09-18T15:30:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/aws-rtb-fabric-configurable-availability-zone-affinity/",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "062d1613d9276114c4af329c34708e86b41365f5",
-      "title": "Kimi K3 by Moonshot AI is now generally available on Amazon Bedrock",
-      "summary": "Amazon Bedrock continues to expand its open weight model portfolio with the same security and governance that customers rely on. Today, Kimi K3 from Moonshot AI is generally available on Amazon Bedroc...",
-      "category": "SECURITY",
-      "timestamp": "2026-09-18T15:15:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/moonshot-ai-kimi-k3-on-amazon-bedrock/",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "9127d7b8e62727f88bfd1ff3a367781d652f7610",
-      "title": "Amazon SNS now supports message payloads up to 1 MiB",
-      "summary": "Amazon Simple Notification Service (Amazon SNS) now supports message payloads up to 1 MiB, a 4x increase from the previous 256 KiB limit, so you can publish larger messages to your SNS topics.\n \nAmazo...",
-      "category": "AI_ML",
-      "timestamp": "2026-09-18T15:00:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/amazon-sns-1mib-support",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "bc6ab9a44e78025c2e4ea6604fd4bb4e60752b4c",
-      "title": "The new AgentCore Runtime is now available in Amazon Bedrock AgentCore ",
-      "summary": "Today, AWS announces the availability of the next generation of AgentCore Runtime, the serverless microVM compute within Amazon Bedrock AgentCore. The new Runtime delivers elastic memory management th...",
-      "category": "AI_ML",
-      "timestamp": "2026-09-18T13:25:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/new-agentcore-runtime-generally-available",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "d3538378aa78879db5ecbc1eabd56bdc402faf71",
-      "title": "AWS PrivateLink announces Tunnel Endpoints to access network segments",
-      "summary": "AWS PrivateLink customers can now use VPC endpoint to privately and securely access network segments in another VPC/account. They can use a ‘tunnel’ endpoint, a new type of VPC endpoint, to tunnel int...",
-      "category": "OTHER",
-      "timestamp": "2026-09-18T07:00:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/9/privatelink-tunnel-endpoint/",
-      "source": "AWS What's New",
-      "isNew": false
     }
   ],
   "stats": {
-    "total": 622,
+    "total": 616,
     "byCategory": {
-      "SECURITY": 156,
+      "SECURITY": 155,
       "DATABASE": 84,
       "STORAGE": 32,
-      "OTHER": 131,
-      "COMPUTE": 52,
+      "OTHER": 129,
+      "COMPUTE": 51,
       "CONTAINERS": 29,
       "SERVERLESS": 17,
-      "AI_ML": 94,
+      "AI_ML": 92,
       "NETWORKING": 12,
       "ANALYTICS": 14,
       "DEVTOOLS": 1
     },
-    "lastUpdated": "2026-12-17T02:03:17.767Z"
+    "lastUpdated": "2026-12-17T16:17:49.394Z"
   },
-  "generatedAt": "2026-12-17T02:03:17.768Z"
+  "generatedAt": "2026-12-17T16:17:49.394Z"
 }
