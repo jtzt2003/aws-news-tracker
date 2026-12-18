@@ -1,6 +1,106 @@
 {
   "announcements": [
     {
+      "id": "b80baed817d7a775dd8763b75be7cde6c9e72d82",
+      "title": "Apache Iceberg materialized views now build entire data lake pipelines in SQL and run queries up to 9x faster",
+      "summary": "AWS announces the ability to build an entire data lake pipeline in SQL with Apache Iceberg materialized views. A materialized view precomputes a query and stores the result as an Apache Iceberg table ...",
+      "category": "ANALYTICS",
+      "timestamp": "2026-12-17T22:56:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/iceberg-materialized-views-for-data-pipelines/",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
+      "id": "f0e0c68621422bab2e6665363bfb8ad9d9e48299",
+      "title": "AWS CloudFormation introduces stack alias to simplify stack renaming",
+      "summary": "AWS CloudFormation now supports stack alias, a simple way to rename your stacks without touching the resources they manage. You can give any existing stack a new name in a single step and update that ...",
+      "category": "OTHER",
+      "timestamp": "2026-12-17T22:00:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/cloudformation-stack-aliases/",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
+      "id": "117e69f651e6b851f328fbd3487f62e40c7acae0",
+      "title": "Amazon Connect expands Answering Machine Detection to all outbound calls",
+      "summary": "Amazon Connect now offers Answering Machine Detection (AMD) for agent-initiated outbound calls and agent-first callbacks. Previously available only for Outbound Campaigns and Customer First Callbacks,...",
+      "category": "OTHER",
+      "timestamp": "2026-12-17T21:10:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-answering-machine-detection/",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
+      "id": "df255589dda3cf5097fba28cb0a05477832a9677",
+      "title": "Amazon Connect Customer now provides visibility into AI agent traces and flow logs for self-service chat",
+      "summary": "Amazon Connect Customer now provides AI agent traces and flow logs for self-service chat interactions, so managers can review AI agent behaviors, diagnose issues, and improve customer experiences. Man...",
+      "category": "OTHER",
+      "timestamp": "2026-12-17T18:00:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-visibility-ai-agents-self-service-chat-traces-flow-logs/",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
+      "id": "0b842dea79a20115fd683bedeb3e115ecf68bc85",
+      "title": "Amazon MWAA Provisioned environments now available in AWS GovCloud (US)",
+      "summary": "Amazon Managed Workflows for Apache Airflow (Amazon MWAA) Provisioned environments are now available in AWS GovCloud (US-East) and AWS GovCloud (US-West), joining Amazon MWAA Serverless, which is alre...",
+      "category": "OTHER",
+      "timestamp": "2026-12-17T18:00:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-mwaa-provisioned-aws-govcloud/",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
+      "id": "6fab1f14d0efd90ca03d9158c408cef775487e8d",
+      "title": "Amazon EVS now supports i7ie.metal-24xl instances and introduces the Amazon EVS Sizer",
+      "summary": "Today, we're announcing that Amazon Elastic VMware Service (Amazon EVS) now supports the i7ie.metal-24xl Amazon Elastic Compute Cloud (Amazon EC2) bare metal instance type. We're also launching the Am...",
+      "category": "COMPUTE",
+      "timestamp": "2026-12-17T18:00:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-evs-i7ie-metal-24xl-sizer/",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
+      "id": "72e20b28dfa688d92930c24c284a9c8c1af496e9",
+      "title": "Amazon CloudWatch now supports AWS Config configuration items",
+      "summary": "Amazon CloudWatch now supports ingestion of AWS Config configuration items (CIs), so you can analyze changes to AWS resource configurations alongside operational telemetry in CloudWatch and Amazon Clo...",
+      "category": "SECURITY",
+      "timestamp": "2026-12-17T18:00:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/cloudwatch-aws-config-items/",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
+      "id": "bc04c991c7d58dfc4357dfd3175bdc080a95392f",
+      "title": "Amazon S3 server access logs now support field selection through Amazon CloudWatch",
+      "summary": "Amazon S3 server access logs delivered through Amazon CloudWatch Logs let you choose which logging fields to include. Leave out the fields you don't need to reduce the size of your logs and the cost o...",
+      "category": "SECURITY",
+      "timestamp": "2026-12-17T17:00:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-server-access-logs-field-selection-cloudwatch",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
+      "id": "5670539351a6db1bde96b70e1cbaf1b913e3cae2",
+      "title": "AWS announces Payment Threshold to help customers anticipate unexpected charges",
+      "summary": "Starting today, eligible customers paying by credit or debit card can view their Payment Threshold on the Payments page of the AWS Billing and Cost Management console. Your Payment Threshold is the am...",
+      "category": "OTHER",
+      "timestamp": "2026-12-17T17:00:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-payment-threshold/",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
+      "id": "398a812bfc32eea5bcf829c1e74aabb93a15d2ba",
+      "title": "Announcing database cluster groups for Amazon Aurora PostgreSQL (Preview)",
+      "summary": "Today, AWS announces the preview of database cluster groups for Amazon Aurora PostgreSQL, a new capability to manage multiple database clusters as a group, simplifying operations and scaling while pre...",
+      "category": "DATABASE",
+      "timestamp": "2026-12-17T17:00:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/database-cluster-groups-aurora-postgresql-preview",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
       "id": "2e294a05a37305b86bb45446587aecf3bbb647a5",
       "title": "AWS Identity and Access Management launches Cross Organization Delegation and Access",
       "summary": "AWS Partners, Managed Service Providers (MSPs), and central IT teams can now use Cross Organization Delegation and Access (CODA), a new feature of AWS Identity and Access Management, to securely manag...",
@@ -6119,64 +6219,24 @@
       "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/amazon-evs-fedramp-class-c/",
       "source": "AWS What's New",
       "isNew": false
-    },
-    {
-      "id": "8e266f4961089d5d0430802570c37674f4e658fd",
-      "title": "Amazon EC2 X8i instances are now available in the South America (São Paulo) Region",
-      "summary": "Starting today, Amazon Elastic Compute Cloud (Amazon EC2) X8i instances are available in the South America (São Paulo) region. These instances are powered by custom Intel Xeon 6 processors available o...",
-      "category": "COMPUTE",
-      "timestamp": "2026-09-18T22:16:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/ec2-x8i-south-america-sao-paulo/",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "a82162b1ebefec325f67abfd6af7dfe4158ad68a",
-      "title": "AWS Continuum now supports credential testing and accessible domain suggestions ",
-      "summary": "AWS Continuum for penetration testing is a frontier agent that proactively secures applications throughout the development lifecycle by offering on-demand, customized penetration testing with real exp...",
-      "category": "SECURITY",
-      "timestamp": "2026-09-18T18:34:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/aws-security-agent/",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "08d407c03041390903f0983af013d2c72ef67d19",
-      "title": "Amazon ECS Express Mode now supports AWS Graviton (ARM64) workloads",
-      "summary": "Amazon Elastic Container Service Express Mode now supports specifying ARM64 as the CPU architecture for your service, making it easy to deploy ARM-based container images on AWS Graviton-powered comput...",
-      "category": "CONTAINERS",
-      "timestamp": "2026-09-18T17:27:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/amazon-ecs-express-mode-arm-architecture/",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "f9bb98a39a242f5bb0b2afc5ffd5705ebe1f3b65",
-      "title": "AWS Resilience Hub adds three new capabilities",
-      "summary": "The next generation of AWS Resilience Hub is a central location in the AWS that helps platform engineering and site reliability teams assess and strengthen the resilience of their workloads running on...",
-      "category": "AI_ML",
-      "timestamp": "2026-09-18T16:49:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/resilience-hub-eks-dependency-policy/",
-      "source": "AWS What's New",
-      "isNew": false
     }
   ],
   "stats": {
-    "total": 616,
+    "total": 622,
     "byCategory": {
-      "SECURITY": 155,
-      "DATABASE": 84,
-      "STORAGE": 32,
-      "OTHER": 129,
+      "ANALYTICS": 15,
+      "OTHER": 134,
       "COMPUTE": 51,
-      "CONTAINERS": 29,
+      "SECURITY": 156,
+      "DATABASE": 85,
+      "STORAGE": 32,
+      "CONTAINERS": 28,
       "SERVERLESS": 17,
-      "AI_ML": 92,
+      "AI_ML": 91,
       "NETWORKING": 12,
-      "ANALYTICS": 14,
       "DEVTOOLS": 1
     },
-    "lastUpdated": "2026-12-17T16:17:49.394Z"
+    "lastUpdated": "2026-12-18T01:14:21.052Z"
   },
-  "generatedAt": "2026-12-17T16:17:49.394Z"
+  "generatedAt": "2026-12-18T01:14:21.053Z"
 }
