@@ -101,6 +101,16 @@
       "isNew": false
     },
     {
+      "id": "d95ba80f7dd6052e7d31f8d1847e7bcedbdcd432",
+      "title": "Amazon VPC IPAM policies now support Network Load Balancers",
+      "summary": "Amazon Virtual Private Cloud (VPC) IP Address Manager (IPAM) policies now let you control which public IPv4 addresses your internet-facing Network Load Balancers (NLBs) use. You can now centrally conf...",
+      "category": "SECURITY",
+      "timestamp": "2026-12-18T08:00:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/vpc-ipam-policies-support-nlb/",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
       "id": "b80baed817d7a775dd8763b75be7cde6c9e72d82",
       "title": "Apache Iceberg materialized views now build entire data lake pipelines in SQL and run queries up to 9x faster",
       "summary": "AWS announces the ability to build an entire data lake pipeline in SQL with Apache Iceberg materialized views. A materialized view precomputes a query and stores the result as an Apache Iceberg table ...",
@@ -6322,9 +6332,9 @@
     }
   ],
   "stats": {
-    "total": 632,
+    "total": 633,
     "byCategory": {
-      "SECURITY": 157,
+      "SECURITY": 158,
       "DATABASE": 88,
       "COMPUTE": 53,
       "SERVERLESS": 18,
@@ -6336,7 +6346,7 @@
       "NETWORKING": 12,
       "DEVTOOLS": 1
     },
-    "lastUpdated": "2026-12-19T01:01:25.476Z"
+    "lastUpdated": "2026-12-19T15:22:46.136Z"
   },
-  "generatedAt": "2026-12-19T01:01:25.476Z"
+  "generatedAt": "2026-12-19T15:22:46.136Z"
 }
