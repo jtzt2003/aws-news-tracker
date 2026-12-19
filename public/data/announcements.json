@@ -1,6 +1,106 @@
 {
   "announcements": [
     {
+      "id": "ce2a3d1f35df05633b22f6975fcd0ec56ee018ff",
+      "title": "AWS Control Tower AFT 1.25.0 adds AWS European Sovereign Cloud and security controls",
+      "summary": "AWS Control Tower Account Factory for Terraform (AFT) is now available in the AWS European Sovereign Cloud. AFT is an AWS solution that automates account provisioning and customization in AWS Control ...",
+      "category": "SECURITY",
+      "timestamp": "2026-12-18T22:43:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-control-tower-aft/",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
+      "id": "60823cb0a471f6edd060c18eec318bb570f77800",
+      "title": "Amazon Aurora DSQL now supports three-active multi-Region cluster peering",
+      "summary": "Amazon Aurora DSQL now supports three-active multi-Region cluster peering. Each of the three peered Regions has its own endpoint and a full copy of your data, and applications in all three Regions rea...",
+      "category": "DATABASE",
+      "timestamp": "2026-12-18T19:32:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-three-active-multi-region-cluster-peering/",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
+      "id": "d9f0fcc412c6f9d80fd573e88d47e1720967bf71",
+      "title": "Amazon Aurora DSQL now supports PostgreSQL triggers",
+      "summary": "Amazon Aurora DSQL now supports PostgreSQL triggers. A trigger runs a function automatically when an INSERT, UPDATE, or DELETE changes a table or view.\n \nYou can run a trigger before or after the oper...",
+      "category": "DATABASE",
+      "timestamp": "2026-12-18T19:23:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-triggers/",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
+      "id": "ab0b3782207eb8004c8e08d87337886dfb379000",
+      "title": "Amazon EC2 G7 instances now available in AWS GovCloud (US-West) Region",
+      "summary": "Amazon Elastic Compute Cloud (Amazon EC2) G7 instances powered by NVIDIA RTX PRO 4500 Blackwell Server Edition GPUs are now available in AWS GovCloud (US-West) Region. G7 instances deliver up to 4.6x ...",
+      "category": "COMPUTE",
+      "timestamp": "2026-12-18T18:00:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-g7-govcloud-west/",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
+      "id": "7bee7cd5ef42bfe0f7db8d10578991b492e94f36",
+      "title": "Amazon EC2 G7 instances now available in additional Regions",
+      "summary": "Amazon Elastic Compute Cloud (Amazon EC2) G7 instances powered by NVIDIA RTX PRO 4500 Blackwell Server Edition GPUs are now available in AWS Israel (Tel Aviv), Asia Pacific (Seoul, Tokyo) and Canada (...",
+      "category": "COMPUTE",
+      "timestamp": "2026-12-18T18:00:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-g7-additional-regions/",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
+      "id": "752b31fd336009ebb8790df21e46c032ce13ee5b",
+      "title": "AWS Lambda durable functions now supports stopping executions in bulk",
+      "summary": "AWS Lambda durable functions now supports stopping durable executions in bulk. When a bug or operational incident results in the need to stop multiple durable executions, you can now stop a set of exe...",
+      "category": "SERVERLESS",
+      "timestamp": "2026-12-18T17:37:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/lambda-bulk-stop-executions/",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
+      "id": "003dd78ce5baa56ab851ea19f19a0b31b4d0fddb",
+      "title": "AWS Clean Rooms supports larger worker types up to 32 vCPU for PySpark",
+      "summary": "AWS Clean Rooms now supports larger worker types of up to 32 vCPUs with 244 GB of memory for PySpark analyses, letting you run more compute and memory-intensive workloads. Previously, the largest work...",
+      "category": "OTHER",
+      "timestamp": "2026-12-18T17:15:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-clean-rooms-32-vcpu-worker-types-pyspark/",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
+      "id": "10b26cf3d86490ada873e11b562bc6ef94a7cfd5",
+      "title": "Amazon Connect Customer Global Resiliency now moves customer first callbacks to linked AWS Region during a region switch",
+      "summary": "Amazon Connect Customer Global Resiliency now moves queued customer first callbacks to your linked AWS Region during a region switch. End users who chose a callback instead of waiting on hold get thei...",
+      "category": "OTHER",
+      "timestamp": "2026-12-18T16:00:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/connect-customer-global-resiliency-customer-first-callback",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
+      "id": "e28d1f92dcddaadacd185313952361dd2cab66f0",
+      "title": "Amazon RDS for Db2 now supports major version upgrades to Db2 12.1 ",
+      "summary": "Amazon Relational Database Service (Amazon RDS) for Db2 now supports in-place major version upgrades from Db2 11.5 to Db2 12.1.5 and later.​\n \n​​​You can upgrade by modifying the DB instance using the...",
+      "category": "DATABASE",
+      "timestamp": "2026-12-18T08:08:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-db2-major-version-upgrade",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
+      "id": "0c17227a2f456d0ad570cb7d2c19230817a4de86",
+      "title": "Amazon SES now supports automatic domain verification with Domain Connect",
+      "summary": "Amazon Simple Email Service (SES) now supports domain verification using Domain Connect, an open protocol being adopted by the top DNS providers that enables providers to apply DNS records on a custom...",
+      "category": "OTHER",
+      "timestamp": "2026-12-18T08:00:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-supports-domain-connect/",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
       "id": "b80baed817d7a775dd8763b75be7cde6c9e72d82",
       "title": "Apache Iceberg materialized views now build entire data lake pipelines in SQL and run queries up to 9x faster",
       "summary": "AWS announces the ability to build an entire data lake pipeline in SQL with Apache Iceberg materialized views. A materialized view precomputes a query and stores the result as an Apache Iceberg table ...",
@@ -6222,21 +6322,21 @@
     }
   ],
   "stats": {
-    "total": 622,
+    "total": 632,
     "byCategory": {
+      "SECURITY": 157,
+      "DATABASE": 88,
+      "COMPUTE": 53,
+      "SERVERLESS": 18,
+      "OTHER": 137,
       "ANALYTICS": 15,
-      "OTHER": 134,
-      "COMPUTE": 51,
-      "SECURITY": 156,
-      "DATABASE": 85,
       "STORAGE": 32,
       "CONTAINERS": 28,
-      "SERVERLESS": 17,
       "AI_ML": 91,
       "NETWORKING": 12,
       "DEVTOOLS": 1
     },
-    "lastUpdated": "2026-12-18T16:04:11.496Z"
+    "lastUpdated": "2026-12-19T01:01:25.476Z"
   },
-  "generatedAt": "2026-12-18T16:04:11.496Z"
+  "generatedAt": "2026-12-19T01:01:25.476Z"
 }
