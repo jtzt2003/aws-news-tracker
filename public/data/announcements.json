@@ -1,12 +1,42 @@
 {
   "announcements": [
     {
+      "id": "75603feea91d63eb894b06a02134ddb8149c2d91",
+      "title": "OpenAI Voyager program is now available to AWS customers in gated preview",
+      "summary": "Starting today, the Voyager program from OpenAI is available to AWS customers in gated preview. Voyager gives eligible organizations earlier access to the most advanced AI capabilities from OpenAI so ...",
+      "category": "AI_ML",
+      "timestamp": "2026-12-21T16:06:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-voyager-program-gpt-ada-amazon-bedrock/",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
+      "id": "ea5cc1f1a29e0339a69844d44a521a8ff9645200",
+      "title": "Amazon Connect Customer simplifies Cases APIs for faster integration",
+      "summary": "Amazon Connect Customer simplifies more than 20 Cases APIs, helping developers integrate Cases into custom agent workspaces and business applications with fewer API calls and less code. Developers can...",
+      "category": "OTHER",
+      "timestamp": "2026-12-21T16:00:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-simplifies-cases-apis",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
       "id": "ce2a3d1f35df05633b22f6975fcd0ec56ee018ff",
       "title": "AWS Control Tower AFT 1.25.0 adds AWS European Sovereign Cloud and security controls",
       "summary": "AWS Control Tower Account Factory for Terraform (AFT) is now available in the AWS European Sovereign Cloud. AFT is an AWS solution that automates account provisioning and customization in AWS Control ...",
       "category": "SECURITY",
       "timestamp": "2026-12-18T22:43:00.000Z",
       "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-control-tower-aft/",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
+      "id": "21764a3e66005b735660d7a33df4969b70585f01",
+      "title": "AWS Payment Cryptography now available in Asia Pacific (New Zealand)",
+      "summary": "AWS Payment Cryptography is now available in the Asia Pacific (New Zealand) Region, expanding the service's global footprint. Customers with latency-sensitive payment applications can now build, deplo...",
+      "category": "OTHER",
+      "timestamp": "2026-12-18T21:00:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-payment-cryptography-asia/",
       "source": "AWS What's New",
       "isNew": false
     },
@@ -6219,114 +6249,24 @@
       "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/aws-billing-transfer-supports-automatic-billing-group-creation/",
       "source": "AWS What's New",
       "isNew": false
-    },
-    {
-      "id": "550bed1161044a3d69be78ef263de16f06f52280",
-      "title": "OpenAI GPT-6 Sol and GPT-6 Luna are now generally available on Amazon Bedrock ",
-      "summary": "Today, AWS announces the general availability of GPT-6 Sol and GPT-6 Luna from OpenAI on Amazon Bedrock. Expanding the GPT-6 family alongside Astra, these two models give teams more ways to balance in...",
-      "category": "SECURITY",
-      "timestamp": "2026-09-22T18:09:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/openai-gpt-6-sol-luna-on-amazon-bedrock/",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "5b6b2be06e92f9d20ace25256420c010b66ad1c6",
-      "title": "Claude Opus 5.5 is now available on AWS GovCloud (US)",
-      "summary": "AWS GovCloud (US) now offers Claude Opus 5.5, Anthropic’s most capable Opus model yet and, the first of the Claude 5.5 model family, a better collaborator that handles long-running coding and knowledg...",
-      "category": "AI_ML",
-      "timestamp": "2026-09-22T15:00:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/claude-opus-5-5-aws-govcloud/",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "acff23730db7e664551e9a21a6c4285ac943a02e",
-      "title": "Claude Opus 5.5 is now available on AWS ",
-      "summary": "AWS now offers Claude Opus 5.5, Anthropic’s most capable Opus model yet and, the first of the Claude 5.5 model family, a better collaborator that handles long-running coding and knowledge work, report...",
-      "category": "AI_ML",
-      "timestamp": "2026-09-22T15:00:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/claude-opus-5-5-aws/",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "2bc1064312a16a716dd5bbb87280355d7c01e429",
-      "title": "AWS Security Hub AI Inventory adds Azure self-hosted instance support",
-      "summary": "AWS Security Hub AI Inventory now supports discovering and cataloging AI assets running on self-hosted instances in Microsoft Azure. This expansion extends Security Hub's existing self-hosted discover...",
-      "category": "SECURITY",
-      "timestamp": "2026-09-22T08:00:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/security-hub-ai-inventory-azure-support/",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "47c6cb5f51c638ca47474e2c71639bc2c95f4e8a",
-      "title": "Amazon Route 53 Resolver is now generally available on second-generation AWS Outposts racks",
-      "summary": "Amazon Route 53 Resolver is now generally available on second-generation AWS Outposts, providing local, managed recursive DNS resolution directly on your Outpost. DNS queries from workloads running on...",
-      "category": "COMPUTE",
-      "timestamp": "2026-09-22T08:00:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/route-53-resolver-gen2-outposts/",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "215372dca479c6175a2a5c8942d99b845915ed5b",
-      "title": "AWS Glue Data Quality delivers context-specific rule recommendations in seconds",
-      "summary": "AWS Glue Data Quality now generates data quality rules in seconds, reducing the time to establish data quality checks for your tables in the AWS Glue Data Catalog. You get a ready-to-use set of rules ...",
-      "category": "AI_ML",
-      "timestamp": "2026-09-22T08:00:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/glue-data-quality-rule-recommendations/",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "5b1280bd340af63d9f583c745f24a5034db1a5ca",
-      "title": "Amazon EMR introduces Long Term Support with Apache Spark 4.1",
-      "summary": "Amazon EMR introduces Long Term Support (LTS) releases, starting with emr-spark-8.1.0 and Apache Spark 4.1. With LTS, designated versions of the AWS runtime for Apache Spark receive 36 months of suppo...",
-      "category": "SECURITY",
-      "timestamp": "2026-09-22T08:00:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/amazon-emr-long-term-support-spark-4-1/",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "6bd97fb745fc25858d2cd258168f59f4a7c84947",
-      "title": "Amazon EMR 7.14 is now available",
-      "summary": "Amazon EMR 7.14 is now available with new features across Amazon EMR on EC2, Amazon EMR on EKS, and Amazon EMR Serverless, along with version upgrades for additional applications. This release also up...",
-      "category": "CONTAINERS",
-      "timestamp": "2026-09-22T08:00:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/amazon-emr-7-14-available/",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "b9133b51c8ad5d29667a33eee8af1f7dc610cf11",
-      "title": "Amazon RDS Custom now supports the latest CU for Microsoft SQL Server",
-      "summary": "Amazon Relational Database Service (Amazon RDS) Custom for SQL Server now supports the latest Cumulative Updates (CU) for Microsoft SQL Server. This release includes support for SQL Server 2022 CU26 K...",
-      "category": "DATABASE",
-      "timestamp": "2026-09-22T07:30:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/amazon-rds-custom-supports-latest-cu-gdr-microsoft-sql-server/",
-      "source": "AWS What's New",
-      "isNew": false
     }
   ],
   "stats": {
-    "total": 631,
+    "total": 625,
     "byCategory": {
-      "SECURITY": 157,
-      "DATABASE": 88,
-      "COMPUTE": 53,
+      "AI_ML": 89,
+      "OTHER": 139,
+      "SECURITY": 154,
+      "DATABASE": 87,
+      "COMPUTE": 52,
       "SERVERLESS": 18,
-      "OTHER": 137,
       "ANALYTICS": 15,
       "STORAGE": 32,
-      "CONTAINERS": 27,
-      "AI_ML": 91,
+      "CONTAINERS": 26,
       "NETWORKING": 12,
       "DEVTOOLS": 1
     },
-    "lastUpdated": "2026-12-21T00:55:38.089Z"
+    "lastUpdated": "2026-12-21T19:40:38.644Z"
   },
-  "generatedAt": "2026-12-21T00:55:38.089Z"
+  "generatedAt": "2026-12-21T19:40:38.645Z"
 }
