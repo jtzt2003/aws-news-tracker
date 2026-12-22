@@ -6279,54 +6279,24 @@
       "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/amazon-bedrock-managed-knowledge-base-salesforce-zendesk-native-data-source-connectors/",
       "source": "AWS What's New",
       "isNew": false
-    },
-    {
-      "id": "7e926e016272c79ce740ef13b8406e0af4acc7f1",
-      "title": "Amazon Connect Customer now provides routing step data in the analytics data lake ",
-      "summary": "Amazon Connect Customer now provides routing step data in the analytics data lake, making it easier for customers to generate insights from routing decisions. Using the data lake, customers can levera...",
-      "category": "ANALYTICS",
-      "timestamp": "2026-09-23T16:00:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/amazon-connect-routing-step-data/",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "5ce740600bb994de2250041b03d5022ace850a08",
-      "title": "Amazon EMR on EKS now supports IPv6 Amazon EKS clusters",
-      "summary": "Today, AWS announces that Amazon EMR on EKS now supports running workloads on IPv6 Amazon Elastic Kubernetes Service (Amazon EKS) clusters. Amazon EMR on EKS enables data platform and analytics teams ...",
-      "category": "AI_ML",
-      "timestamp": "2026-09-23T15:00:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/amazon-emr-eks-ipv6-support",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "17601a4ebc94e57cf1565be9b5a4fdd8eb98d9ea",
-      "title": "Amazon DynamoDB global tables with multi-Region strong consistency now supports additional AWS Regions and cross-continent configurations",
-      "summary": "Starting today, Amazon DynamoDB global tables with multi-Region strong consistency (MRSC) is available in five additional AWS Regions: Canada (Central), Europe (Stockholm), Europe (Spain), Asia Pacifi...",
-      "category": "DATABASE",
-      "timestamp": "2026-09-23T08:00:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/dynamodb-mrsc-additional-regions/",
-      "source": "AWS What's New",
-      "isNew": false
     }
   ],
   "stats": {
-    "total": 631,
+    "total": 628,
     "byCategory": {
       "SECURITY": 156,
       "OTHER": 141,
-      "AI_ML": 91,
-      "DATABASE": 87,
+      "AI_ML": 90,
+      "DATABASE": 86,
       "COMPUTE": 52,
       "SERVERLESS": 18,
-      "ANALYTICS": 15,
+      "ANALYTICS": 14,
       "STORAGE": 32,
       "CONTAINERS": 26,
       "NETWORKING": 12,
       "DEVTOOLS": 1
     },
-    "lastUpdated": "2026-12-22T03:02:33.626Z"
+    "lastUpdated": "2026-12-22T17:24:15.991Z"
   },
-  "generatedAt": "2026-12-22T03:02:33.626Z"
+  "generatedAt": "2026-12-22T17:24:15.991Z"
 }
