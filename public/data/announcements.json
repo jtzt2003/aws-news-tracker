@@ -1,6 +1,66 @@
 {
   "announcements": [
     {
+      "id": "6d24884156d46512c4b2560f32ff247093d36327",
+      "title": "Amazon VPC now supports custom rule limits for individual security groups",
+      "summary": "Amazon Virtual Private Cloud (Amazon VPC) now lets you configure the maximum number of inbound or outbound rules for each security group. This way, you can set up different rule limits on different se...",
+      "category": "SECURITY",
+      "timestamp": "2026-12-21T23:31:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/custom-rule-limits/",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
+      "id": "4706543c8dabc1bca4cfe4b8f8508edf030f517b",
+      "title": "AWS Deadline Cloud now includes idle worker costs in usage explorer and budget manager",
+      "summary": "AWS Deadline Cloud now tracks worker compute costs that accrue outside of job sessions, including worker startup, shutdown, and idle time between sessions. Deadline Cloud is a fully managed service th...",
+      "category": "OTHER",
+      "timestamp": "2026-12-21T23:12:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/deadline-cloud-idle-worker-costs/",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
+      "id": "5e4d1ba2535a2056f8f8288955668ec9b371d4ab",
+      "title": "Claude Sonnet 5.6 and Claude Opus 5.6 are now available on Amazon Bedrock in AWS GovCloud (US)",
+      "summary": "AWS now offers Claude Sonnet 5.6 and Claude Opus 5.6, the latest Claude models for everyday coding and professional work, on Amazon Bedrock in the AWS GovCloud (US-West) and AWS GovCloud (US-East) Reg...",
+      "category": "AI_ML",
+      "timestamp": "2026-12-21T20:25:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-sonnet-opus-5-6-govcloud/",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
+      "id": "b68922e109ba0668b20d033e8d1147a82422a98c",
+      "title": "Amazon Connect Customer adds 50 new voices for agentic self-service",
+      "summary": "Amazon Connect Customer adds 50 new voices for agentic self-service across 36 existing locales, bringing the total to more than 200 voice options. With this launch, you can deliver natural conversatio...",
+      "category": "OTHER",
+      "timestamp": "2026-12-21T20:13:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-50-new-voices/",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
+      "id": "422a0464064b801aef45e6619196e10accb34710",
+      "title": "Amazon Connect Customer Profiles now supports Amazon Connect Customer Global Resiliency",
+      "summary": "Amazon Connect Customer Profiles supports global resiliency for your customer data stored within Amazon Connect Customer. You configure Customer Profiles once in the source Region, and the service cop...",
+      "category": "OTHER",
+      "timestamp": "2026-12-21T20:00:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/connect-profiles-global-resiliency/",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
+      "id": "962c4cba6c0f7535cca57a5b4538a0b082889a82",
+      "title": "Amazon Connect Customer now supports four new locales for agentic voice experiences",
+      "summary": "Amazon Connect Customer now supports four new locales for agentic voice, with 18 new natural-sounding voices across Catalan (ca-ES), Basque (eu-ES), Galician (gl-ES), and Cantonese (zh-HK). With this ...",
+      "category": "OTHER",
+      "timestamp": "2026-12-21T18:30:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-4-new-locales/",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
       "id": "75603feea91d63eb894b06a02134ddb8149c2d91",
       "title": "OpenAI Voyager program is now available to AWS customers in gated preview",
       "summary": "Starting today, the Voyager program from OpenAI is available to AWS customers in gated preview. Voyager gives eligible organizations earlier access to the most advanced AI capabilities from OpenAI so ...",
@@ -17,6 +77,26 @@
       "category": "OTHER",
       "timestamp": "2026-12-21T16:00:00.000Z",
       "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-simplifies-cases-apis",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
+      "id": "ea5eade6f7f2802c32bfc75e1064b7393ecc860f",
+      "title": "Daybreak Red: GPT-6.2 Cyber from OpenAI is now available on Amazon Bedrock",
+      "summary": "Starting today, eligible customers can access Daybreak Red: GPT-6.2 Cyber from OpenAI on Amazon Bedrock. GPT-6.2 Cyber is a part of Daybreak, the cyber defense initiative from OpenAI that gives defend...",
+      "category": "SECURITY",
+      "timestamp": "2026-12-21T16:00:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-daybreak-red-cyber-6-2-amazon-bedrock/",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
+      "id": "7324b58d7ffc89136e13166df4509adbe87d256e",
+      "title": "Claude Sonnet 5.6 and Claude Opus 5.6 are now available on AWS",
+      "summary": "AWS now offers Claude Sonnet 5.6 and Claude Opus 5.6, the latest Claude models for everyday coding and professional work.\n \nClaude Opus 5.6 is the most intelligent Claude Opus model for complex coding...",
+      "category": "AI_ML",
+      "timestamp": "2026-12-21T15:00:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-sonnet-opus-5-6-aws/",
       "source": "AWS What's New",
       "isNew": false
     },
@@ -6229,34 +6309,14 @@
       "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/dynamodb-mrsc-additional-regions/",
       "source": "AWS What's New",
       "isNew": false
-    },
-    {
-      "id": "378eb1d1b12e04e4c37dcda76f6d4d123b7c7807",
-      "title": "Amazon CloudWatch Omni: AI-first observability for agents and applications",
-      "summary": "AWS announces the general availability of Amazon CloudWatch Omni, an evolution of Amazon CloudWatch. Omni is an AI-powered observability experience organized around your teams and the applications the...",
-      "category": "OTHER",
-      "timestamp": "2026-09-23T00:06:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/amazon-cloudwatch-omni-ai/",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "efb42a36602d7ff049a4ca138a76a159e7e4b287",
-      "title": "Billing Transfer now supports automatic billing group creation for two-level transfers",
-      "summary": "AWS Billing Transfer users can now enable the Auto-Billing Transfer Billing Group Creation, a new AWS Billing Conductor preference that eliminates the manual billing group configuration in two-level b...",
-      "category": "OTHER",
-      "timestamp": "2026-09-22T20:08:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/aws-billing-transfer-supports-automatic-billing-group-creation/",
-      "source": "AWS What's New",
-      "isNew": false
     }
   ],
   "stats": {
-    "total": 625,
+    "total": 631,
     "byCategory": {
-      "AI_ML": 89,
-      "OTHER": 139,
-      "SECURITY": 154,
+      "SECURITY": 156,
+      "OTHER": 141,
+      "AI_ML": 91,
       "DATABASE": 87,
       "COMPUTE": 52,
       "SERVERLESS": 18,
@@ -6266,7 +6326,7 @@
       "NETWORKING": 12,
       "DEVTOOLS": 1
     },
-    "lastUpdated": "2026-12-21T19:40:38.644Z"
+    "lastUpdated": "2026-12-22T03:02:33.626Z"
   },
-  "generatedAt": "2026-12-21T19:40:38.645Z"
+  "generatedAt": "2026-12-22T03:02:33.626Z"
 }
