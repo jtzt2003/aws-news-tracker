@@ -1,6 +1,76 @@
 {
   "announcements": [
     {
+      "id": "3c5252afacf6c5a1fed692be5b01c32065de7f2c",
+      "title": "AWS Account Management now supports self-service account reopening",
+      "summary": "Today, AWS Account Management announces self-service account reopening for AWS accounts. You can now reopen a standalone, management, or member account that you closed yourself, during the post-closur...",
+      "category": "OTHER",
+      "timestamp": "2026-12-23T00:49:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-account-management-self-service-reopening/",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
+      "id": "8d509094c492b60eaa436fdc4db4444b8c332cb3",
+      "title": "Amazon S3 Tables now support writing rows directly into Apache Iceberg tables in 9 additional AWS Regions",
+      "summary": "You can now stream rows directly into Apache Iceberg tables in Amazon S3 Tables in 9 additional AWS Regions: US West (N. California), Canada (Central), Asia Pacific (Hong Kong, Hyderabad, Malaysia, Os...",
+      "category": "DATABASE",
+      "timestamp": "2026-12-22T20:00:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-tables-direct-streaming-ingestion-additional-regions/",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
+      "id": "60689d0ba66e68d2024e27a8d161948145011ada",
+      "title": "Amazon Cognito now supports shared managed login branding",
+      "summary": "Amazon Cognito now supports assigning one managed login branding style and one set of terms documents to multiple application clients (app clients) in a user pool. Amazon Cognito helps you add sign-up...",
+      "category": "SECURITY",
+      "timestamp": "2026-12-22T19:00:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/cognito-shared-branding/",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
+      "id": "a3e2e96804b62b0926266fac7b851355b35a0576",
+      "title": "Amazon S3 Files is now available in the AWS European Sovereign Cloud",
+      "summary": "Amazon S3 Files is now available in the AWS European Sovereign Cloud. S3 Files delivers a shared file system that connects any AWS compute resource directly with your data in Amazon S3. That means fil...",
+      "category": "STORAGE",
+      "timestamp": "2026-12-22T18:24:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-files-european-sovereign-cloud/",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
+      "id": "eea413ce37b5f11c9f39f81b907e465eb34c14bb",
+      "title": "Amazon RDS for PostgreSQL announces Extended Support minor versions 13.23-rds.20261112 ,12.22-rds.20261113, and 11.22-rds.20261202",
+      "summary": "Amazon Relational Database Service (RDS) for PostgreSQL announces Amazon RDS Extended Support minor versions 13.23-rds.20261112 ,12.22-rds.20261113, and 11.22-rds.20261202.\n \nAmazon RDS Extended Suppo...",
+      "category": "DATABASE",
+      "timestamp": "2026-12-22T17:00:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-postgresql-extended-support/",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
+      "id": "89ff05efd8ca66fea65181de94098fd976cdd3cb",
+      "title": "Amazon RDS Custom now supports the latest Cumulative Update and GDR updates for Microsoft SQL Server",
+      "summary": "Amazon Relational Database Service (Amazon RDS) Custom for SQL Server now supports the latest Cumulative Updates (CU) and General Distribution Release (GDR) updates for Microsoft SQL Server. This rele...",
+      "category": "DATABASE",
+      "timestamp": "2026-12-22T08:30:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-custom-supports-latest-cumulative-update-gdr-microsoft-sql-server/",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
+      "id": "171e0a621ee8429c126eedc06d0de2cf8e3bb628",
+      "title": "AWS Organizations now protects primary email with multi-party approval ",
+      "summary": "AWS Organizations now supports Multi-party approval for changes to the primary email address of your organizations’s management account. Until now, only the root user could change this email address, ...",
+      "category": "SECURITY",
+      "timestamp": "2026-12-22T08:00:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/multi-party-approval-primary-email/",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
       "id": "6d24884156d46512c4b2560f32ff247093d36327",
       "title": "Amazon VPC now supports custom rule limits for individual security groups",
       "summary": "Amazon Virtual Private Cloud (Amazon VPC) now lets you configure the maximum number of inbound or outbound rules for each security group. This way, you can set up different rule limits on different se...",
@@ -6259,44 +6329,24 @@
       "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/amazon-rds-sql-server-multi-az-developer-edition/",
       "source": "AWS What's New",
       "isNew": false
-    },
-    {
-      "id": "24336307eb6b98ff6213e817d26a1ab81aee7ceb",
-      "title": "Amazon Kinesis Data Streams announces Service-Managed Partition Keys for simplified data ingestion",
-      "summary": "Amazon Kinesis Data Streams now supports service-managed partition keys for On-Demand Standard and On-Demand Advantage streams, automatically distributing records across shards without requiring custo...",
-      "category": "ANALYTICS",
-      "timestamp": "2026-09-23T22:51:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/kinesis/service-managed-partition-keys",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "6fd1598d6f0a60355bc3f5ad482ace869bd145c7",
-      "title": "Amazon Bedrock Managed Knowledge Base now supports Salesforce and Zendesk as native data source connectors",
-      "summary": "AWS announces Salesforce and Zendesk data source connectors for Amazon Bedrock Managed Knowledge Base, a fully managed retrieval-augmented generation (RAG) service. Customers can now sync Salesforce k...",
-      "category": "AI_ML",
-      "timestamp": "2026-09-23T17:41:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/amazon-bedrock-managed-knowledge-base-salesforce-zendesk-native-data-source-connectors/",
-      "source": "AWS What's New",
-      "isNew": false
     }
   ],
   "stats": {
-    "total": 628,
+    "total": 633,
     "byCategory": {
-      "SECURITY": 156,
-      "OTHER": 141,
-      "AI_ML": 90,
-      "DATABASE": 86,
+      "OTHER": 142,
+      "DATABASE": 89,
+      "SECURITY": 158,
+      "STORAGE": 33,
+      "AI_ML": 89,
       "COMPUTE": 52,
       "SERVERLESS": 18,
-      "ANALYTICS": 14,
-      "STORAGE": 32,
+      "ANALYTICS": 13,
       "CONTAINERS": 26,
       "NETWORKING": 12,
       "DEVTOOLS": 1
     },
-    "lastUpdated": "2026-12-22T17:24:15.991Z"
+    "lastUpdated": "2026-12-23T01:57:58.237Z"
   },
-  "generatedAt": "2026-12-22T17:24:15.991Z"
+  "generatedAt": "2026-12-23T01:57:58.238Z"
 }
