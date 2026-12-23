@@ -91,6 +91,16 @@
       "isNew": false
     },
     {
+      "id": "f18b57c7e6cb631f9b769a05ae2edab7f8353225",
+      "title": "AWS Network Security Manager is now available in AWS GovCloud (US) Regions",
+      "summary": "Today, AWS announces the general availability of AWS Network Security Manager in AWS GovCloud (US).\n  Network Security Manager features always-on security deployment automation that applies AWS WAF, a...",
+      "category": "SECURITY",
+      "timestamp": "2026-12-21T23:00:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/network-security-mgr-govcloud",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
       "id": "5e4d1ba2535a2056f8f8288955668ec9b371d4ab",
       "title": "Claude Sonnet 5.6 and Claude Opus 5.6 are now available on Amazon Bedrock in AWS GovCloud (US)",
       "summary": "AWS now offers Claude Sonnet 5.6 and Claude Opus 5.6, the latest Claude models for everyday coding and professional work, on Amazon Bedrock in the AWS GovCloud (US-West) and AWS GovCloud (US-East) Reg...",
@@ -6249,104 +6259,24 @@
       "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/durablefunctions-european-sovereign-cloud/",
       "source": "AWS What's New",
       "isNew": false
-    },
-    {
-      "id": "102f439b44633a778306252f6fe1fa8662a46a41",
-      "title": "Amazon RDS for MySQL announces Extended Support minor versions 5.7.44-rds.20260902 and 8.0.46-rds.20260908",
-      "summary": "Amazon Relational Database Service (RDS) for MySQL announces Amazon RDS Extended Support minor versions 5.7.44-rds.20260902 and 8.0.46-rds.20260908.\nAmazon RDS Extended Support provides up to three ad...",
-      "category": "DATABASE",
-      "timestamp": "2026-09-24T16:00:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/amazon-rds-mysql-extended-support-minor-5744-8046-rds/",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "30695c7d9fc037c7619e451fc7ce6ebf3a2a12d8",
-      "title": "Amazon RDS for PostgreSQL now supports PostgreSQL 19 Beta 4 in the Amazon RDS Database Preview Environment",
-      "summary": "Starting today, Amazon RDS for PostgreSQL 19 Beta 4 is available in the Amazon RDS Database Preview Environment, allowing you to evaluate the pre-release of PostgreSQL 19 on Amazon RDS for PostgreSQL....",
-      "category": "DATABASE",
-      "timestamp": "2026-09-24T16:00:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/postgresql-19-beta-4-amazon-rds-database-preview-environment/",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "11e3c564829bce3b1ca7f4fd85dc4ef65638ebd6",
-      "title": "Amazon RDS for PostgreSQL now supports post-quantum TLS key exchange",
-      "summary": "Starting today, Amazon RDS for PostgreSQL introduces support for post-quantum TLS (PQ-TLS) key exchange, providing you with post-quantum cryptography options for encrypting your data in-transit.\nRDS f...",
-      "category": "SECURITY",
-      "timestamp": "2026-09-24T16:00:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/postgresql-post-quantum-tls-key-exchange/",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "f93a38031e91325577f7a27ea6f97953a360bc1f",
-      "title": "AWS Network Security Manager is now generally available in US East (N. Virginia) Region",
-      "summary": "Today, AWS announces the general availability of AWS Network Security Manager, a comprehensive network security management solution designed to simplify security policy deployment and enforcement at s...",
-      "category": "SECURITY",
-      "timestamp": "2026-09-24T15:00:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/network-security-manager-us-east-va/",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "c27199b60914af63fde602b72ac76703ef6bbb73",
-      "title": "Amazon SageMaker HyperPod Inference Gateway for scalable LLM inference",
-      "summary": "Amazon SageMaker HyperPod Inference Gateway is a Kubernetes-native, GPU-aware routing system that deploys as a single EKS managed add-on on existing SageMaker HyperPod infrastructure with zero applica...",
-      "category": "AI_ML",
-      "timestamp": "2026-09-24T08:00:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/sagemaker-hyperpod-inference-gateway/",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "f8f8b4912863f7f0122905a28a162b54cfe75757",
-      "title": "Run interactive workloads on Amazon EMR on EKS with Spark Connect",
-      "summary": "Amazon EMR on EKS now supports interactive Apache Spark sessions with Spark Connect. Data engineers and data scientists can develop and debug Apache Spark applications interactively from managed noteb...",
-      "category": "AI_ML",
-      "timestamp": "2026-09-24T08:00:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/emr-eks-spark-connect-interactive/",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "129c164dbd787754821ce3d5818c7154cd949957",
-      "title": "Amazon GameLift Servers now available in 5 new regions and 8 Local Zones",
-      "summary": "Amazon GameLift Servers is a fully managed service for deploying, operating, and scaling dedicated game servers for multiplayer games. High latency caused by geographic distance between players and se...",
-      "category": "COMPUTE",
-      "timestamp": "2026-09-24T08:00:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/amazon-gamelift-servers-region-expansion-2026",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "70415bc58168b506df00b7f456b6a11ad2d32682",
-      "title": "Amazon RDS supports Multi-AZ for SQL Server Developer Edition",
-      "summary": "Amazon Relational Database Service (Amazon RDS) for SQL Server now supports Multi-AZ deployments using Always On Availability Groups for SQL Server Developer Edition. Multi-AZ deployments maintain a s...",
-      "category": "DATABASE",
-      "timestamp": "2026-09-24T07:00:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/amazon-rds-sql-server-multi-az-developer-edition/",
-      "source": "AWS What's New",
-      "isNew": false
     }
   ],
   "stats": {
-    "total": 633,
+    "total": 626,
     "byCategory": {
       "OTHER": 142,
-      "DATABASE": 89,
-      "SECURITY": 158,
+      "DATABASE": 86,
+      "SECURITY": 157,
       "STORAGE": 33,
-      "AI_ML": 89,
-      "COMPUTE": 52,
+      "AI_ML": 87,
+      "COMPUTE": 51,
       "SERVERLESS": 18,
       "ANALYTICS": 13,
       "CONTAINERS": 26,
       "NETWORKING": 12,
       "DEVTOOLS": 1
     },
-    "lastUpdated": "2026-12-23T01:57:58.237Z"
+    "lastUpdated": "2026-12-23T17:02:30.365Z"
   },
-  "generatedAt": "2026-12-23T01:57:58.238Z"
+  "generatedAt": "2026-12-23T17:02:30.365Z"
 }
