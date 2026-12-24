@@ -6269,64 +6269,24 @@
       "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/aws-sts-vpc-oidc/",
       "source": "AWS What's New",
       "isNew": false
-    },
-    {
-      "id": "db1e59031ade8983550192b3ca98799d24a54b23",
-      "title": "AWS DataSync launches a monitoring dashboard for tracking task executions across your account",
-      "summary": "AWS DataSync now provides a monitoring dashboard in the DataSync console that gives you visibility into your data transfers across your account. For each task execution, you can see its status, data a...",
-      "category": "OTHER",
-      "timestamp": "2026-09-25T15:24:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/datasync-monitoring-dashboard",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "e15da02f45884c84d8d8b2706b1704f199fa0abf",
-      "title": "AWS Elastic Disaster Recovery now supports AWS Graviton-based source servers",
-      "summary": "AWS Elastic Disaster Recovery (AWS DRS) now supports disaster recovery for AWS Graviton-based (arm64) source servers. You can now protect and recover your Graviton workloads with the same simple, reli...",
-      "category": "COMPUTE",
-      "timestamp": "2026-09-25T08:00:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/elastic-disaster-recovery-graviton/",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "7246f998c020f697092e24acf2f2120c7f92f230",
-      "title": "AWS End User Messaging now supports voice calling on WhatsApp",
-      "summary": "AWS End User Messaging now lets businesses place and receive voice calls with their customers directly inside WhatsApp, using the same verified business identity they already use for messaging. With W...",
-      "category": "OTHER",
-      "timestamp": "2026-09-25T07:00:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/aws-end-user-messaging-voice-calling-whatsapp",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "1bf06c1af0e8bd0d3e604495a485c8c9d6a063cc",
-      "title": "AWS End User Messaging and Amazon SES now offer AI agent skills for the AWS MCP Server",
-      "summary": "AWS End User Messaging and Amazon SES now publish AI agent skills for the AWS MCP Server, enabling developers to build and send messages by asking their AI coding agent in plain language. Previously, ...",
-      "category": "OTHER",
-      "timestamp": "2026-09-25T07:00:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/aws-messaging-ses-ai-skills-mcp-server/",
-      "source": "AWS What's New",
-      "isNew": false
     }
   ],
   "stats": {
-    "total": 631,
+    "total": 627,
     "byCategory": {
       "SECURITY": 161,
-      "OTHER": 143,
+      "OTHER": 140,
       "AI_ML": 88,
       "DATABASE": 86,
       "STORAGE": 33,
-      "COMPUTE": 51,
+      "COMPUTE": 50,
       "SERVERLESS": 17,
       "ANALYTICS": 13,
       "CONTAINERS": 26,
       "NETWORKING": 12,
       "DEVTOOLS": 1
     },
-    "lastUpdated": "2026-12-24T02:16:21.752Z"
+    "lastUpdated": "2026-12-24T17:02:56.998Z"
   },
-  "generatedAt": "2026-12-24T02:16:21.753Z"
+  "generatedAt": "2026-12-24T17:02:56.998Z"
 }
