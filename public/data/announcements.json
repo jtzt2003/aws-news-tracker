@@ -1,6 +1,86 @@
 {
   "announcements": [
     {
+      "id": "3eb1adfcfcbadc2436ccd7d46e636c6c73d36d2f",
+      "title": "Amazon ECS Service Connect now supports FIPS mode for service-to-service communication",
+      "summary": "Amazon Elastic Container Service (Amazon ECS) Service Connect now supports Federal Information Processing Standard (FIPS) mode on AWS Fargate, Amazon EC2, and Amazon ECS Managed Instances. If you have...",
+      "category": "SECURITY",
+      "timestamp": "2026-12-23T22:23:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ecs-service-connect-fipsmode/",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
+      "id": "0d9b1bfb263dcb9804ad31f85d0da01533bcb066",
+      "title": "Upgrade Bring Your Own License (BYOL) WorkSpaces in place",
+      "summary": "AWS announces in-place upgrades for Windows 11 Bring Your Own License (BYOL) WorkSpaces, so customers can move to a newer Windows version in place. Users keep their apps and data during the upgrade.\n ...",
+      "category": "OTHER",
+      "timestamp": "2026-12-23T20:37:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/upgrade-windows-11-byol-workspaces/",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
+      "id": "12609dcc644ae9a2c9598ada321a4077a2eaa52a",
+      "title": "New AWS experience now places builders in four additional AWS Regions",
+      "summary": "The new AWS experience is now available in four additional AWS Regions: Europe (Ireland) eu-west-1, Europe (London) eu-west-2, Asia Pacific (Mumbai) ap-south-1, and Asia Pacific (Tokyo) ap-northeast-1...",
+      "category": "OTHER",
+      "timestamp": "2026-12-23T18:11:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-experience-four-new-regions/",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
+      "id": "b5936d09022d49224e6bcdfc59cbdb65c85ea216",
+      "title": "Amazon Aurora now supports PostgreSQL 18.7, 17.12, 16.16, 15.20, and 14.25",
+      "summary": "Amazon Aurora PostgreSQL-Compatible Edition now supports PostgreSQL versions 18.7, 17.12, 16.16, 15.20, and 14.25, which include bug fixes from the PostgreSQL community and Aurora-specific enhancement...",
+      "category": "SECURITY",
+      "timestamp": "2026-12-23T17:00:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-aurora-postgresql-18-7-17-12-16-16-15-20-14-25/",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
+      "id": "cbc3ad4aa61d0980e22dd0417ee9062853271c7c",
+      "title": "Amazon EC2 M9g instances are now available in additional regions",
+      "summary": "Starting today, Amazon Elastic Compute Cloud (Amazon EC2) M9g, powered by AWS Graviton5 processors, are available in Europe (Stockholm. London, Paris). AWS Graviton5 processors are the fifth generatio...",
+      "category": "SECURITY",
+      "timestamp": "2026-12-23T16:36:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-m9g-instances-additional-regions/",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
+      "id": "7ad82912e67951a9b03ff7fa72aaeb70f6d46176",
+      "title": "Amazon EC2 C9g instances are now available in additional regions",
+      "summary": "Starting today, Amazon Elastic Compute Cloud (Amazon EC2) C9g instances are available in the Europe (Stockholm. London), US West (N. California) regions. These instances are powered by AWS Graviton5 p...",
+      "category": "SECURITY",
+      "timestamp": "2026-12-23T16:26:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-c9g-instances-additional-regions/",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
+      "id": "dcb20b91c08aafa541fa34984f5ae2b5c78c9eda",
+      "title": "Claude Fable 5.2 and Mythos 5.2 now available on Amazon Bedrock with EU cross-Region inference",
+      "summary": "We're excited to announce that Anthropic's Claude Fable 5.2 and Claude Mythos 5.2 are now available on Amazon Bedrock with Europe (EU) geographic cross-Region inference. Customers with European data r...",
+      "category": "AI_ML",
+      "timestamp": "2026-12-23T16:00:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-fable-mythos-bedrock-eu/",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
+      "id": "77d7cfa955e45e67ca3829992a5eb6e43a7806b0",
+      "title": "AWS Systems Manager Quick Setup is now available in 15 additional AWS Regions",
+      "summary": "AWS Systems Manager Quick Setup is now available in 15 additional AWS Regions: Africa (Cape Town), Asia Pacific (Hong Kong), Asia Pacific (Taipei), Asia Pacific (Hyderabad), Asia Pacific (Jakarta), As...",
+      "category": "SECURITY",
+      "timestamp": "2026-12-23T08:00:06.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/systems-manager-quick-setup-15-regions/",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
       "id": "3c5252afacf6c5a1fed692be5b01c32065de7f2c",
       "title": "AWS Account Management now supports self-service account reopening",
       "summary": "Today, AWS Account Management announces self-service account reopening for AWS accounts. You can now reopen a standalone, management, or member account that you closed yourself, during the post-closur...",
@@ -6229,54 +6309,24 @@
       "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/aws-messaging-ses-ai-skills-mcp-server/",
       "source": "AWS What's New",
       "isNew": false
-    },
-    {
-      "id": "20573e23dd89521520341cf822043c7f4721fc72",
-      "title": "AWS Billing and Cost Management now provides billing context for your account through a new API",
-      "summary": "AWS Billing and Cost Management now offers the ListBillingViewSegments API, which returns the billing context of your account over a time period you specify.\nYou can use the API to retrieve informatio...",
-      "category": "OTHER",
-      "timestamp": "2026-09-25T00:58:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/aws-billing-and-cost-management-billing-context-api/",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "3e432e746bb48d177d948ddfe103bf87d14ced21",
-      "title": "Amazon EventBridge relaunches event buses for enterprise scale",
-      "summary": "Amazon EventBridge relaunches event buses with a new enhanced Custom event bus that lets you build event-driven applications that decouple teams and can scale with your organization. Create a custom e...",
-      "category": "SERVERLESS",
-      "timestamp": "2026-09-24T21:00:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/eventbridge-relaunches-custom-event-buses/",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "c7656a069d4dea47bf91a2abd3dbf78f369474c8",
-      "title": "AWS Lambda durable functions are now available in AWS European Sovereign Cloud region ",
-      "summary": "AWS Lambda durable functions are now available in the AWS European Sovereign Cloud. Lambda durable functions enable developers to build reliable multi-step applications and AI workflows within the Lam...",
-      "category": "SECURITY",
-      "timestamp": "2026-09-24T18:29:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/durablefunctions-european-sovereign-cloud/",
-      "source": "AWS What's New",
-      "isNew": false
     }
   ],
   "stats": {
-    "total": 626,
+    "total": 631,
     "byCategory": {
-      "OTHER": 142,
+      "SECURITY": 161,
+      "OTHER": 143,
+      "AI_ML": 88,
       "DATABASE": 86,
-      "SECURITY": 157,
       "STORAGE": 33,
-      "AI_ML": 87,
       "COMPUTE": 51,
-      "SERVERLESS": 18,
+      "SERVERLESS": 17,
       "ANALYTICS": 13,
       "CONTAINERS": 26,
       "NETWORKING": 12,
       "DEVTOOLS": 1
     },
-    "lastUpdated": "2026-12-23T17:02:30.365Z"
+    "lastUpdated": "2026-12-24T02:16:21.752Z"
   },
-  "generatedAt": "2026-12-23T17:02:30.365Z"
+  "generatedAt": "2026-12-24T02:16:21.753Z"
 }
