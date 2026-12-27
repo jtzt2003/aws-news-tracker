@@ -6179,84 +6179,24 @@
       "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/amazon-bedrock-grok-4-7/",
       "source": "AWS What's New",
       "isNew": false
-    },
-    {
-      "id": "76817841d340406a63408aaf904002a4f5531889",
-      "title": "Claude Sonnet 5.5 now available on AWS",
-      "summary": "AWS now offers Claude Sonnet 5.5, a smarter and more efficient Sonnet that delivers a clear leap forward on coding and knowledge work with at a lower cost per task for most work at faster speed.\nClaud...",
-      "category": "AI_ML",
-      "timestamp": "2026-09-28T15:00:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/claude-sonnet-5-5-aws/",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "b2f55a5020da0f7599dd1fe8b9deef2d51198fc4",
-      "title": "Claude Sonnet 5.5 now available on AWS GovCloud (US)",
-      "summary": "AWS GovCloud (US) now offers Claude Sonnet 5.5, a smarter and more efficient Sonnet that delivers a clear leap forward on coding and knowledge work with at a lower cost per task for most work ag faste...",
-      "category": "AI_ML",
-      "timestamp": "2026-09-28T15:00:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/claude-sonnet-5-5-aws-govcloud-us/",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "25d0e22190430dd5300fe6d3ace177413a921234",
-      "title": "Amazon Corretto September 2026 Patch Updates",
-      "summary": "On September 25, 2026, Amazon announced a patch update for the following Amazon Corretto Long-Term Support (LTS) and Feature Release (FR) versions of OpenJDK: Corretto 25.0.4.10.1, 21.0.12.11.1, 17.0....",
-      "category": "OTHER",
-      "timestamp": "2026-09-28T14:00:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/amazon-corretto-sept-2026-updates/",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "04932bfef0f2df82006b0eba84b98a801108ed60",
-      "title": "AWS Backup adds logically air-gapped vault support for Amazon FSx for NetApp ONTAP",
-      "summary": "AWS Backup logically air-gapped vault now supports Amazon FSx for NetApp ONTAP. Logically air-gapped vaults are a type of AWS Backup vault that allows secure sharing of backups across accounts and AWS...",
-      "category": "STORAGE",
-      "timestamp": "2026-09-28T08:00:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/aws-backup-air-gapped-vault-fsx-ontap/",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "4b2a493c01b179746693a387ee84b77538899ed4",
-      "title": "Amazon DocumentDB (with MongoDB compatibility) now supports retryable writes",
-      "summary": "For developers building MongoDB-compatible applications, retryable writes improve application resilience during transient errors such as network interruptions or primary failovers. Amazon DocumentDB (...",
-      "category": "DATABASE",
-      "timestamp": "2026-09-28T08:00:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/amazon-documentdb-retryable-writes/",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "9ba2dd03910c903c1f03d5a3cc7330f17b8d1414",
-      "title": "Amazon DocumentDB (with MongoDB compatibility) adds support for 5 MongoDB aggregation stages and change stream capabilities in version 8.0.2",
-      "summary": "Amazon DocumentDB (with MongoDB compatibility) now supports retryable writes, 5 new aggregation stages, and change stream enhancements starting from minor version 8.0.2. This release expands MongoDB A...",
-      "category": "DATABASE",
-      "timestamp": "2026-09-28T08:00:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/amazon-documentdb-8-0-2/",
-      "source": "AWS What's New",
-      "isNew": false
     }
   ],
   "stats": {
-    "total": 624,
+    "total": 618,
     "byCategory": {
       "COMPUTE": 48,
-      "DATABASE": 87,
+      "DATABASE": 85,
       "SECURITY": 159,
-      "OTHER": 140,
-      "AI_ML": 88,
-      "STORAGE": 33,
+      "OTHER": 139,
+      "AI_ML": 86,
+      "STORAGE": 32,
       "SERVERLESS": 17,
       "ANALYTICS": 13,
       "CONTAINERS": 26,
       "NETWORKING": 12,
       "DEVTOOLS": 1
     },
-    "lastUpdated": "2026-12-27T01:12:50.663Z"
+    "lastUpdated": "2026-12-27T16:48:32.855Z"
   },
-  "generatedAt": "2026-12-27T01:12:50.664Z"
+  "generatedAt": "2026-12-27T16:48:32.856Z"
 }
