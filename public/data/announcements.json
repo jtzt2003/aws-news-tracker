@@ -1,6 +1,26 @@
 {
   "announcements": [
     {
+      "id": "6daf699d73de2267209addf588bd7c73e2f8f339",
+      "title": "AWS IoT Core now supports P-384 server certificates for custom domains",
+      "summary": "AWS IoT Core now supports server certificates that use the Elliptic Curve Digital Signature Algorithm (ECDSA) P-384 keys for custom domains. With custom domains, your devices connect to AWS IoT Core t...",
+      "category": "SECURITY",
+      "timestamp": "2026-12-28T18:31:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iot-core-p384-custom-domain/",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
+      "id": "947806933099818edb47adca5e3a3ef53d455f8b",
+      "title": "AWS Quick brings Flows automation, research, upgraded agents, and a new web experience to AWS GovCloud (US-West)",
+      "summary": "AWS Quick Flows, research, and upgraded chat agents are now available in the AWS GovCloud (US-West) Region. This launch builds on the dashboards, chat agents, and data Q&A that Quick customers in AWS ...",
+      "category": "AI_ML",
+      "timestamp": "2026-12-28T15:00:00.000Z",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-flows-govcloud-west/",
+      "source": "AWS What's New",
+      "isNew": false
+    },
+    {
       "id": "b38fa64e2ce6e84774f4887c325b92367b1ef378",
       "title": "Amazon EC2 M8a instances now available in the Europe (London) Region",
       "summary": "Starting today, general-purpose Amazon EC2 M8a instances are available in the AWS Europe (London) Region. M8a instances are powered by 5th Gen AMD EPYC processors (formerly code named Turin) with a ma...",
@@ -6059,114 +6079,24 @@
       "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/amazon-rds-full-snapshot-size-available/",
       "source": "AWS What's New",
       "isNew": false
-    },
-    {
-      "id": "298a9382db09f04c8db646f84d681b16a1596934",
-      "title": "OpenAI GPT-6.1 Sol is now generally available on Amazon Bedrock",
-      "summary": "Today, AWS announces the general availability of GPT-6.1 Sol from OpenAI on Amazon Bedrock. An upgrade to GPT-6 Sol, GPT-6.1 Sol delivers exceptionally strong performance on agentic coding, computer u...",
-      "category": "SECURITY",
-      "timestamp": "2026-09-29T20:17:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/openai-gpt-6-1-sol-on-amazon-bedrock/",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "bf6d1a31d2ed99a6651dc2db56aa571c348cc2a9",
-      "title": "Amazon Connect Customer now lets business users manage more reference data to adjust contact center configurations in real time",
-      "summary": "Amazon Connect Customer now lets administrators store more of the reference data that drives their contact center configurations. Administrators can now use data tables to hold up to 20,000 values per...",
-      "category": "DATABASE",
-      "timestamp": "2026-09-29T17:00:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/amazon-connect-manage-data-tables/",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "46a069fea9af381dcc41485c15285d02bfd36371",
-      "title": "Amazon WorkSpaces Applications introduces unified graphics images",
-      "summary": "Today, Amazon WorkSpaces Applications announces unified graphics images, a single image type that works across all supported graphics instance families, including G4dn, G5, G6, and G7. Previously, eac...",
-      "category": "COMPUTE",
-      "timestamp": "2026-09-29T17:00:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/amazon-workspaces-applications-unified-graphics-images/",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "0fcb85ad0562df36e6005332909dbe6cfe6e8fa5",
-      "title": "AWS Service Availability Updates",
-      "summary": "We're announcing availability changes to the following AWS services and features.\nServices moving to Maintenance\nServices moving to maintenance will no longer be accessible to new customers starting O...",
-      "category": "OTHER",
-      "timestamp": "2026-09-29T16:21:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/aws-service-availability/",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "169e30856c9e46495abbd2a7bef2cbb48ff4610c",
-      "title": "Amazon RDS for PostgreSQL announces Extended Support minor versions 13.23-rds.20260514, 12.22-rds.20260514 and 11.22-rds.20260514",
-      "summary": "Amazon Relational Database Service (RDS) for PostgreSQL announces Amazon RDS Extended Support minor versions 13.23-rds.20260514, 12.22-rds.20260514, and 11.22-rds.20260514.\nAmazon RDS Extended Support...",
-      "category": "DATABASE",
-      "timestamp": "2026-09-29T16:00:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/amazon-rds-postgresql-extended-support/",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "4fefdb3a052ba605dccc913b178a03b492c4d69d",
-      "title": "Amazon Aurora now supports PostgreSQL 18.6, 17.11, 16.15, 15.19, 14.24",
-      "summary": "Amazon Aurora PostgreSQL-Compatible Edition now supports PostgreSQL versions 18.6, 17.11, 16.15, 15.19, and 14.24, which include bug fixes from the PostgreSQL community and Aurora-specific enhancement...",
-      "category": "SECURITY",
-      "timestamp": "2026-09-29T16:00:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/amazon-aurora-postgresql-18-6-17-11-16-15-15-19-14-24/",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "07b95ba4e96c52b34ba6ffdc68aced90797cf9fd",
-      "title": "Amazon Bedrock expands Claude model availability to India, South Korea, and Singapore",
-      "summary": "We're excited to announce the availability of Anthropic's Claude Opus 5, Claude Sonnet 5, and Claude Haiku 4.5 on Amazon Bedrock in India, Claude Opus 5 and Claude Sonnet 5 in South Korea, as well as ...",
-      "category": "AI_ML",
-      "timestamp": "2026-09-29T15:41:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/claude-region-expansion-in-sk/",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "d3e2862e88eaaaa64b13f1dfcaf2374ca2746133",
-      "title": "AWS Transform now supports Apache Kafka migration assessments for Amazon MSK",
-      "summary": "You can now use AWS Transform agentic migration assessments to evaluate the migration of on-premises Apache Kafka clusters to Amazon Managed Streaming for Apache Kafka (Amazon MSK). AWS Transform migr...",
-      "category": "ANALYTICS",
-      "timestamp": "2026-09-29T15:00:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/amazon-msk-migration-assessment-with-aws-transform",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "91037fb2ffd29f0ec2b47997ca9c25599c6e5e48",
-      "title": "AWS Systems Manager now supports sharing documents through AWS Resource Access Manager",
-      "summary": "AWS Systems Manager now lets you share your Systems Manager Documents (SSM Documents) with an entire AWS organization or with specific organizational units (OUs) using AWS Resource Access Manager (AWS...",
-      "category": "OTHER",
-      "timestamp": "2026-09-29T08:00:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/systems-manager-sharing-documents-ram/",
-      "source": "AWS What's New",
-      "isNew": false
     }
   ],
   "stats": {
-    "total": 615,
+    "total": 608,
     "byCategory": {
-      "COMPUTE": 47,
-      "DATABASE": 85,
-      "SECURITY": 159,
-      "OTHER": 139,
+      "SECURITY": 158,
       "AI_ML": 84,
+      "COMPUTE": 46,
+      "DATABASE": 83,
+      "OTHER": 137,
       "STORAGE": 32,
       "SERVERLESS": 17,
-      "ANALYTICS": 13,
+      "ANALYTICS": 12,
       "CONTAINERS": 26,
       "NETWORKING": 12,
       "DEVTOOLS": 1
     },
-    "lastUpdated": "2026-12-28T01:57:02.204Z"
+    "lastUpdated": "2026-12-28T20:37:56.891Z"
   },
-  "generatedAt": "2026-12-28T01:57:02.205Z"
+  "generatedAt": "2026-12-28T20:37:56.891Z"
 }
