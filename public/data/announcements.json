@@ -6149,46 +6149,16 @@
       "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/systems-manager-sharing-documents-ram/",
       "source": "AWS What's New",
       "isNew": false
-    },
-    {
-      "id": "ec94627c080e2b5f6686629c1865f2afb763bce1",
-      "title": "Amazon EC2 Future-dated Capacity Reservations Now Supports Postponing Start Dates",
-      "summary": "Amazon EC2 Future-dated Capacity Reservations let you secure capacity up to 120 days in advance by specifying the capacity you need, the start date, and a commitment duration. If your plans change bef...",
-      "category": "COMPUTE",
-      "timestamp": "2026-09-28T21:17:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/ec2-fcr-postpone-start-date/",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "607805acf579f21f3d2956d87227da1c35a84be5",
-      "title": "Amazon Rekognition Face Liveness now returns Feedback Codes",
-      "summary": "Amazon Rekognition Face Liveness now returns Feedback Codes that help customers understand why a liveness check received a low score and how users could retry successfully. The codes are returned in t...",
-      "category": "AI_ML",
-      "timestamp": "2026-09-28T20:41:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/rekognition-liveness-feedback-codes/",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "6cea47503efae2004c7fe196819b2a94f5b97d47",
-      "title": "Grok 4.7 is now available on Amazon Bedrock ",
-      "summary": "Amazon Bedrock now supports SpaceXAI Grok 4.7, a frontier model built for coding, agentic tasks, and knowledge work, with US Geo and Global cross-Region inference.  \nGrok 4.7 builds on Grok 4.6 with b...",
-      "category": "AI_ML",
-      "timestamp": "2026-09-28T18:29:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/amazon-bedrock-grok-4-7/",
-      "source": "AWS What's New",
-      "isNew": false
     }
   ],
   "stats": {
-    "total": 618,
+    "total": 615,
     "byCategory": {
-      "COMPUTE": 48,
+      "COMPUTE": 47,
       "DATABASE": 85,
       "SECURITY": 159,
       "OTHER": 139,
-      "AI_ML": 86,
+      "AI_ML": 84,
       "STORAGE": 32,
       "SERVERLESS": 17,
       "ANALYTICS": 13,
@@ -6196,7 +6166,7 @@
       "NETWORKING": 12,
       "DEVTOOLS": 1
     },
-    "lastUpdated": "2026-12-27T16:48:32.855Z"
+    "lastUpdated": "2026-12-28T01:57:02.204Z"
   },
-  "generatedAt": "2026-12-27T16:48:32.856Z"
+  "generatedAt": "2026-12-28T01:57:02.205Z"
 }
