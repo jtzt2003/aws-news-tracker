@@ -6059,35 +6059,15 @@
       "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/aurora-postgresql-query-apache-iceberg-and-parquet/",
       "source": "AWS What's New",
       "isNew": false
-    },
-    {
-      "id": "99aadd4a09e4b02f87fd104b5246dbf38faf3249",
-      "title": "Amazon Bedrock Managed Agents, powered by OpenAI, is now available in preview",
-      "summary": "Developed jointly by AWS and OpenAI, Bedrock Managed Agents (BMA) is built on a customized version of OpenAI's Agents API engineered to be AWS-native and integrated with AWS resources. You can now bui...",
-      "category": "SECURITY",
-      "timestamp": "2026-09-29T21:10:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/bedrock-managed-agents-preview/",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "bb710668f341e87a706e52ab6b054d6fb2c40f01",
-      "title": "Amazon RDS now adds full snapshot size information to the Console and API",
-      "summary": "Amazon RDS now displays the full snapshot size for RDS Snapshots. With this enhancement, customers can now retrieve full snapshot sizes programmatically through the DescribeDBSnapshots API using the n...",
-      "category": "DATABASE",
-      "timestamp": "2026-09-29T21:00:23.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/amazon-rds-full-snapshot-size-available/",
-      "source": "AWS What's New",
-      "isNew": false
     }
   ],
   "stats": {
-    "total": 608,
+    "total": 606,
     "byCategory": {
-      "SECURITY": 158,
+      "SECURITY": 157,
       "AI_ML": 84,
       "COMPUTE": 46,
-      "DATABASE": 83,
+      "DATABASE": 82,
       "OTHER": 137,
       "STORAGE": 32,
       "SERVERLESS": 17,
@@ -6096,7 +6076,7 @@
       "NETWORKING": 12,
       "DEVTOOLS": 1
     },
-    "lastUpdated": "2026-12-28T20:37:56.891Z"
+    "lastUpdated": "2026-12-29T04:07:45.024Z"
   },
-  "generatedAt": "2026-12-28T20:37:56.891Z"
+  "generatedAt": "2026-12-29T04:07:45.024Z"
 }
