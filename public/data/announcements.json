@@ -6019,55 +6019,15 @@
       "link": "https://aws.amazon.com/about-aws/whats-new/2026/08/aurora-serverless-instant-16-acu-scaling/",
       "source": "AWS What's New",
       "isNew": false
-    },
-    {
-      "id": "3748a83ae4599e2287fd8d91ffe1024bcb88eb20",
-      "title": "Amazon Aurora and RDS now support AMD-based R8a instances",
-      "summary": "Amazon Aurora and Amazon RDS now support R8a database instances powered by 5th generation AMD EPYC processors, expanding the choice available for your database workloads. Each vCPU in R8a database ins...",
-      "category": "DATABASE",
-      "timestamp": "2026-09-30T17:00:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/aurora-rds-amd-r8a/",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "f4c627ab8da30b4712890070c7fbc8fdbbce07ce",
-      "title": "Amazon RDS now supports AMD-based M8a instances",
-      "summary": "Amazon RDS for PostgreSQL, MySQL, and MariaDB now support M8a database instances powered by 5th generation AMD EPYC processors, expanding the choice available for your database workloads. Each vCPU in...",
-      "category": "DATABASE",
-      "timestamp": "2026-09-30T17:00:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/aurora-rds-amd-m8a/",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "9aa146294b2d3b1d59113e15306b4cc0f7f7ad2b",
-      "title": "Amazon Bedrock expands Claude models in-region support in the UK (London)",
-      "summary": "We're excited to announce in-region support for Anthropic's Claude Opus 5.5 and Claude Sonnet 5 on Amazon Bedrock in the UK (London) Region. Customers who need to process data within the United Kingdo...",
-      "category": "AI_ML",
-      "timestamp": "2026-09-30T17:00:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/claude-region-expansion-lhr/",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "8fcd34bc692eb07e9ae2dd4a42ddd3aa1ba57922",
-      "title": "Aurora PostgreSQL now supports querying of Apache Iceberg and Parquet data",
-      "summary": "Starting today, you can directly query operational data together with data stored in data lakes in Apache Iceberg and Parquet formats using your existing PostgreSQL applications and tools, without ext...",
-      "category": "DATABASE",
-      "timestamp": "2026-09-30T16:00:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/09/aurora-postgresql-query-apache-iceberg-and-parquet/",
-      "source": "AWS What's New",
-      "isNew": false
     }
   ],
   "stats": {
-    "total": 606,
+    "total": 602,
     "byCategory": {
       "SECURITY": 157,
-      "AI_ML": 84,
+      "AI_ML": 83,
       "COMPUTE": 46,
-      "DATABASE": 82,
+      "DATABASE": 79,
       "OTHER": 137,
       "STORAGE": 32,
       "SERVERLESS": 17,
@@ -6076,7 +6036,7 @@
       "NETWORKING": 12,
       "DEVTOOLS": 1
     },
-    "lastUpdated": "2026-12-29T04:07:45.024Z"
+    "lastUpdated": "2026-12-29T17:44:31.278Z"
   },
-  "generatedAt": "2026-12-29T04:07:45.024Z"
+  "generatedAt": "2026-12-29T17:44:31.278Z"
 }
