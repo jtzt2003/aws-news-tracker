@@ -5819,94 +5819,24 @@
       "link": "https://aws.amazon.com/about-aws/whats-new/2026/10/aws-health-introduces-version-catalog-software-lifecycle-management",
       "source": "AWS What's New",
       "isNew": false
-    },
-    {
-      "id": "1ee926edae2efd608db09cc95046e4c43eea61e8",
-      "title": "Amazon Aurora DSQL now supports partial indexes",
-      "summary": "Amazon Aurora DSQL now lets you build an index over a specific subset of a table, storing only qualifying rows rather than every row in the entire table, which improves query performance and lowers in...",
-      "category": "DATABASE",
-      "timestamp": "2026-10-02T17:30:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/10/aurora-dsql-partial-indexes/",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "b9edd0e408b5d9bf45cb0219bd1d22781e3695f8",
-      "title": "Amazon EKS and Amazon EKS Distro now support Kubernetes version 1.37",
-      "summary": "Kubernetes version 1.37 introduced several new features and bug fixes, and AWS is excited to announce that you can now use Amazon Elastic Kubernetes Service (EKS) and Amazon EKS Distro to run Kubernet...",
-      "category": "CONTAINERS",
-      "timestamp": "2026-10-02T17:30:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/10/amazon-eks-distro-kubernetes-version-1-37",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "c7a6fd6f14ddcb635debb3ef8ec5cbb864c504e9",
-      "title": "AWS Brazil automates distribution of non-Brazilian software product licenses to Brazilian customers ",
-      "summary": "AWS Brazil now provides an automated distribution workflow through the AWS Brazil 2P Distribution Program. Eligible non-Brazilian independent software vendors (ISVs) grant AWS Brazil the right to dist...",
-      "category": "OTHER",
-      "timestamp": "2026-10-02T16:30:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/10/aws-brazil-software-license-distribution/",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "e3c619ab11baff5e8d8c3fd689c2a4a5c9838a8d",
-      "title": "The AWS MCP Server is now available in six additional AWS Regions",
-      "summary": "The AWS MCP Server is now available in six additional AWS Regions: Asia Pacific (Singapore), Asia Pacific (Sydney), Asia Pacific (Tokyo), Europe (Ireland), Europe (London), and US West (Oregon). The A...",
-      "category": "OTHER",
-      "timestamp": "2026-10-02T08:00:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/10/aws-mcp-server-six-additional-regions/",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "30625032c930218dad84a7a0ab0e97b31cda40dd",
-      "title": "AgentCore Gateway supports private TLS certificates for VPC endpoints",
-      "summary": "Amazon Bedrock AgentCore Gateway now supports TLS certificates signed by private certificate authorities (CAs) on MCP, OpenAPI, and HTTP proxy targets. This feature enables you to connect securely to ...",
-      "category": "SECURITY",
-      "timestamp": "2026-10-02T08:00:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/10/agentcore-gateway-private-tls-vpc/",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "4d9c92997a5e67286357ba178654bfc7790acb83",
-      "title": "Amazon ElastiCache for Valkey now supports OpenTelemetry metrics and detailed monitoring",
-      "summary": "Amazon ElastiCache for Valkey now publishes OpenTelemetry metrics to Amazon CloudWatch for your node-based clusters, and each metric carries attributes you can filter and aggregate on with Prometheus ...",
-      "category": "AI_ML",
-      "timestamp": "2026-10-02T07:00:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/10/amazon-elasticache-valkey-opentelemetry-metrics-detailed-monitoring",
-      "source": "AWS What's New",
-      "isNew": false
-    },
-    {
-      "id": "5829a0f448da96607afeb24c733520fb8641d119",
-      "title": "GuardDuty Runtime Monitoring is now included in the AWS Security Hub Threat Analytics plan",
-      "summary": "Today, AWS announces that Amazon GuardDuty Runtime Monitoring is now included in the AWS Security Hub Threat Analytics plan. Runtime Monitoring inspects operating system, network, and file activity to...",
-      "category": "SECURITY",
-      "timestamp": "2026-10-02T03:35:00.000Z",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/10/aws-security-hub-runtime-monitoring/",
-      "source": "AWS What's New",
-      "isNew": false
     }
   ],
   "stats": {
-    "total": 589,
+    "total": 582,
     "byCategory": {
       "COMPUTE": 45,
-      "OTHER": 134,
-      "SECURITY": 154,
-      "AI_ML": 83,
-      "DATABASE": 76,
+      "OTHER": 132,
+      "SECURITY": 152,
+      "AI_ML": 82,
+      "DATABASE": 75,
       "STORAGE": 29,
       "SERVERLESS": 17,
       "ANALYTICS": 12,
-      "CONTAINERS": 26,
+      "CONTAINERS": 25,
       "NETWORKING": 12,
       "DEVTOOLS": 1
     },
-    "lastUpdated": "2026-12-31T02:12:03.774Z"
+    "lastUpdated": "2026-12-31T17:43:00.191Z"
   },
-  "generatedAt": "2026-12-31T02:12:03.774Z"
+  "generatedAt": "2026-12-31T17:43:00.192Z"
 }
